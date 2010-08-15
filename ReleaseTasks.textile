@@ -8,6 +8,6 @@
 ## asterisk-users@lists.digium.com
 ## adhearsion@groups.google.com
 ## Blog post (labs.tropo.com or feedburner?)
-# Update version number in Git HEAD and push
+# Update version number (for next release) in Git HEAD and push
 ## CHANGELOG
 ## adhearsion.gemspec
