@@ -24,6 +24,10 @@ Testing individual telephony applications is extremely difficult. The innovation
 
 h2. 0.9+
 
+h3. Move to EventMachine
+
+EventMachine is a third-party library that essentially allows applications that make heavy use of sockets and events perform much better by utilizing the kernel timer and evented networking. This would have an added benefit of simplifying the Adhearsion codebase by allowing for the removal of most of Theatre.
+
 h3. [[Abstraction]]
 
 h3. [[FreeSWITCH]] compatibility
