@@ -16,3 +16,4 @@ Asterisk:
 * 1.8-beta
 
 Ruby VMs:
+* Ruby 1.9.1 (not exhaustively tested)
