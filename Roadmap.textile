@@ -18,6 +18,10 @@ h3. Application [[testing]] framework
 
 Testing individual telephony applications is extremely difficult. The innovations being rolled into Adhearsion before this release will dramatically help the testability of telephony applications. After this release, all applications will be relatively testable to ensure QA programatically. Some of this functionality will be built upon SIPr.
 
+h3. Ability to package and distribute components as gems
+
+This probably won't require a huge effort, but we should make it possible to distribute and install Adhearsion components as gems.  This allows Adhearsion's functionality to be easily modularized and shared in the community.
+
 h2. 0.9+
 
 h3. Move to EventMachine
