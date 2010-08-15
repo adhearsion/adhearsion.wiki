@@ -15,6 +15,7 @@ h3. Agenda
 * How to break out Adhearsion's AMI and AGI code into separate libraries/gems
 * Additional Manager abstrations (the former SuperManager class)
 * [[Roadmap]] for 0.8.x, 0.9.x and beyond
+* Find a solution to the lost exceptions that make debugging Adhearsion apps difficult
 
 h3. Registration
 
