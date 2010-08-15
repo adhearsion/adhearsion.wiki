@@ -1,7 +1,3 @@
-h2. Unassigned
-
-Dump new ideas here.
-
 h2. 0.8.5
 
 h3. [[XMPP]] Support
@@ -38,4 +34,10 @@ FreeSWITCH is another open-source telephony engine which has been catching on ov
 
 h3. [[YATE]] compatibility
 
+This goal is tentative.  It depends a lot on how rich the Yate API is and ultimately whether the community wants this/is willing to help write code or test.
+
 Yate is a open-source telephony engine which promotes the philosophy that, with a good API exposed, it should be possbile for virtually any kind of application to be built atop it. YATE doesn't have things such as voicemail, queues/agents, a featureful conferencing abstraction or other common FS or Asterisk things, leaving that to Adhearsion to implement. This is actually ideal, though it's not certain how possible or easy it will be to implement these atop YATE.
+
+h2. Unassigned
+
+Dump new ideas here.
