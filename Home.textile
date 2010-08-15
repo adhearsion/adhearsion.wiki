@@ -8,3 +8,4 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 
 Documentation:
 [[Dialplan]] - Using Adhearsion's dialplan syntax
+[[Platforms]] - Officially supported and recommended platforms for deploying Adhearsion
