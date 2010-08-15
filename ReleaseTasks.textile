@@ -2,6 +2,7 @@
 ## CHANGELOG
 ## API docs
 # Tag version number on Git and push
+# Package gem and publish to rubygems.org
 # Prepare release announcement and send to:
 ## asterisk-users@lists.digium.com
 ## adhearsion@groups.google.com
