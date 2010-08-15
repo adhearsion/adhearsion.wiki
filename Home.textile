@@ -1,4 +1,6 @@
 Welcome to the adhearsion wiki!
 
+[[AdhearsionConf]] - Information on the upcoming 2010 AdhearsionConf in sunny San Francisco
+
 Documentation:
 [[Dialplan]] - Using Adhearsion's dialplan syntax
