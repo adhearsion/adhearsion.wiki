@@ -12,7 +12,7 @@ h4. XMPP Call Control API
 
 Basic call flow control (via AdHoc Commands) and event monitoring (PubSub) - useful for control panel type stuff. Modelled loosely on the "onSIP XMPP API":http://wiki.onsip.com/docs/XMPP_API
 
-h2. 0.8.6+
+h2. Possible future 0.8.x series goals
 
 h3. Migrate Adhearsion tests back to RSpec
 
