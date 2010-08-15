@@ -1,4 +1,8 @@
-Welcome to the adhearsion wiki!
+h2. Adhearsion.  
+
+h3. What is Adhearsion?
+
+Adhearsion is the first fully-featured open source Ruby framework for Asterisk and an easy way to write voice-enabled applications. In the age of the social web, what other technologies are more social than voice?  Adhearsion empowers your code to handle and route inbound and outbound phone, VoIP, and Skype calls automatically, just like it handles normal web traffic.
 
 [[AdhearsionConf]] - Information on the upcoming 2010 AdhearsionConf in sunny San Francisco
 
