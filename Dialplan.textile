@@ -30,22 +30,17 @@ Also note that the term "dialplan" shouldn't be spelled "dial plan" and shouldn'
 
 h2. Methods
 
-h3. Adhearsion::VoIP::Asterisk Module
+h3. <a href="http://api.adhearsion.com/Adhearsion/VoIP/Asterisk/Commands.html">Adhearsion::VoIP::Asterisk:Commands Module</a>
 
-<pre>
-check_voicemail
-dial
-duration_of
-say_digits
-voicemail_main
-</pre>
-
-h3. Adhearsion::VoIP::Asterisk:Commands Module
+See the link above for most up-to-date API documentation.  Some available methods include:
 
 <pre>
 answer
+check_voicemail
+dial
 disable_feature
 dtmf
+duration_of
 enable_feature
 execute
 get_variable
@@ -64,6 +59,7 @@ queue
 raw_response
 read
 record
+say_digits
 set_variable
 speak
 variable
