@@ -1,19 +1,23 @@
-Officially Supported Platforms
+h2. Officially Supported Platforms
 
-Asterisk:
+h3. Asterisk:
+
 * 1.4
 * 1.6.x
 
-Ruby VMs:
+h3. Ruby VMs:
+
 * JRuby (1.5.x) RECOMMENDED
 * MRI (1.8.6/1.8.7)
 
 
-Known to work (but not necessarily well tested):
+h2. Known to work (but not necessarily well tested):
 
-Asterisk:
+h3. Asterisk:
+
 * 1.2
 * 1.8-beta
 
-Ruby VMs:
+h3. Ruby VMs:
+
 * Ruby 1.9.1 (not exhaustively tested)
