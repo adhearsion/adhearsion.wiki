@@ -26,7 +26,9 @@ h2. 0.9+
 
 h3. Move to EventMachine
 
-EventMachine is a third-party library that essentially allows applications that make heavy use of sockets and events perform much better by utilizing the kernel timer and evented networking. This would have an added benefit of simplifying the Adhearsion codebase by allowing for the removal of most of Theatre.
+EventMachine is a third-party library that essentially allows applications that make heavy use of sockets and events perform much better by utilizing the kernel timer and evented networking. This would have an added benefit of simplifying the Adhearsion codebase by allowing for the removal of most of Theatre.  EventMachine should also be used to replace GServer (currently used for AGI) and eliminate as many Ruby-native threads as possible.
+
+EventMachine was not previously available on JRuby, but I'm now told that it is.  Because of this we can depend on EventMachine.
 
 h3. [[Abstraction]]
 
