@@ -1,1 +1,1 @@
-"FreeSWITCH":http://freeswitch.org/ is a soft-switch (not a PBX) for routing media (be it audio, video, text, etc).
+"FreeSWITCH":http://freeswitch.org/ is a soft-switch (not a PBX) for routing media (be it audio, video, text, etc).  Support for this telephony engine is targeted for 0.9.0, hopefully to be released around 1Q 2011.  See our [[Roadmap]] for more information.
