@@ -1,4 +1,4 @@
 Welcome to the adhearsion wiki!
 
 Documentation:
-[[Dialplan]] 
+[[Dialplan]] - Using Adhearsion's dialplan syntax
