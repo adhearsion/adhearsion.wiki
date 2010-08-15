@@ -1,6 +1,6 @@
 Officially Supported Platforms
 
-Asterisk Platforms:
+Asterisk:
 * 1.4
 * 1.6.x
 
@@ -11,7 +11,7 @@ Ruby VMs:
 
 Known to work (but not necessarily well tested):
 
-Asterisk Platforms:
+Asterisk:
 * 1.2
 * 1.8-beta
 
