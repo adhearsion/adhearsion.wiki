@@ -1,0 +1,1 @@
+Adhearsion provides an XMPP connection based on Blather. You may use any Blather DSL methods directly on Adhearsion::XMPP::Connection.
