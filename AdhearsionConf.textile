@@ -16,6 +16,7 @@ h3. Agenda
 * Additional Manager abstrations (the former SuperManager class)
 * [[Roadmap]] for 0.8.x, 0.9.x and beyond
 * Find a solution to the lost exceptions that make debugging Adhearsion apps difficult
+* Discuss best way to architect 100% async call control methods (IES, AMI+AsyncAGI, others)
 
 h3. Registration
 
