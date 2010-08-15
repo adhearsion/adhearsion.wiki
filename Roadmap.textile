@@ -10,7 +10,7 @@ Persistant XMPP connection maintained by Adhearsion and globally accessible. Bas
 
 h3. XMPP Call Control API
 
-Basic call flow control (via AdHoc Commands) and event monitoring (PubSub) - useful for control panel type stuff.
+Basic call flow control (via AdHoc Commands) and event monitoring (PubSub) - useful for control panel type stuff. Modelled loosely on the "onSIP XMPP API":http://wiki.onsip.com/docs/XMPP_API
 
 h2. 0.8.6+
 
