@@ -1,0 +1,11 @@
+# Ensure documentation is up-to-date
+## CHANGELOG
+## API docs
+# Tag version number on Git and push
+# Prepare release announcement and send to:
+## asterisk-users@lists.digium.com
+## adhearsion@groups.google.com
+## Blog post (labs.tropo.com or feedburner?)
+# Update version number in Git HEAD and push
+## CHANGELOG
+## adhearsion.gemspec
