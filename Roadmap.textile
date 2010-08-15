@@ -1,5 +1,29 @@
+h2. Unassigned
+Dump new ideas here.
+
 h2. 0.8.5
+h3. XMPP Support
+Persistant XMPP connection maintained by Adhearsion and globally accessible. Based on "Blather":http://github.com/sprsquish/blather, allowing for a whole lot of snazzy stuff like:
+
+h3. XMPP Call Control API
+
 
 h2. 0.8.6+
 
+h3. Migrate Adhearsion tests back to RSpec
+
+Presently Adhearsion mostly uses a Ruby testing framework called Test-Spec, though it has a much smaller community and not nearly the number of features as a competing framework called RSpec. Adhearsion was once on RSpec quite a while ago and certain portions of the Adhearsion codebase are tested with RSpec but, in this release, it'll be back on it entirely. It's a good rule of thumb for serious programming efforts to periodically refactor their unit tests and this will be good timing for the due maintenance.
+
+h3. Application testing framework
+
+Testing individual telephony applications is extremely difficult. The innovations being rolled into Adhearsion before this release will dramatically help the testability of telephony applications. After this release, all applications will be relatively testable to ensure QA programatically. Some of this functionality will be built upon SIPr.
+
 h2. 0.9+
+
+h3. FreeSWITCH compatibility
+
+FreeSWITCH is another open-source telephony engine which has been catching on over the past couple years and offers some interesting benefits to application frameworks like Adhearsion that Asterisk presently cannot offer. Adhearsion's dialplan and other framework features will be available to FreeSWITCH-powered Adhearsion applications.
+
+h3. YATE compatibility
+
+Yate is a open-source telephony engine which promotes the philosophy that, with a good API exposed, it should be possbile for virtually any kind of application to be built atop it. YATE doesn't have things such as voicemail, queues/agents, a featureful conferencing abstraction or other common FS or Asterisk things, leaving that to Adhearsion to implement. This is actually ideal, though it's not certain how possible or easy it will be to implement these atop YATE.
