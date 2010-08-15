@@ -10,4 +10,4 @@
 ## Blog post (labs.tropo.com or feedburner?)
 # Update version number (for next release) in Git HEAD and push
 ## CHANGELOG
-## adhearsion.gemspec
+## /lib/adhearsion/version.rb
