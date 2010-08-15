@@ -1,8 +1,11 @@
 h2. Unassigned
+
 Dump new ideas here.
 
 h2. 0.8.5
+
 h3. XMPP Support
+
 Persistant XMPP connection maintained by Adhearsion and globally accessible. Based on "Blather":http://github.com/sprsquish/blather, allowing for a whole lot of snazzy stuff like:
 
 h3. XMPP Call Control API
