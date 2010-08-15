@@ -11,6 +11,11 @@ Additional speakers and sponsors are still being hashed out, but we'll post the 
 
 h3. Agenda
 
+* Discuss abstraction layers necessary to support other telephone APIs and engines (FreeSWITCH, Yate support)
+* How to break out Adhearsion's AMI and AGI code into separate libraries/gems
+* Additional Manager abstrations (the former SuperManager class)
+* Roadmap for 0.8.x, 0.9.x and beyond
+
 h3. Registration
 
 Registration is free!  Check out "http://adhearsionconf.eventbrite.com":http://adhearsionconf.eventbrite.com to let us know you're coming.
