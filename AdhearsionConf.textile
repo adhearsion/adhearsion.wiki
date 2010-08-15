@@ -13,4 +13,4 @@ h3. Agenda
 
 h3. Registration
 
-Registration is free!  Check out http://adhearsionconf.eventbrite.com to let us know you're coming.
+Registration is free!  Check out "http://adhearsionconf.eventbrite.com":http://adhearsionconf.eventbrite.com to let us know you're coming.
