@@ -1,15 +1,21 @@
-h2. 0.8.5
 
-h3. [[XMPP]] Support
+h2. 1.0 Goals
 
-Persistant XMPP connection maintained by Adhearsion and globally accessible. Based on "Blather":http://github.com/sprsquish/blather, allowing for a whole lot of snazzy stuff like:
+h3. Improved documentation
+The documentation that appears in various places (the old Confluence wiki at http://docs.adhearsion.com; the Getting Started on http://adhearsion.com; this wiki) need some updates and some deduplication.  VOLUNTEERS WANTED!
 
-h4. XMPP Call Control API
+h3.  Gem-based components
+This initiative is the result of talks at AdhearsionConf.  Adhearsion should be modified to support installing components as Gems.  If this task cannot be completed before 1.0, then it will go into the Post 1.0 tasks.
 
-*Note*: This has now been split off into a separate gem at http://github.com/benlangfeld/adhearsion-xmpp-api - it may be brought back into Adhearsion core when it's more complete.
-Basic call flow control (via AdHoc Commands) and event monitoring (PubSub) - useful for control panel type stuff. Modelled loosely on the "onSIP XMPP API":http://wiki.onsip.com/docs/XMPP_API
+h3. Bundler support
+This is also tentative for 1.0.  If we do not support it natively its use with Adhearsion should at least be documented.  If native support is not ready by 1.0, this will move to a Post 1.0 task.
 
-h2. Possible future 0.8.x series goals
+h3. Critical Bugfixes
+The following bugs are identified as being in the critical path to releasing Adhearsion 1.0:
+
+
+
+h2. Stable branch goals (Post 1.0)
 
 h3. Migrate Adhearsion tests back to RSpec
 
@@ -19,19 +25,13 @@ h3. Application [[testing]] framework
 
 Testing individual telephony applications is extremely difficult. The innovations being rolled into Adhearsion before this release will dramatically help the testability of telephony applications. After this release, all applications will be relatively testable to ensure QA programatically. Some of this functionality will be built upon SIPr.
 
-h3. Ability to package and distribute components as gems
-
-This probably won't require a huge effort, but we should make it possible to distribute and install Adhearsion components as gems.  This allows Adhearsion's functionality to be easily modularized and shared in the community.
-
-h2. 0.9+
+h2. Future Development ("Unstable" branch) goals:
 
 h3. Move to EventMachine
 
-EventMachine is a third-party library that essentially allows applications that make heavy use of sockets and events perform much better by utilizing the kernel timer and evented networking. This would have an added benefit of simplifying the Adhearsion codebase by allowing for the removal of most of Theatre.  EventMachine should also be used to replace GServer (currently used for AGI) and eliminate as many Ruby-native threads as possible.
+EventMachine is a third-party library that essentially allows applications that make heavy use of sockets and events perform much better by utilizing the kernel timer and evented networking. This would have an added benefit of simplifying the Adhearsion codebase by allowing for the removal of most of Theatre.
 
-EventMachine was not previously available on JRuby, but I'm now told that it is.  Because of this we can depend on EventMachine.
-
-h3. [[Abstraction]]
+EventMachine was not previously available on JRuby, but I'm now it is.  Because of this we can depend on EventMachine.
 
 h3. [[FreeSWITCH]] compatibility
 
@@ -39,10 +39,4 @@ FreeSWITCH is another open-source telephony engine which has been catching on ov
 
 h3. [[YATE]] compatibility
 
-This goal is tentative.  It depends a lot on how rich the Yate API is and ultimately whether the community wants this/is willing to help write code or test.
-
 Yate is a open-source telephony engine which promotes the philosophy that, with a good API exposed, it should be possbile for virtually any kind of application to be built atop it. YATE doesn't have things such as voicemail, queues/agents, a featureful conferencing abstraction or other common FS or Asterisk things, leaving that to Adhearsion to implement. This is actually ideal, though it's not certain how possible or easy it will be to implement these atop YATE.
-
-h2. Unassigned
-
-Dump new ideas here.
