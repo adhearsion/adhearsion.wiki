@@ -1,19 +1,21 @@
-
 h2. 1.0 Goals
 
 h3. Improved documentation
+
 The documentation that appears in various places (the old Confluence wiki at http://docs.adhearsion.com; the Getting Started on http://adhearsion.com; this wiki) need some updates and some deduplication.  VOLUNTEERS WANTED!
 
 h3.  Gem-based components
+
 This initiative is the result of talks at AdhearsionConf.  Adhearsion should be modified to support installing components as Gems.  If this task cannot be completed before 1.0, then it will go into the Post 1.0 tasks.
 
 h3. Bundler support
+
 This is also tentative for 1.0.  If we do not support it natively its use with Adhearsion should at least be documented.  If native support is not ready by 1.0, this will move to a Post 1.0 task.
 
 h3. Critical Bugfixes
+
 The following bugs are identified as being in the critical path to releasing Adhearsion 1.0:
-
-
+https://adhearsion.lighthouseapp.com/projects/5871-adhearsion/milestones/83416-087
 
 h2. Stable branch goals (Post 1.0)
 
