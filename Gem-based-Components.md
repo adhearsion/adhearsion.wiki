@@ -31,7 +31,7 @@ $ cd my_ahn_app
 ```
 From here you'll want to edit two files:
 In config/startup.rb add a line similar to this:
-```console
+```
   config.add_component "ahn_test_component"
 ```
 And then create a file in config/components/ahn_test_component.yml that contains any configuration needed by the component.
