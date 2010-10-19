@@ -5,6 +5,7 @@ Rubygems is a packaging system for Ruby libraries.  You probably already know th
 But you're here because you want to share some cool functionality, or use functionality that other cool people have shared.  Starting with Adhearsion 1.0, the re-useable plugins known as "components" may be distributed as Gems.  
 
 1. Create
+-------------
 Start by checking out the minimalist example component at http://github.com/adhearsion/ahn_test_component.  Note the very basic structure: you have a .gemspec file that defines the package and your functionality that lives in "lib/my_component.rb".  Note that the initial file should be named the same as your component, though that is not required.
 Follow the standard component format, using "methods_for" to expose methods to Adhearsion's various namespaces.  There are 5 namespaces available:
 ```ruby
@@ -15,8 +16,10 @@ Follow the standard component format, using "methods_for" to expose methods to A
   :generators # FIXME where is this used?
 ```
 2. Share
+------------
 Create your project and upload it to Github.  Configure your project to publish to AhnHub by following the instructions at http://ahnhub.com/how
 3. Use
+---------
 Let's demonstrate this with an example: If you want to use the "ahn_test_component" gem, you would do the following:
 ```console
 $ sudo gem install ahn_test_component
