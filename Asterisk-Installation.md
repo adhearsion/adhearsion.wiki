@@ -10,9 +10,9 @@
 * Download and install one of the many available soft appliances
   * [AsteriskNOW](http://asterisknow.org/) (screencast available [here](http://blip.tv/file/1632679))
   * [TrixBox](http://www.trixbox.org/) (see the end of this page for specifics on TrixBox)
-  * [Druid}(http://voiceroute.net/druiducs)
+  * [Druid](http://voiceroute.net/druiducs)
 
-We have also made available a screencast on howto install Asterisk available [here}(http://blip.tv/file/1287554). There are further installation tips available from the [Voip-Info.org Asterisk Wiki](http://voip-info.org/wiki/view/Asterisk) available [here}(http://www.voip-info.org/wiki-Asterisk%20installation%20tips).
+We have also made available a screencast on howto install Asterisk available [here](http://blip.tv/file/1287554). There are further installation tips available from the [Voip-Info.org Asterisk Wiki](http://voip-info.org/wiki/view/Asterisk) available [here](http://www.voip-info.org/wiki-Asterisk%20installation%20tips).
 
 ##Configuring for Adhearsion##
 
@@ -64,9 +64,9 @@ Here are the steps I followed in PBXConfig of trixbox to call adhearsion.
 
 1. Create a custom destination named 'adhearsion'
 
-    Custom Destination: custom-adhearsion,999,1
-    Description: Adhearsion
-    Notes: Transfer calls to ruby adhearsion
+    `Custom Destination: custom-adhearsion,999,1'
+    `Description: Adhearsion`
+    `Notes: Transfer calls to ruby adhearsion`
 
 2. Open /etc/asterisk/extension_custom.conf and create the following context:
 
