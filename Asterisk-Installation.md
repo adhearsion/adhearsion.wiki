@@ -2,15 +2,15 @@
 
 [Asterisk](http://asterisk.org/) may be installed in one of several ways depending on your needs:
 
-    * [Download](http://www.asterisk.org/downloads) and [compile](http://www.voip-info.org/wiki/index.php?page=Asterisk+Compile) from source
-    * Install with your local operating system [package manager](http://www.voip-info.org/tiki-index.php?page=Asterisk%20RPM)
-          o Yum on RedHat/CentOS/Fedora
-          o Apt-get on Debian/Ubuntu
-          o Port on OSX
-    * Download and install one of the many available soft appliances
-          o [AsteriskNOW](http://asterisknow.org/) (screencast available [here](http://blip.tv/file/1632679))
-          o [TrixBox](http://www.trixbox.org/) (see the end of this page for specifics on TrixBox)
-          o [Druid}(http://voiceroute.net/druiducs)
+* [Download](http://www.asterisk.org/downloads) and [compile](http://www.voip-info.org/wiki/index.php?page=Asterisk+Compile) from source
+* Install with your local operating system [package manager](http://www.voip-info.org/tiki-index.php?page=Asterisk%20RPM)
+  * Yum on RedHat/CentOS/Fedora
+  * Apt-get on Debian/Ubuntu
+  * Port on OSX
+* Download and install one of the many available soft appliances
+  * [AsteriskNOW](http://asterisknow.org/) (screencast available [here](http://blip.tv/file/1632679))
+  * [TrixBox](http://www.trixbox.org/) (see the end of this page for specifics on TrixBox)
+  * [Druid}(http://voiceroute.net/druiducs)
 
 We have also made available a screencast on howto install Asterisk available [here}(http://blip.tv/file/1287554). There are further installation tips available from the [Voip-Info.org Asterisk Wiki](http://voip-info.org/wiki/view/Asterisk) available [here}(http://www.voip-info.org/wiki-Asterisk%20installation%20tips).
 
