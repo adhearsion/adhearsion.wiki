@@ -1,0 +1,3 @@
+More coming soon...
+
+[http://onruby.flempo.com/2008/05/15/adhearsion-deployment-scripts-for-capistrano/](http://onruby.flempo.com/2008/05/15/adhearsion-deployment-scripts-for-capistrano/)
