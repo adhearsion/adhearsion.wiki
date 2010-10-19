@@ -131,7 +131,7 @@ The race condition exists during these scenarios
 * If Asterisk goes down after data has been sent but before a response has been received
 * If Asterisk goes down after a response has been received but not all "causal events" have been received
 
-The way to protect yourself from this is simple: don't kill a production system forcefully! You should route *traffic* around any Asterisk/Adhearsion instance that needs to be removed from the cluster until Adhearsion and Asterisk are completely idle. When doing a new deployment (say, an upgrade of Asterisk), you should stop Adhearsion and Asterisk, then start Asterisk first and Adhearsion second.
+The way to protect yourself from this is simple: don't kill a production system forcefully! You should route traffic *around* any Asterisk/Adhearsion instance that needs to be removed from the cluster until Adhearsion and Asterisk are completely idle. When doing a new deployment (say, an upgrade of Asterisk), you should stop Adhearsion and Asterisk, then start Asterisk first and Adhearsion second.
 
 ##SuperManager##
 
