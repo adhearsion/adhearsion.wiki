@@ -1,6 +1,6 @@
 ##Guidelines for this Wiki##
 
-The rule of thumb for contributing documentation is "Ask for forgiveness, not permission" when you're deciding whether to document something. If for some reason your documentation is inappropriate for the wiki, we'll let you know and do something about it. Most of the time though we'll be happy to have your contributions.
+The rule of thumb for contributing documentation is "Ask for forgiveness, not permission" when you're deciding whether to document something. If for some reason your documentation is inappropriate for the wiki, you'll be notified and it will be modified. Most of the time though, your contributions are more than welcome.
 
 ##Guidelines for writing Ruby code##
 
