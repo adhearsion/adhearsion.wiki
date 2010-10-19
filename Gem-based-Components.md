@@ -6,21 +6,18 @@ But you're here because you want to share some cool functionality, or use functi
 
 1. Create
 Start by checking out the minimalist example component at http://github.com/adhearsion/ahn_test_component.  Note the very basic structure: you have a .gemspec file that defines the package and your functionality that lives in "lib/my_component.rb".  Note that the initial file should be named the same as your component, though that is not required.
-
 Follow the standard component format, using "methods_for" to expose methods to Adhearsion's various namespaces.  There are 5 namespaces available:
-
-* :global - Methods defined here are available everywhere in Adhearsion
-* :dialplan - Methods exposed in dialplan.rb
-* :events - Methods exposed in events.rb
-* :rpc - Methods for use in Adhearsion's restful_rpc component
-* :generators - FIXME where is this used?
-
+```ruby
+  :global   # Methods defined here are available everywhere in Adhearsion
+  :dialplan # Methods exposed in dialplan.rb
+  :events  # Methods exposed in events.rb
+  :rpc       # Methods for use in Adhearsion's restful_rpc component
+  :generators # FIXME where is this used?
+```
 2. Share
 Create your project and upload it to Github.  Configure your project to publish to AhnHub by following the instructions at http://ahnhub.com/how
-
 3. Use
 Let's demonstrate this with an example: If you want to use the "ahn_test_component" gem, you would do the following:
-
 ```console
 $ sudo gem install ahn_test_component
 Successfully installed ahn_test_component-0.0.1
