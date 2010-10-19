@@ -22,16 +22,16 @@ Create your project and upload it to Github.  Configure your project to publish 
 Let's demonstrate this with an example: If you want to use the "ahn_test_component" gem, you would do the following:
 
 ```console
-    $ sudo gem install ahn_test_component
-    Successfully installed ahn_test_component-0.0.1
-    1 gem installed
-    Installing ri documentation for ahn_test_component-0.0.1...
-    Installing RDoc documentation for ahn_test_component-0.0.1...
-    $ cd my_ahn_app
-    $ vi config/startup.rb
-    # Add the following line to the config block:
-    # config.add_component "ahn_test_component"
-    # Save and quit
-    ```
+$ sudo gem install ahn_test_component
+Successfully installed ahn_test_component-0.0.1
+1 gem installed
+Installing ri documentation for ahn_test_component-0.0.1...
+Installing RDoc documentation for ahn_test_component-0.0.1...
+$ cd my_ahn_app
+$ vi config/startup.rb
+# Add the following line to the config block:
+# config.add_component "ahn_test_component"
+# Save and quit
+```
 
 That's it!
