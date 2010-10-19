@@ -64,36 +64,25 @@ Here are the steps I followed in PBXConfig of trixbox to call adhearsion.
 
 1. Create a custom destination named 'adhearsion'
 
-    `Custom Destination: custom-adhearsion,999,1`  
-
-    `Description: Adhearsion`  
-
-    `Notes: Transfer calls to ruby adhearsion`  
-
+        Custom Destination: custom-adhearsion,999,1
+        Description: Adhearsion
+        Notes: Transfer calls to ruby adhearsion
 
 2. Open /etc/asterisk/extension_custom.conf and create the following context:
 
-    `[custom-adhearsion]`  
-
-    `exten => 999,1,NoOp( Call sent to adhearsion )`  
-
-    `exten => 999,n,AGI(agi://localhost)`  
-
-   `exten => 999,n,Hangup`  
-
-    `exten => h,1,Hangup`  
-
+        [custom-adhearsion]
+        exten => 999,1,NoOp( Call sent to adhearsion )
+        exten => 999,n,AGI(agi://localhost)
+        exten => 999,n,Hangup
+        exten => h,1,Hangup
 
 3. Create an Inbound Route to the custom application 'adhearsion'
 
 4. Create a context in dialplan.rb of Adhearsion to accept calls from the custom-adhearsion context (note that - has to be replaced by _ in the name of contexts)
 
-    'custom_adhearsion {'  
-
-      '...'  
-
-    '}'  
-
+        custom_adhearsion {'
+          ...
+        }
 
 Internally for testing purposes you may create a Misc Application / feature code 999 to call the custom application 'adhearsion' instead of always testing using inbound route.
 
