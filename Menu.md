@@ -62,11 +62,11 @@ To do database integration, it's recommended to programatically execute methods 
 
 If this second example seems like too much Ruby magic, here's further explanation:
 
-   Employee.find(:all)
+    Employee.find(:all)
 
 effectively does a "SELECT * FROM employees" on the database with ActiveRecord, returning (what you'd think is) an Array. The
 
-   map(&:extension)
+    map(&:extension)
 
 is fanciness that means "replace every instance in this Array with the result of calling extension on that object". Now you have an Array of every extension in the database. The splat operator * before the argument changes the argument from being one argument (an Array) into a sequence of n arguments, where n is the number of items in the Array it's "splatting". Lastly, these arguments are passed to the internal method, the name of a context which will handle dialing this user if one of the supplied patterns matches.
 
