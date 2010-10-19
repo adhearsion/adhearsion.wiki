@@ -64,7 +64,7 @@ Here are the steps I followed in PBXConfig of trixbox to call adhearsion.
 
 1. Create a custom destination named 'adhearsion'
 
-    `Custom Destination: custom-adhearsion,999,1'
+    `Custom Destination: custom-adhearsion,999,1`
     `Description: Adhearsion`
     `Notes: Transfer calls to ruby adhearsion`
 
