@@ -44,13 +44,13 @@ As show above, the 'exten' label is simply a keyword that defines an [extension]
 
 Here, the '_.' is used to [pattern match](http://www.voip-info.org/tiki-index.php?page=Asterisk+Extension+Matching) what is being dialed, may be alphanumeric, and determines when a particular application is invoked. In this particular case, we are stating that this should apply to all extensions in the context.
 
-                      1
-                      n
+                    1
+                    n
 
 As shown above, this represents the [priority](http://www.voip-info.org/wiki/view/Asterisk+priorities) of the dialplan actions. Think of this as order in which the operations will be called.
 
-                            AGI(agi://adhearsion_host)
-                            Hangup
+                          AGI(agi://adhearsion_host)
+                          Hangup
 
 Finally, this represents the [application](http://www.voip-info.org/wiki-Asterisk+-+documentation+of+application+commands) being invoked at that step of the dialplan.
 
