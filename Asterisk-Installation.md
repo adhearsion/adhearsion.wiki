@@ -39,8 +39,8 @@ This [context](http://www.voip-info.org/wiki-Asterisk+Dialplan+Introduction) is 
 
 As show above, the 'exten' label is simply a keyword that defines an [extension](http://www.voip-info.org/tiki-index.php?page=Asterisk%20config%20extensions.conf#DefiningExtensions) in the Asterisk dialplan.
 
-        _.
-        _.
+          _.
+          _.
 
 Here, the '_.' is used to [pattern match](http://www.voip-info.org/tiki-index.php?page=Asterisk+Extension+Matching) what is being dialed, may be alphanumeric, and determines when a particular application is invoked. In this particular case, we are stating that this should apply to all extensions in the context.
 
