@@ -16,9 +16,9 @@ A normal blocking alarm could, by policy, become a non-blocking alarm if a defau
 
 A blocking alarm is one which needs the intervention of a human and usually indicate a tricky failure.
 
-####Examples:####
-  
+####Examples:####  
 
+  
     * What if the Asterisk Manager Interface connection drops and Adhearsion cannot reconnect?
           * Should Adhearsion itself stop gracefully (so it can be restarted) or should it attempt a reconnect?
           * How frequently should it reconnect?
