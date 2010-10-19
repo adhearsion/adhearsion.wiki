@@ -21,6 +21,7 @@ Create your project and upload it to Github.  Configure your project to publish 
 3. Use
 Let's demonstrate this with an example: If you want to use the "ahn_test_component" gem, you would do the following:
 
+```console
     $ sudo gem install ahn_test_component
     Successfully installed ahn_test_component-0.0.1
     1 gem installed
@@ -31,5 +32,6 @@ Let's demonstrate this with an example: If you want to use the "ahn_test_compone
     # Add the following line to the config block:
     # config.add_component "ahn_test_component"
     # Save and quit
+    ```
 
 That's it!
