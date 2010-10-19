@@ -16,15 +16,15 @@ A normal blocking alarm could, by policy, become a non-blocking alarm if a defau
 
 A blocking alarm is one which needs the intervention of a human and usually indicate a tricky failure.
 
-####Examples:####  
-
+####Examples:####
   
     * What if the Asterisk Manager Interface connection drops and Adhearsion cannot reconnect?
           * Should Adhearsion itself stop gracefully (so it can be restarted) or should it attempt a reconnect?
           * How frequently should it reconnect?
           * At what point does it give up trying to reconnect?
           * What if a call comes in during that time it's reconnecting?
-    * What if the events.rb subsystem's average event processing rate is too slow (possibly because of IO latency) and the events are enormously backlogged?
+    * What if the events.rb subsystem's average event processing rate is too slow (possibly because of IO latency) and the 
+      events are enormously backlogged?
     * What if one of your components has a serious problem when it's initialized?
 
 These are tricky questions that can only be answered on a per-application basis.
