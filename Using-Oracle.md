@@ -1,7 +1,7 @@
 When Adhearsion initializes Active Record, it does two minor things which probably cause it to differ from most uses of Active Record:
 
-    * Before each call, it calls `ActiveRecord::Base.verify_active_connections`!
-    * While initializing, it enables concurrency through `ActiveRecord::Base.allow_concurrency = true`
+* Before each call, it calls `ActiveRecord::Base.verify_active_connections`!
+* While initializing, it enables concurrency through `ActiveRecord::Base.allow_concurrency = true`
 
 The Oracle adapter would mysteriously fail to properly service any SQL statement when used with Adhearsion, though the same logic could be broken out of Adhearsion into a separate file and work fine.
 
