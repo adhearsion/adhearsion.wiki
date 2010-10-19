@@ -25,10 +25,13 @@ Successfully installed ahn_test_component-0.0.1
 Installing ri documentation for ahn_test_component-0.0.1...
 Installing RDoc documentation for ahn_test_component-0.0.1...
 $ cd my_ahn_app
-$ vi config/startup.rb
-# Add the following line to the config block:
-# config.add_component "ahn_test_component"
-# Save and quit
 ```
+From here you'll want to edit two files:
+In config/startup.rb add a line similar to this:
+  ```console
+  config.add_component "ahn_test_component"
+  ```
+And then create a file in config/components/ahn_test_component.yml that contains any configuration needed by the component.
+TODO: Add a Rake task to copy a default component config into config/components.
 
 That's it!
