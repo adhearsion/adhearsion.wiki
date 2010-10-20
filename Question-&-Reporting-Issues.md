@@ -4,7 +4,7 @@
 
 ##IRC##
 
-#adhearsion @ [irc.freenode.net](http://freenode.net/)
+Channel `#adhearsion` @ [irc.freenode.net](http://freenode.net/)
 
 ##Issue Tracker##
 
