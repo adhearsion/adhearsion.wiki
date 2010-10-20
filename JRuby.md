@@ -51,39 +51,3 @@ When Adhearsion is running with JRuby, you can simply `require` a .jar file. If 
 
     connection = XMPPConnection.new("jabber.org")
     connection.login "user", "password"
-
-
-Browse Space
-
-- Pages
-- News
-- Labels
-- Attachments
-- Bookmarks
-- Mail
-- Advanced
-- Activity
-	
-Explore Confluence
-
-- Popular Labels
-- Notation Guide
-	
-Your Account
-
-Log In
-
-or Sign Up  
-	
-Other Features
-
-    * View a printable version of the current page.
-    *
-    *
-
-	
-Add Content
-
-
-Powered by Atlassian Confluence 2.10, the Enterprise Wiki.
-Bug/feature request - Contact administrators
