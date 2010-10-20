@@ -1,1 +1,1 @@
-[[http://docs.adhearsion.com/download/attachments/688265/HowAdhearsionWorks.jpg]]
+[[images/HowAdhearsionWorks.jpg]]
