@@ -1,8 +1,11 @@
 ##Subscribe##
 
-[iTunes](itpc://adhearsion.blip.tv/rss/itunes/)
-[Miro](http://subscribe.getmiro.com/?url1=http://adhearsion.blip.tv/rss)
-[Pando](http://adhearsion.blip.tv/rss/pando)
+[iTunes](itpc://adhearsion.blip.tv/rss/itunes/)  
+
+[Miro](http://subscribe.getmiro.com/?url1=http://adhearsion.blip.tv/rss)  
+
+[Pando](http://adhearsion.blip.tv/rss/pando)  
+
 
 ##Contributing to Adhearsion##
 
