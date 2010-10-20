@@ -36,7 +36,7 @@ You may process each event as it comes into the` events.rb` file and then evalua
 
 ##Events Available in Asterisk##
 
-May be found [here](http://www.voip-info.org/wiki/view/asterisk+manager+events).
+Can be found [here](http://www.voip-info.org/wiki/view/asterisk+manager+events).
 
 ##Using Events Outside of Adhearsion##
 
