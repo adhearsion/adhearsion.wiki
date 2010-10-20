@@ -93,5 +93,5 @@ Once the call is authenticated by the small Adhearsion app in Step 2, extensions
 
 ###Improvement possibilities###
 
-    * Send back the "authentication accepted" before an AGI call comes in
-    * Have a signal which semantically means "You must upgrade Adhearsion and/or the sandbox component to use the sandbox now"
+* Send back the "authentication accepted" before an AGI call comes in
+* Have a signal which semantically means "You must upgrade Adhearsion and/or the sandbox component to use the sandbox now"
