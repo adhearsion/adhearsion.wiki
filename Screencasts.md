@@ -21,7 +21,7 @@ Jay Phillips covers:
 
 Here are more links:
 
-* Github: [http://github.com(http://github.com)]
+* Github: [http://github.com](http://github.com)
 * Adhearsion: [http://adhearsion.com](http://adhearsion.com)
 * Adhearsion Docs: [http://docs.adhearsion.com](http://docs.adhearsion.com)
 * Git help: [http://git-scm.com](http://git-scm.com)
