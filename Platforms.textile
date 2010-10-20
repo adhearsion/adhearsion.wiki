@@ -4,6 +4,7 @@ h3. Asterisk:
 
 * 1.4
 * 1.6.x
+* 1.8
 
 h3. Ruby VMs:
 
