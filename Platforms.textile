@@ -17,7 +17,6 @@ h2. Known to work (but not necessarily well tested):
 h3. Asterisk:
 
 * 1.2
-* 1.8-beta
 
 h3. Ruby VMs:
 
