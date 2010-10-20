@@ -19,7 +19,7 @@ Installing JRuby is quite easy and involves.
 * [Download](http://dist.codehaus.org/jruby) the latest JRuby release
 * Unpack it
 * Add the <jruby-dir>/bin directory to your path
-* Have fun!
+* Have fun! 
 
     jruby -v
     jruby 1.1.6 (ruby 1.8.6 patchlevel 114) (2008-12-17 rev 8388) [x86_64-java]
