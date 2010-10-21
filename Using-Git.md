@@ -10,12 +10,12 @@ The table below maps Subversion checkouts and updates to the git equivalents:
 
 <table>
   <tr>
-      <td>svn checkout svn://svn.my_domain.com/trunk</td>
-      <td>git clone git://github.com/jicksta/adhearsion.git</td>
+      <th>svn checkout svn://svn.my_domain.com/trunk</th>
+      <th>git clone git://github.com/jicksta/adhearsion.git</th>
   </tr>
   <tr>
-      <td>svn update</td>
-      <td>git pull</td>
+      <th>svn update</th>
+      <th>git pull</th>
   </tr>
 </table>
 
