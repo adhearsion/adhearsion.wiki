@@ -1,4 +1,4 @@
-There are many [examples of using Adhearsion](http://adhearsion.com/examples) on the main [Adhearsion website](http://adhearsion.com/) on the Examples page.
+There are many [Adhearsion examples](http://adhearsion.com/examples) on the main [Adhearsion website](http://adhearsion.com/).
 
 ##Examples To Do List##
   
