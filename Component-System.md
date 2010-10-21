@@ -1,12 +1,11 @@
-The Component System in Adhearsion is now vastly improved over the previous Helpers (now deprecated) available through Adhearsion 0.7.7. The component system is designed to provide an easy interface to developing plug-ins for Adhearsion that may be easily shared among the Adhearsion community. You may see a community member discuss their implementation experience [here](http://jaysonvaughn.wordpress.com/2009/02/04/queuestatus-component-for-adhearsion/).
+The Component System in Adhearsion is now vastly improved over the previous Helpers (now deprecated) available through Adhearsion 0.7.7. The component system is designed to provide an easy interface for developing plug-ins for Adhearsion that can be easily shared among the Adhearsion community. You can see a community member discuss their implementation experience [here](http://jaysonvaughn.wordpress.com/2009/02/04/queuestatus-component-for-adhearsion/).
 
 ##Method-based##
 
 The most significant difference over the old component system is the removal of strict OOP. This was done for a few reasons:
 
 * When someone wishes to simply add a new dialplan method, it's unnecessary to encapsulate that into an object
-* When forcing everyone to instantiate classes that only exist as a framework requirement, the chosen variables names to which these objects are
-   assigned are meaningless and don't carry any additional meaning over the function name. For example: HelpCommand.help
+* When forcing everyone to instantiate classes that only exist as a framework requirement, the chosen variable names assigned to these objects are meaningless and don't carry any additional meaning over the function name. For example: HelpCommand.help
 * When exposing components to the world via distributed computing, custom objects are not really an option
 
 ##Scoped methods##
@@ -42,11 +41,11 @@ The most significant difference over the old component system is the removal of 
 
     end
 
-Methods defined in a scope will have full access to other methods in that scope. For example, `methods_for(:dialplan)` will can execute dialplan methods directly by doing `play()`, `menu()`, etc. The object in which they're executed is actually the Call.
+Methods defined in a scope will have full access to other methods in that scope. For example, `methods_for(:dialplan)` can execute dialplan methods directly via `play()`, `menu()`, etc. The object in which they're executed is actually the Call.
 
 ##Finding method scopes##
 
-Below are a list of currently supported method scopes but this list may change. To get the latest list for your particular installation, type `rake method_scopes`
+Below is a list of currently supported method scopes but this list may change. To get the latest list for your particular installation, type `rake method_scopes`
 
 * :dialplan
 * :events
@@ -58,22 +57,22 @@ Below are a list of currently supported method scopes but this list may change. 
 
 When you define methods for multiple scopes, make sure all of your methods are available to those scopes.
 
-##Referencing methods outside of your scope.##
+##Referencing methods outside of your scope##
 
 Let's say you want your `:dialplan` method to also be shared by `:rpc`. In this scenario, consider two things:
 
 * The scopes of these methods will be very different. Methods may appear to be the same but actually be completely different.
-* For example, if you have a method shared in both `:dialplan` and `:rpc` named `:fo`o and it invokes the hangup method, for `:rpc` your Adhearsion app must specify a call or channel to hangup, while in `:dialplan` it can assume you mean to hangup the current call.
+* For example, if you have a method shared in both `:dialplan` and `:rpc` named `:foo` and it invokes the hangup method, for `:rpc` your Adhearsion app must specify a call or channel to hangup, while in `:dialplan` it can assume you mean to hangup the current call.
 
 ##Method conflicts##
 
-All recognized method conflicts will raise warnings when the Adhearsion application initializes. The actual precedence will actually be handled by Ruby itself.
+All recognized method conflicts will raise warnings when the Adhearsion application initializes. The actual precedence will be handled by Ruby itself.
 
 ##Constants##
 
 When you define a constant in a component, it will be available in the root namespace. A constant in Ruby begins with a capital letter.
 
-Because a constant in the root namespace is globally accessible, you can use the constant in any methods you define in your scopes.
+Because a constant in the root namespace is globally accessible, you can use the constant in any methods you define in your scopes:
 
     # components/constants_are_cool/constants_are_cool.rb
     MyClientObject = SpecialClientObject.connect "localhost"
@@ -122,7 +121,7 @@ Because the `redefine_foobar` method can be called from different Threads, two t
 This will ensure only one Thread can execute foobar at a time. If you can avoid it, try no to share state or only share constants which are frozen().
 Configuration
 
-Every component has its own [YAML](http://docs.adhearsion.com/display/adhearsion/YAML) configuration file named after the component which should be in the component's directory. If the component's name is "phone_hero", the configuration filename would be "phone_hero.yml".
+Every component has its own [YAML](http://github.com/adhearsion/adhearsion/wiki/YAML) configuration file named after the component which should be in the component's directory. If the component's name is "phone_hero", the configuration filename would be "phone_hero.yml".
 
 Example configuration file:
 
@@ -149,7 +148,7 @@ Warning: Do NOT load your configuration file manually. Your component may be ins
 
 ##Reusing code via the :rpc scope##
 
-Writing methods in the `:rpc` scope can be a great way to have other processes reuse the code assets you developed for your Adhearsion application. If you wish to generate HTML documentation for the `:rpc` methods exposed in your Adhearsion application, type `rake doc:rpc`. This will create a doc-rpc folder of YARD-generated docs.
+Writing methods in the `:rpc` scope can be a great way to have other processes reuse the code assets you developed for your Adhearsion application. If you want to generate HTML documentation for the `:rpc` methods exposed in your Adhearsion application, type `rake doc:rpc`. This will create a doc-rpc folder of YARD-generated docs.
 
 These methods can be invoked via DRb using Adhearsion's internal DRb support. Some components (such as the restful_rpc component) expose Adhearsion's internal RPC system to new protocols.
 
@@ -171,9 +170,9 @@ Note: a more sophisticated "killer_tofu" component may have the following struct
 
 ##Managing lifecycles of servers and objects##
 
-Because OOP is a totally valid and useful paradigm for software development, it's not compromised in the new component system, despite its scoped method-based paradigm. Also, you may want your component to start up new servers.
+Because [OOP](http://en.wikipedia.org/wiki/Object-oriented_programming) is a totally valid and useful paradigm for software development, it's not compromised in the new component system, despite its scoped method-based paradigm. Also, you may want your component to start up new servers.
 
-###Don't forget to do shutdown your resources!###
+###Don't forget to shutdown your resources!###
 
 If you start a server, you should register a shutdown hook. For example:
 
@@ -190,7 +189,7 @@ The Adhearsion logging system is meant to be very easy for virtually all parts o
 * Namespace
 * Logging level
 
-Both of these are optional. Here is an example omitting both of these:
+Both of these are optional. Here's an example omitting both of these:
 
     ahn_log "Testing 123"
 
@@ -218,30 +217,11 @@ The component system has a built-in testing framework which lets you provide qua
 
 ##Example spec##
 
-Adhearsion has a built-in RSpec helper classes and modules which can make your life easier when testing your components. The best way to learn how to use it is by example. When you create an application, take a look at the `components/disabled/restful_rpc/spec/restful_rpc_spec.rb` file for an example of a well-tested component.
-
-##Component spec helpers##
-
-Must absorb all of ActiveRecord's testing stuff. Fixtures, etc. Are there any really awesome patterns I should use? fixture_scenarios?
-
-* global
-  * should_log_with_message_matching(regexp)
-* :dialplan
-  * call - Instance of a Call
-* :events
-  * Causality Specs. Concurrency-based specs
-* :generators
-  * should execute_shell_command()
-
-##Custom method scopes##
-
-What if you have a special and super-sophisticated component in which you want users to basically extend it with your own component system?
-
-You must define a `component_scope_name` method in your method context so the components can do some scope-specific logic if necessary.
+Adhearsion has built-in RSpec helper classes and modules which can make your life easier when testing your components. The best way to learn how to use it is by example. When you create an application, take a look at the `components/disabled/restful_rpc/spec/restful_rpc_spec.rb` file for an example of a well-tested component.
 
 ##How does it work?##
 
-This new component system is a great example of Ruby's dynamism and power. Methods are completely tangible and manipulable. In this section, I'm going to dive into deep Ruby jargon to explain this system.
+This new component system is a great example of Ruby's dynamism and power; methods are completely tangible and manipulable. 
 
 The `methods_for()` method instantiates a new anonymous Module by doing `Module.new` and then `module_evals` the block given to it in that module. It then gives Adhearsion's ComponentMethodScopeManager the Module and tells it which Symbols the particular Module is for.
 
@@ -255,7 +235,7 @@ which will simply move your component to the components/disabled folder, creatin
 
 ###Splitting a Component .rb File###
 
-Sometimes you will want to breakdown your `component.rb` file into pieces to make them more manageable. You may not simply split them up and do a require, but you must use the Component subsystem of Adhearsion to load them. So, for example, if you wanted to break up your component into files grouped by each type of `methods_for` you could do something like this:
+Sometimes you want to breakdown your `component.rb` file into pieces to make them more manageable. You cannot simply split them up and do a require, but you must use the Component subsystem of Adhearsion to load them. So, for example, if you wanted to break up your component into files grouped by each type of `methods_for`, you could do something like this:
 
     Components.component_manager.load_file File.expand_path(File.dirname(__FILE__) + "/lib/dialplan.rb")
     Components.component_manager.load_file File.expand_path(File.dirname(__FILE__) + "/lib/events.rb")
