@@ -1,7 +1,7 @@
 1. Make sure all tests pass
 2. Ensure documentation is up-to-date
-  1. CHANGELOG
-  2. API docs
+   1. CHANGELOG
+    2. API docs
 3. Tag version number on Git and push
 4. Package gem and publish to rubygems.org
 5. Prepare release announcement and send to:
