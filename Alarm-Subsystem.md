@@ -8,7 +8,7 @@ The alarm subsystem will allow this recovery logic to be predicted and prepared 
 
 ###Non-blocking alarms###
 
-A non-blocking alarm is mostly available today with the events.rb file. With events.rb you can register callbacks to handle certain named events that happen within your application. A non-blocking alarm is a kind of event which **should** be available to a human if need be.
+A non-blocking alarm is mostly available today with the **events.rb** file. With events.rb, you can register callbacks to handle certain named events that happen within your application. A non-blocking alarm is a kind of event which **should** be available to a human if need be.
 
 A normal blocking alarm could, by policy, become a non-blocking alarm if a default recovery mode is specified.
 
@@ -22,7 +22,7 @@ A blocking alarm is one which needs the intervention of a human and usually indi
   * Should Adhearsion itself stop gracefully (so it can be restarted) or should it attempt a reconnect?
   * How frequently should it reconnect?
   * At what point does it give up trying to reconnect?
-  * What if a call comes in during that time it's reconnecting?
+  * What if a call comes in during the time it's reconnecting?
 * What if the events.rb subsystem's average event processing rate is too slow (possibly because of IO latency) and the 
   events are enormously backlogged?
 * What if one of your components has a serious problem when it's initialized?
