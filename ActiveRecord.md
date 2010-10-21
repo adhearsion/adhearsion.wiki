@@ -4,7 +4,7 @@ The Adhearsion code base from the [git](http://git-scm.com/about) repository all
 
 ##Integrating with an existing Rails application##
 
-If you have already created models for your Rails web application and are looking to use Adhearsion with your existing application, Adhearsion lets you point your project to an existing Rails directory path. When this happens your Adhearsion code will gain access to your database configurations, your model classes and all of the business logic containted therein. If your Rails app adheres to the 'Fat models, thin controllers' then you maximize the resuse of your model classes with Adhearsion.
+If you already created models for your Rails web application and are looking to use Adhearsion with your existing application, Adhearsion lets you point your project to an existing Rails directory path. When this happens, your Adhearsion code will gain access to your database configurations, your model classes and all of the business logic contained therein. If your Rails app adheres to 'Fat models, thin controllers', then you maximize the reuse of your model classes with Adhearsion.
 
 See the [Rails Integration](http://docs.adhearsion.com/display/adhearsion/Rails+Integration) page for further instruction.
 
@@ -12,19 +12,19 @@ See the [Rails Integration](http://docs.adhearsion.com/display/adhearsion/Rails+
 
 The `enable_database` option allows you manually connect Active Record to a database. The model files are loaded via the `.ahnrc` "models" property.
 
-It is **not possible** to `enable_rails` and `enable_database` at the same time. When you enable Rails, it will automatically connect to same database Rails does and load the Rails app's models. Doing `enable_database` does not load any of the Rails framework and instead loads your local models referenced in `.ahnrc`.
+It is **not possible** to `enable_rails` and `enable_database` at the same time. When you enable Rails, it will automatically connect to the same database Rails does and will load the Rails app's models. Doing `enable_database` does not load any of the Rails framework and instead loads your local models referenced in `.ahnrc`.
 
 ##Choosing a database##
 
 The adapters most battle-tested with Active Record are the sqlite3, PostgreSQL and MySQL adapters, but Adhearsion supports all adapters that ActiveRecord does.
 
-After that, make sure that you have set a correct path to the home directory of your application and properly set the environment you want your Adhearsion project to access. Be sure to properly change the environment option if you are testing or staging your Adhearsion application and then you later plan to use the production settings of your RoR application. The :env option tells adhearsion which environment settings to use from your RoR config/database.yml file.
+After that, make sure that you set a correct path to the home directory of your application and properly set the environment you want your Adhearsion project to access. Be sure to properly change the environment option if you are testing or staging your Adhearsion application and later plan to use the production settings of your RoR application. The `:env` option tells Adhearsion which environment settings to use from your RoR `config/database.yml` file.
 
 ##Models##
 
-By default Adhearsion will load models from the `models/` direction relative to the root of your Adhearsion project. This is specified in the "models" section of the `.ahnrc` file, a hidden configuration file in the root of your Adhearsion application.
+By default, Adhearsion will load models from the `models/` direction relative to the root of your Adhearsion project. This is specified in the "models" section of the `.ahnrc` file, a hidden configuration file in the root of your Adhearsion application.
 
-Each file within your models directory should be named after the class it encapsulates. For example, if you have a `SupportAgent` Active Record class, its filename should be `support_agent.rb` by convention.
+Each file within your models directory should be named after the class it encapsulates. For example, if you have a **SupportAgent** Active Record class, its filename should be `support_agent.rb` by convention.
 
     class User < ActiveRecord::Base
       has_many :numbers
@@ -47,6 +47,6 @@ Below is a common usage example:
 
 ##Accessing data##
 
-This is no place for a comprehensive tutorial on databases, ORMs or Active Record, but for the sake of consistency, a cursory explanation will be provided here.
+While this isn't the place for a comprehensive tutorial on databases, ORMs or Active Record, for the sake of consistency a short explanation will be provided here.
 
-Because Ruby is a very dynamic programming language, Active Record will dynamically create column names behind-the-scenes for you on your models. The representation is that the table is a class while each row is an instantiated object of that class. Active Record also guesses your table name based on the name of your class if you follow Active Record's constraint of table naming (ie - plural table names, etc).
+Because Ruby is a very dynamic programming language, Active Record will dynamically create column names behind-the-scenes for you on your models. The representation is that the table is a class, while each row is an instantiated object of that class. Active Record also guesses your table name based on the name of your class *if* you follow Active Record's constraint of table naming (ie - plural table names, etc).
