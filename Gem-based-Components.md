@@ -32,7 +32,8 @@ Installing RDoc documentation for ahn_test_component-0.0.1...
 $ cd my_ahn_app
 ```
 From here you'll want to edit two files:
-In config/startup.rb add a line similar to this:
+In config/startup.rb add a line similar to this:  
+
 ```
   config.add_component "ahn_test_component"
 ```  
