@@ -56,71 +56,71 @@ For example: when requesting a list of SIP peers you will get an immediate respo
 
 What is unknown is whether Asterisk will ever interleave other events within the stream of Causal event responses.  This has never been observed in the wild, but may still be possible.
 
-Here is an example of a complete Causal event request and response:
+Here is an example of a complete Causal event request and response (note again that ">>>" indicates data sent to Asterisk while "<<<" is data received from Asterisk):
 
-    Action: coreshowchannels
-    ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
+    >>>Action: coreshowchannels
+    >>>ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
     
-    Response: Success
-    ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
-    EventList: start
-    Message: Channels will follow
+    <<<Response: Success
+    <<<ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
+    <<<EventList: start
+    <<<Message: Channels will follow
     
-    Event: CoreShowChannel
-    ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
-    Channel: SIP/127.0.0.1-00000013
-    UniqueID: 1287686437.19
-    Context: adhearsion
-    Extension: 23432
-    Priority: 2
-    ChannelState: 6
-    ChannelStateDesc: Up
-    Application: AGI
-    ApplicationData: agi://localhost:1050/default
-    CallerIDnum: blink
-    Duration: 00:00:00
-    AccountCode: 
-    BridgedChannel: 
-    BridgedUniqueID: 
+    <<<Event: CoreShowChannel
+    <<<ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
+    <<<Channel: SIP/127.0.0.1-00000013
+    <<<UniqueID: 1287686437.19
+    <<<Context: adhearsion
+    <<<Extension: 23432
+    <<<Priority: 2
+    <<<ChannelState: 6
+    <<<ChannelStateDesc: Up
+    <<<Application: AGI
+    <<<ApplicationData: agi://localhost:1050/default
+    <<<CallerIDnum: blink
+    <<<Duration: 00:00:00
+    <<<AccountCode: 
+    <<<BridgedChannel: 
+    <<<BridgedUniqueID: 
     
-    Event: CoreShowChannel
-    ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
-    Channel: SIP/127.0.0.1-00000012
-    UniqueID: 1287686427.18
-    Context: adhearsion
-    Extension: 23432
-    Priority: 2
-    ChannelState: 6
-    ChannelStateDesc: Up
-    Application: Playback
-    ApplicationData: demo-congrats
-    CallerIDnum: blink
-    Duration: 00:00:09
-    AccountCode: 
-    BridgedChannel: 
-    BridgedUniqueID: 
+    <<<Event: CoreShowChannel
+    <<<ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
+    <<<Channel: SIP/127.0.0.1-00000012
+    <<<UniqueID: 1287686427.18
+    <<<Context: adhearsion
+    <<<Extension: 23432
+    <<<Priority: 2
+    <<<ChannelState: 6
+    <<<ChannelStateDesc: Up
+    <<<Application: Playback
+    <<<ApplicationData: demo-congrats
+    <<<CallerIDnum: blink
+    <<<Duration: 00:00:09
+    <<<AccountCode: 
+    <<<BridgedChannel: 
+    <<<BridgedUniqueID: 
     
-    Event: CoreShowChannel
-    ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
-    Channel: SIP/127.0.0.1-00000011
-    UniqueID: 1287686417.17
-    Context: adhearsion
-    Extension: 23432
-    Priority: 2
-    ChannelState: 6
-    ChannelStateDesc: Up
-    Application: Playback
-    ApplicationData: demo-congrats
-    CallerIDnum: blink
-    Duration: 00:00:19
-    AccountCode: 
-    BridgedChannel: 
-    BridgedUniqueID: 
+    <<<Event: CoreShowChannel
+    <<<ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
+    <<<Channel: SIP/127.0.0.1-00000011
+    <<<UniqueID: 1287686417.17
+    <<<Context: adhearsion
+    <<<Extension: 23432
+    <<<Priority: 2
+    <<<ChannelState: 6
+    <<<ChannelStateDesc: Up
+    <<<Application: Playback
+    <<<ApplicationData: demo-congrats
+    <<<CallerIDnum: blink
+    <<<Duration: 00:00:19
+    <<<AccountCode: 
+    <<<BridgedChannel: 
+    <<<BridgedUniqueID: 
     
-    Event: CoreShowChannelsComplete
-    EventList: Complete
-    ListItems: 3
-    ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
+    <<<Event: CoreShowChannelsComplete
+    <<<EventList: Complete
+    <<<ListItems: 3
+    <<<ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
 
 One place you can still get in danger is that the terminator event may not have the same name as the request.  Most terminator names can be determined by taking the action name ("CoreShowChannels" in this example) and adding the word "Complete".  There are exceptions to this however.  The biggest exception is "SIPPeers" and "IAXPeers", both of which are terminated with "PeerListComplete".  This information is current as of Asterisk 1.6.2, but may be changed to be consistent with the other commands by Asterisk 1.8.
 
