@@ -1,1 +1,0 @@
-Planned abstraction to accommodate alternative telephony APIs (FreeSWITCH, Yate, etc):
