@@ -21,11 +21,9 @@ This will allow any executer of this dialplan to properly route the phone number
 
 ##Defining Call Routes##
 
-This page is still a stub. I'll flesh it out as I have time.
+This page is still a stub.
 
 ##Experimental Syntax##
-
-This page is just a place for me to throw ideas out there. When I settle on something I'll remove this page.
 
 	provider {
   	  name :voxbone
