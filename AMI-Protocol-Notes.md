@@ -124,5 +124,5 @@ Here is an example of a complete Causal event request and response:
 
 One place you can still get in danger is that the terminator event may not have the same name as the request.  Most terminator names can be determined by taking the action name ("CoreShowChannels" in this example) and adding the word "Complete".  There are exceptions to this however.  The biggest exception is "SIPPeers" and "IAXPeers", both of which are terminated with "PeerListComplete".  This information is current as of Asterisk 1.6.2, but may be changed to be consistent with the other commands by Asterisk 1.8.
 
-One other notable exception is that the causal command "DBGet" command, introduced around Asterisk 1.6, does not send a causal event terminator at all.  This issue is fixed in Asterisk 1.8.
+One other notable exception is that the causal command "DBGet", introduced around Asterisk 1.6, does not send a causal event terminator at all.  This issue is fixed in Asterisk 1.8.
 
