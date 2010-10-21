@@ -5,7 +5,7 @@ An Adhearsion application running with JRuby has all of the following benefits:
 * Full integration with the Java standard library and all third-party libraries. Examples:
   * Using ActiveRecord or Hibernate with JDBC to connect to an obscure legacy database
   * Using [Smack](http://www.igniterealtime.org/projects/smack) for solid [XMPP](http://en.wikipedia.org/wiki/Xmpp) support
-  * Potentially write dialplans in Java or even other Java languages such as Javascript, Python, etc.
+  * Potentially write dialplans in Java or even other Java languages such as JavaScript, Python, etc.
 * Use Java with much cleaner syntax than normal
 * Native-threading
 * [Foreign Function Interface](http://en.wikipedia.org/wiki/Foreign_function_interface) (FFI) support using [Java Native Interface](http://en.wikipedia.org/wiki/Java_Native_Interface) (JNI)
@@ -13,7 +13,7 @@ An Adhearsion application running with JRuby has all of the following benefits:
 
 ##Installing JRuby##
 
-Installing JRuby is quite easy and involves.
+Installing JRuby is quite easy and involves the following:
 
 * Ensure you have a recent JDK, version 1.4 or greater
 * [Download](http://dist.codehaus.org/jruby) the latest JRuby release
@@ -30,7 +30,7 @@ A nice [Getting Started](http://wiki.jruby.org/wiki/Getting_Started) tutorial wi
 
 JRuby has its own, separate gem repository and requires gems be installed using its own gem executable. If you have the normal Ruby interpreter installed on your system and wish for the global gem command to point to that, you can symlink the JRuby gem command to `/usr/local/bin/jem` to distinguish them.
 
-Adhearsion has a separate `jahn` executable with a shebang line of `#!/usr/bin/env jruby`. If your jruby is available in your path, you can simply execute jahn directly as you would the ahn command.
+Adhearsion has a separate `jahn` executable with a shebang line of `#!/usr/bin/env jruby`. If your jruby is available in your path, you can simply execute `jahn` directly as you would the `ahn` command.
 
     jahn start /path/to/my/app
 
