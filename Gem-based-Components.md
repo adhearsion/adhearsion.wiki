@@ -10,10 +10,10 @@ Start by checking out the minimalist example component at [http://github.com/adh
 
 Follow the standard component format, using `methods_for` to expose methods to Adhearsion's various namespaces.  There are 5 namespaces available:
 ```ruby
-  :global   # Methods defined here are available everywhere in Adhearsion
-  :dialplan # Methods exposed in dialplan.rb
-  :events  # Methods exposed in events.rb
-  :rpc       # Methods for use in Adhearsion's restful_rpc component
+  :global     # Methods defined here are available everywhere in Adhearsion
+  :dialplan   # Methods exposed in dialplan.rb
+  :events     # Methods exposed in events.rb
+  :rpc        # Methods for use in Adhearsion's restful_rpc component
   :generators # FIXME where is this used?
 ```
 ##2. Share##
