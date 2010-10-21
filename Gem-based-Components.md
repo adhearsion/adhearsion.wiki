@@ -1,12 +1,12 @@
-This page describes how to create, distribute and use Adhearsion Components via Rubygems.
+This page describes how to create, distribute and use Adhearsion Components via RubyGems.
 
-Rubygems is a packaging system for Ruby libraries.  For more information visit [http://rubygems.org](http://rubygems.org).
+RubyGems is a packaging system for Ruby libraries.  For more information visit [http://rubygems.org](http://rubygems.org).
 
 Starting with Adhearsion 1.0, the re-usable plugins known as "components" can be distributed as Gems.  
 
 ##1. Create##
 
-Start by checking out the minimalist example component at [http://github.com/adhearsion/ahn_test_component](http://github.com/adhearsion/ahn_test_component).  Note the very basic structure: you have a **.gemspec** file that defines the package and your functionality that lives in `lib/my_component.rb`.  The initial file should be named the same as your component, though it's not required.
+Start by checking out the minimalist example component at [http://github.com/adhearsion/ahn_test_component](http://github.com/adhearsion/ahn_test_component).  Note the very basic structure: you have a **.gemspec** file that defines the package and your functionality that lives in `lib/my_component.rb`.  The initial file should be named the same as your component, though it is not required.
 
 Follow the standard component format, using `methods_for` to expose methods to Adhearsion's various namespaces.  There are 5 namespaces available:
 ```ruby
@@ -18,7 +18,9 @@ Follow the standard component format, using `methods_for` to expose methods to A
 ```
 ##2. Share##
 
-Create your project and upload it to Github.  Configure your project to publish to AhnHub by following the instructions at [http://ahnhub.com/how](http://ahnhub.com/how)
+Making your component easy to install is as easy as pushing changes with Git.  [http://rubygems.org/pages/gem_docs](See the RubyGems documentation) on publishing gems into their repositories.
+
+If your project is hosted on Github you can get extra exposure and let the community know about your amazing new component by publishing on [http://ahnhub.com](AhnHub.com).  Instructions can be found at [http://ahnhub.com/how](http://ahnhub.com/how)
 
 ##3. Use##
 
