@@ -1,10 +1,10 @@
-A "dialplan" in the Adhearsion world of telecom terminology means "the call flow logic which controls phone calls". Virtually all Adhearsion applications have a file named `dialplan.rb` in the app's root directory and is invoked in response to an [AGI](http://www.voip-info.org/wiki-Asterisk+AGI) call from Asterisk. This page is an overview of the `dialplan.rb` and how to use it effectively in your application.
+A "dialplan" in the Adhearsion world of telecom terminology means "the call flow logic which controls phone calls". Virtually all Adhearsion applications have a file named **dialplan.rb** in the app's root directory and is invoked in response to an [AGI](http://www.voip-info.org/wiki-Asterisk+AGI) call from Asterisk. This page is an overview of dialplan.rb and how to use it effectively in your application.
 
 Before the dialplan can be executed, you must ensure Asterisk has been installed and configured properly. See the [Asterisk Installation](http://github.com/adhearsion/adhearsion/wiki/Asterisk-Installation) page for help.
 
-##The Dialplan at a glance##
+##The dialplan at a glance##
 
-To jump right in, let's analyze the following Adhearsion dialplan:
+To jump right in, analyze the following Adhearsion dialplan:
 
     internal {
       play 'hello-world'
@@ -20,9 +20,7 @@ To jump right in, let's analyze the following Adhearsion dialplan:
 
 ##Notes on terminology##
 
-There exists little unanimous support for anything in the telephony world and Adhearsion's use of some terms has been criticized by orthodox telephony engineers. The official position of the Adhearsion project is that telephony terminology in general sucks and Adhearsion has no reservations about repurposing words, even if it breaks a tradition that's been in place for half a century.
-
-The term "dial plan" in traditional telephony circles usually means a set of (usually static) digit patterns which a particular phone considers to be valid. In traditional telephony jargon, Adhearsion's dialplan would be IVR code, but it's strongly recommended to never use the term IVR in the context of Adhearsion simply because it's a legacy jargon that Adhearsion tries to distance itself from for simplicity's sake.
+The term "dial plan" in traditional telephony circles usually means a set of (usually static) digit patterns which a particular phone considers to be valid. In traditional telephony jargon, Adhearsion's dialplan would be IVR code, but IVR is a rarely used term in the context of Adhearsion.
 
 Also note that the term "dialplan" shouldn't be spelled "dial plan" and shouldn't be capitalized. It's one word because Adhearsion assigns it a special meaning.
 
@@ -68,7 +66,7 @@ Also note that the term "dialplan" shouldn't be spelled "dial plan" and shouldn'
 
 ##Specifying more than one dialplan file##
 
-You may want to segment your lengthy dialplan into more than one file. To do this, you may edit the `.ahnrc` file that is in the root directory of your Adhearsion project. By default, the following configuration is in the `.ahnrc` file:
+You might want to segment your lengthy dialplan into more than one file. In order to do this, you can edit the *.ahnrc* file in the root directory of your Adhearsion project. By default, the following configuration is in the .ahnrc file:
 
     dialplan: dialplan.rb
 
@@ -82,15 +80,15 @@ Adhearsion contexts are ways of defining entry points for calls to begin in the 
 
 ###Asterisk contexts with underscores.###
 
-When a call comes into Adhearsion from `extensions.conf`, Adhearsion will automatically execute its own context which carries the same name as from `extensions.conf`. This creates a small incompatibility in Asterisk's acceptance of dashes as a context name. Adhearsion works around this by automatically converting any dashes to underscores. For example, the `extensions.conf` context name "my-context" would execute the Adhearsion context "my_context".
+When a call comes into Adhearsion from **extensions.conf**, Adhearsion will automatically execute its own context (which carries the same name as from extensions.conf). This creates a small incompatibility in Asterisk's acceptance of dashes as a context name. Adhearsion works around this by automatically converting any dashes to underscores. For example, the extensions.conf context name "my-context" would execute the Adhearsion context "my_context".
 
 ###How Adhearsion parses dialplan.rb###
 
-Adhearsion will only parse `dialplan.rb` when (1) Adhearsion initializes or (2) when `dialplan.rb` is modified. For this reason, the parsing of `dialplan.rb` occurs outside of the context of any call and the context bodies (the code between the curly braces) are simply stored off as objects. When a call comes in, Adhearsion uses a feature called `instance_eval` to run your contexts within an ExecutionEnvironment object specific to that particular call.
+Adhearsion will only parse dialplan.rb when (1) Adhearsion initializes or (2) when dialplan.rb is modified. For this reason, the parsing of dialplan.rb occurs outside of the context of any call and the context bodies (the code between the curly braces) are simply stored off as objects. When a call comes in, Adhearsion uses a feature called *instance_eval* to run your contexts within an ExecutionEnvironment object specific to that particular call.
 
 ##Defining contexts programmatically##
 
-Because the `dialplan.rb` is pure Ruby, you have the full language at your disposal when defining contexts. Usually you don't need this robustness but it does allow you to do things like this:
+Because the dialplan.rb is pure Ruby, you have the full language at your disposal when defining contexts. Usually you don't need this robustness but it does allow you to do things like this:
 
     1.upto 5 do |number|
       send "context_#{number}" do
@@ -98,7 +96,7 @@ Because the `dialplan.rb` is pure Ruby, you have the full language at your dispo
       end
     end
 
-If that Ruby seems a bit too complicated, don't worry about it. You're probably better off defining contexts manually.
+If that Ruby seems a bit too complicated, you can also define contexts manually.
 
 Additionally, because the contexts are interpreted outside of any ExecutionEnvironment object, you can't do something like this:
 
@@ -111,7 +109,7 @@ Normal dialplan methods such as `get_variable` are not usable outside of any con
 
 ##Accessing the Asterisk Manager Interface (AMI) from your dialplan##
 
-If you have connected your Adhearsion instance to the [AMI](http://docs.adhearsion.com/display/adhearsion/Asterisk+Manager+Interface), then it is possible to use this interface from the dialplan. This could either be in your `dialplan.rb` or within a [component](http://docs.adhearsion.com/display/adhearsion/Components) in `methods_for :dialplan do`.
+If you connected your Adhearsion instance to the [AMI](http://github.com/adhearsion/adhearsion/wiki/Asterisk-Manager-Interface), then it is possible to use this interface from the dialplan. This could either be in your dialplan.rb or within a [component](http://github.com/adhearsion/adhearsion/wiki/Component-System) in `methods_for :dialplan do`.
 
     options = { "Channel"  => 'SIP/12125551212@sipphone.com',
                 "Context"  => 'my_context',
