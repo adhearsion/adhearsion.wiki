@@ -43,4 +43,4 @@ In config/startup.rb add a line similar to this:
 
 Then create a file in `config/components/ahn_test_component.yml` that contains any configuration needed by the component.
 
-That's it!
+That's it!  You can start calling the component's methods in your own `dialplan.rb`.  Consult the component's documentation for more information.
