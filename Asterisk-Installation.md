@@ -37,7 +37,7 @@ This [context](http://www.voip-info.org/wiki-Asterisk+Dialplan+Introduction) is 
     exten =>
     exten =>
 
-As show above, the 'exten' label is simply a keyword that defines an [extension](http://www.voip-info.org/tiki-index.php?page=Asterisk%20config%20extensions.conf#DefiningExtensions) in the Asterisk dialplan.
+As shown above, the 'exten' label is simply a keyword that defines an [extension](http://www.voip-info.org/tiki-index.php?page=Asterisk%20config%20extensions.conf#DefiningExtensions) in the Asterisk dialplan.
 
               _.
               _.
@@ -47,7 +47,7 @@ Here, the '_.' is used to [pattern match](http://www.voip-info.org/tiki-index.ph
                     1
                     n
 
-As shown above, this represents the [priority](http://www.voip-info.org/wiki/view/Asterisk+priorities) of the dialplan actions. Think of this as order in which the operations will be called.
+As shown above, this represents the [priority](http://www.voip-info.org/wiki/view/Asterisk+priorities) of the dialplan actions. Think of this as the order in which the operations will be called.
 
                           AGI(agi://adhearsion_host)
                           Hangup
@@ -60,7 +60,7 @@ Please refer to this [page](http://docs.adhearsion.com/display/adhearsion/Asteri
 
 ##TrixBox Installation Instructions##
 
-Here are the steps I followed in PBXConfig of trixbox to call adhearsion.
+Here are the steps to call Adhearsion in the PBXConfig of trixbox:
 
 1. Create a custom destination named 'adhearsion'
 
@@ -84,6 +84,6 @@ Here are the steps I followed in PBXConfig of trixbox to call adhearsion.
           ...
         }
 
-Internally for testing purposes you may create a Misc Application / feature code 999 to call the custom application 'adhearsion' instead of always testing using inbound route.
+Internally for testing purposes, you can create a Misc Application / feature code 999 to call the custom application 'adhearsion' instead of always testing using inbound route.
 
 *Source: [Swapn Blog](http://swapan.wordpress.com/2009/01/26/howto-setup-adhearsion-link-in-trixbox-26/)*
