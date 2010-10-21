@@ -1,4 +1,4 @@
-Creating an elegant abstraction of the Asterisk Manager Interface is a very challenging task indeed. Within Asterisk, the API for a module to send responses or events is almost as simplistic as can be: each module writes a raw string over the socket. Though the modules are expected to conform to the protocol's vague specification, not all do. The result is a truly horrendous, non-designed, non-deterministic protocol which is extremely difficult to lex and parse consistently.
+Creating an elegant abstraction of the Asterisk Manager Interface is a very challenging task indeed. Within Asterisk, the API for a module to send responses or events is almost as simplistic as can be: each module writes a raw string over the socket. Though the modules are expected to conform to the protocol's vague specification, not all do. The result is a truly horrendous, non-designed, non-deterministic protocol which is extremely difficult to lex and parse consistently.  Fortunately, Adhearsion's Ragel-based AMI parsing library takes most of that headache away from its users.  The rest of this document is a public service for anyone who may try to implement an AMI parser in the future.
 
 ##High-level protocol details##
 
@@ -28,7 +28,7 @@ Events are sent on the socket in real-time as they occur within Asterisk. They f
 
 An event or action can have any number of unique headers.
 
-If this was all there was to the AMI protocol, it'd indeed be very easy to parse. However, because there was never a protocol abstraction mechanism within Asterisk, many nuances emerged over time with which we're unfortunately stuck. An implementer of an AMI library must identify and properly parse all of these edge cases.
+If this was all there was to the AMI protocol, it'd indeed be very easy to parse. However, because there was never a protocol abstraction mechanism within Asterisk, many nuances emerged over time with which we are unfortunately stuck. An implementer of an AMI library must identify and properly parse all of these edge cases.
 
 When sending an action, the AMI client can optionally send a unique "ActionID" header along, which - in theory - should be sent back with the response.
 
@@ -43,8 +43,18 @@ Because there exists no protocol-enforcing abstraction within Asterisk, some dev
 
 Note: >> denotes data we send and << denotes data we receive
 
-Additional documentation coming soon.
+##Partial linebreaks##
+
+Because the content of many AMI responses are generated deep within Asterisk functions, not all responses are properly delimited with "\r\n".  Even as some of these get fixed, others are introduced.  Be careful to watch for lines ending simply in "\n".
 
 ##Causal events##
 
-Additional documentation coming soon.
+"Causal" events are AMI's version of a multi-part response.  This is not a term you will find in the protocol; instead this is what we have chosen to call them as they require special treatment by the parser.
+
+For example: when requesting a list of SIP peers you will get an immediate response indicating that the request was processed and that further information is coming.  Then a series of events will follow, with each event indicating one entry in the result set.  Finally, a special event known to Adhearsion as the "Causal Event Terminator" will signify the end of the result set.
+
+What is unknown is whether Asterisk will ever interleave other events within the stream of Causal event responses.  This has never been observed in the wild, but may still be possible.
+
+Here is an example of a complete Causal event request and response:
+
+EXAMPLES TODO
