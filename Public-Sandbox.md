@@ -1,8 +1,8 @@
-People who wish to experiment with Adhearsion who don't have an Asterisk system readily available to use or don't want to setup their own Asterisk environment can use the public sandbox we've created. With the sandbox you need only download a softphone such as [Gizmo5](http://www.gizmo5.com/) and call into a number associated with your account.
+People who wish to experiment with Adhearsion but don't have an Asterisk system readily available to use (or don't want to setup their own Asterisk environment) can use the public sandbox we've created. With the sandbox, you need only download a softphone such as [Gizmo5](http://www.gizmo5.com/) and call into a number associated with your account.
 
 ##Getting an account##
 
-The Getting Started page on the main Adhearsion site has a page on which you can register for an Adhearsion.com account. The account is only used for the sandbox environment and is totally free. It prompts for your name, email address, a desired username, and a password.
+The [Getting Started](http://adhearsion.com/getting_started) page on the main Adhearsion site has a page where you can register for an Adhearsion.com account. The account is only used for the sandbox environment and is totally free. It prompts for your name, email address, a desired username, and a password.
 
 ##How the system works##
 
@@ -13,7 +13,7 @@ If you'd like a copy of the custom infrastructure Jay Phillips developed for thi
 ###Problems solved###
 
 * Installing Asterisk may be too much work for some people
-* We (the Adhearsion team) will run a pre-configured Asterisk server against which to test apps
+* The Adhearsion team will run a pre-configured Asterisk server to test apps against
 * When a call comes in, Asterisk must find the user's local Adhearsion app which is probably behind a NAT
 * A custom sandbox Adhearsion component enables an Adhearsion app to receive calls even behind a NAT by maintaining a persistent connection to our servers with a custom protocol that's a superset of AGI
 
@@ -21,7 +21,7 @@ If you'd like a copy of the custom infrastructure Jay Phillips developed for thi
 
 ####Step 1: Create sandbox-enabled application####
 
-When an Adhearison user creates a new application, an initially disabled component named "sandbox" is copied into the app's components/ directory. The user then manually enables the sandbox component.
+When an Adhearison user creates a new application, an initially disabled component named "sandbox" is copied into the app's `components/ directory`. The user then manually enables the sandbox component:
 
     ahn create foobar
     cd foobar
@@ -31,7 +31,7 @@ Lastly, the user must edit the sandbox configuration file and enter the login cr
 
 ####Step 2: Acquire Metadata####
 
-The next time the application is started it'll ask Adhearsion.com whether the current component and Adhearsion versions are still supported. The protocol may change in the future and this allows legacy applications to fail gracefully in the event of necessary deprecations. The response contains a YAML document instructing where to connect for the AGI tunneling. A sample response looks like this:
+The next time the application is started, it'll ask Adhearsion.com whether the current component and Adhearsion versions are still supported. The protocol may change in the future and this allows legacy applications to fail gracefully in the event of necessary deprecations. The response contains a YAML document instructing where to connect for the AGI tunneling. A sample response looks like this:
 
     connect_to:
       host: sandbox.adhearsion.com
@@ -39,7 +39,7 @@ The next time the application is started it'll ask Adhearsion.com whether the cu
 
 ####Step 3: Establish tunnels####
 
-The sandbox component will also instantiate a new Thread which keeps a socket alive with the hostname and port originally dictated by the YAML response in step "Acquire Metadata". Normally AGI works by establishing a socket out to Adhearsion but, in this case, the Adhearsion user may be behind a firewall and thus unreachable from the outside world without port forwarding. By having Adhearsion keep a socket open to the sandbox server, we can use it as an already-open AGI "call" and, when the user dials in, Asterisk will connect via AGI to the same process that's keeping the Adhearsion socket tunnel alive. This separate process (referred to as the inbound_agi_tunnel process) then bridges the two sockets.
+The sandbox component will also instantiate a new Thread which keeps a socket alive with the hostname and port originally dictated by the YAML response in Step 2. Normally, AGI works by establishing a socket out to Adhearsion, but in this case the Adhearsion user may be behind a firewall and thus unreachable from the outside world without port forwarding. By having Adhearsion keep a socket open to the sandbox server, we can use it as an already-open AGI "call" and, when the user dials in, Asterisk will connect via AGI to the same process that's keeping the Adhearsion socket tunnel alive. This separate process (referred to as the inbound_agi_tunnel process) then bridges the two sockets.
 
 After the socket is established, the sandbox component is expected to authenticate itself by sending an MD5 in the following format:
 
@@ -61,11 +61,11 @@ The Rails app which controls Adhearsion.com collects new account information on 
 
 ####Step 2: Incoming SIP call authentication####
 
-Once a user has signed up for an account and started her local Adhearsion application, she'll call a SIP URI assigned to her username in the format username@adhearsion.com. This comes into an Asterisk instance running on the sandbox server. The Asterisk box immediately goes to an Adhearsion application which does the following:
+Once a user has signed up for an account and started their local Adhearsion application, she'll call a SIP URI assigned to her username in the format username@adhearsion.com. This comes into an Asterisk instance running on the sandbox server. The Asterisk box immediately goes to an Adhearsion application which does the following:
 
-* Check if the username is in the database
-  * If found, set SANDBOX_USERNAME to the SIP username of the caller
-  * If not found, play an error message and hangup
+* Checks if the username is in the database
+  * If found, sets SANDBOX_USERNAME to the SIP username of the caller
+  * If not found, plays an error message and hangs up
 * Releases control by ending its dialplan
 
 ####Step 3: Bridging call with the component's outbound AGI connection####
@@ -78,7 +78,7 @@ Once the call is authenticated by the small Adhearsion app in Step 2, extensions
   * If so:
     * Hand the other PID (thread) the Asterisk AGI socket to bridge together
     * Set the BRIDGE_OUTCOME channel variable to "SUCCESS"
-  * if not:
+  * If not:
     * Set the BRIDGE_OUTCOME variable to "FAILED"
     * Release control
     * Allow the authenticator Adhearsion app to play an error and hangup
@@ -87,7 +87,7 @@ Once the call is authenticated by the small Adhearsion app in Step 2, extensions
 ###Edge cases###
 
 * Adhearsion sandbox component being configured with an invalid username and/or password
-  * The Erlang tunnel program sends back "autentication failed" and the Adhearsion app is expected to abort initializing
+  * The Erlang tunnel program sends back "authentication failed" and the Adhearsion app is expected to abort initializing
 * Adhearsion is not running when the user calls in via SIP
   * Set BRIDGE_OUTCOME to FAILED. See Server side Step 3.
 
