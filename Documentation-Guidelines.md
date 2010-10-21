@@ -28,7 +28,7 @@ Adhearsion uses [YARD](http://yard.rubyforge.org/) for generating documentation 
 
 From this example we can see the following rules:
 
-* The start a documentation section should start with ## following by a newline
+* The start of a documentation section should begin with ## followed by a newline
 * All lines of the documentation should be separated from the line's # by one space
 * The documentation instructions (e.g. @param) should be at the end of the documentation section
 * There should be one empty documentation line above the method signature for readability
