@@ -1,6 +1,6 @@
 ##Installing##
 
-[Asterisk](http://asterisk.org/) may be installed in one of several ways depending on your needs:
+[Asterisk](http://asterisk.org/) can be installed in several ways, depending on your needs:
 
 * [Download](http://www.asterisk.org/downloads) and [compile](http://www.voip-info.org/wiki/index.php?page=Asterisk+Compile) from source
 * Install with your local operating system [package manager](http://www.voip-info.org/tiki-index.php?page=Asterisk%20RPM)
@@ -12,7 +12,7 @@
   * [TrixBox](http://www.trixbox.org/) (see the end of this page for specifics on TrixBox)
   * [Druid](http://voiceroute.net/druiducs)
 
-We have also made available a screencast on howto install Asterisk available [here](http://blip.tv/file/1287554). There are further installation tips available from the [Voip-Info.org Asterisk Wiki](http://voip-info.org/wiki/view/Asterisk) available [here](http://www.voip-info.org/wiki-Asterisk%20installation%20tips).
+We have also made a screencast available on how to install Asterisk; it can be found [here](http://blip.tv/file/1287554). There are further installation tips available from the [Voip-Info.org Asterisk Wiki](http://voip-info.org/wiki/view/Asterisk) on this [page](http://www.voip-info.org/wiki-Asterisk%20installation%20tips).
 
 ##Configuring for Adhearsion##
 
@@ -20,15 +20,15 @@ After you have [installed](http://blip.tv/file/1287571) Adhearsion you now need 
 
 ####AGI - extensions.conf####
 
-The configuration file, [extensions.conf](http://www.voip-info.org/tiki-index.php?page=Asterisk%20config%20extensions.conf), is located in /etc/asterisk and is used to create the [internal dialplan](http://www.voip-info.org/wiki/index.php?page=Asterisk+Dialplan+Introduction) for Asterisk. There are many approaches and philosophies to how you may use the internal Asterisk dialplan. The approach of Adhearsion is to separate the voice switching domain from the application logic domain, therefore minimizing the amount of dialplan logic written within Asterisk while maximizing control within Adhearsion. In general the extensions.conf dialplan is handling inbound calls in Asterisk, or calls that have been placed and then handed over to the dialplan as if they were inbound calls.
+The configuration file, [extensions.conf](http://www.voip-info.org/tiki-index.php?page=Asterisk%20config%20extensions.conf), is located in `/etc/asterisk` and is used to create the [internal dialplan](http://www.voip-info.org/wiki/index.php?page=Asterisk+Dialplan+Introduction) for Asterisk. There are many approaches and philosophies regarding how you can use the internal Asterisk dialplan. The approach of Adhearsion is to separate the voice switching domain from the application logic domain, therefore minimizing the amount of dialplan logic written within Asterisk while maximizing control within Adhearsion. In general the `extensions.conf` dialplan is handling inbound calls in Asterisk, or calls that have been placed and then handed over to the dialplan as if they were inbound calls.
 
-Therefore the perfect Asterisk dialplan would be to simply make an [AGI](http://www.voip-info.org/wiki-Asterisk+AGI) call to Adhearsion and would look like this:
+Therefore the perfect Asterisk dialplan would be to simply make an [AGI](http://www.voip-info.org/wiki-Asterisk+AGI) call to Adhearsion, which would look like this:
 
     [my_context]
     exten => _.,1,AGI(agi://adhearsion_host)
     exten => _.,n,Hangup
 
-The anatomy of the above dialplan code may be broken down as follows:
+The anatomy of the above dialplan code can be broken down as follows:
 
     [my_context]
 
