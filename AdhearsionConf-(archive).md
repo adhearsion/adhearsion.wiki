@@ -1,10 +1,10 @@
 The first AdhearsionConf will be held in San Francisco on the weekend of August 14-15, 2010.
 
-Jay Phillips, the creator of Adhearsion, will be joining us for two days of talks, discussions, hacking and pair programming on all things 
+Jay Phillips, the creator of Adhearsion, will be joining us for two days of talks, discussions, hacking and pair programming on all things.
 
 ##Who should attend AdhearsionConf 2010?##
 
-Ruby developers who are already using Adhearsion or Asterisk or ANY Web 2.0 developers who would like to better understand how they can use Adhearsion to open up their applications to a whole new audience of VoIP, Skype and phone-based users.
+Ruby developers already using Adhearsion or Asterisk or ANY Web 2.0 developers who would like to better understand how they can use Adhearsion to open up their applications to a whole new audience of VoIP, Skype and phone-based users.
 
 If you're not familiar with Jay (and/or Adhearsion), here's a video interview from InfoQ where Jay Phillips explains what Adhearsion is.  We'll also have other folks on deck that will be sharing their innovative uses of Adhearsion.
 
