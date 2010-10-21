@@ -1,1 +1,1 @@
-Placeholder.
+Placeholder. (already a Ruby on Rails chapter?)
