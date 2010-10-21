@@ -18,9 +18,9 @@ Follow the standard component format, using `methods_for` to expose methods to A
 ```
 ##2. Share##
 
-Making your component easy to install is as easy as pushing changes with Git.  [http://rubygems.org/pages/gem_docs](See the RubyGems documentation) on publishing gems into their repositories.
+Making your component easy to install is as easy as pushing changes with Git.  [See the RubyGems documentation](http://rubygems.org/pages/gem_docs) on publishing gems into their repositories.
 
-If your project is hosted on Github you can get extra exposure and let the community know about your amazing new component by publishing on [http://ahnhub.com](AhnHub.com).  Instructions can be found at [http://ahnhub.com/how](http://ahnhub.com/how)
+If your project is hosted on Github you can get extra exposure and let the community know about your amazing new component by publishing on [AhnHub.com](http://ahnhub.com).  Instructions can be found at [http://ahnhub.com/how](http://ahnhub.com/how)
 
 ##3. Use##
 
