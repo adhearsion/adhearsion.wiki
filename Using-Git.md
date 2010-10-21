@@ -8,7 +8,7 @@ If you're not actually changing the Adhearsion code base, using Git to get and u
 
 The table below maps Subversion checkouts and updates to the git equivalents:
 
-<table>
+<table border ="0.5">
   <tr>
       <th>svn checkout svn://svn.my_domain.com/trunk</th>
       <th>git clone git://github.com/jicksta/adhearsion.git</th>
