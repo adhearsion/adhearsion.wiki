@@ -1,1 +1,0 @@
-The official source code repository for Adhearsion is at [Adhearsion@Github. ](http://github.com/adhearsion/adhearsion)
