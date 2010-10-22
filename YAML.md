@@ -6,7 +6,7 @@ Unlike XML, YAML is used mostly as a human-editable serialization format. The YA
 
 ##Use in Ruby##
 
-Using YAML in Ruby is very easy. Below is a script which parses YAML from a String and from a file:
+Using YAML in Ruby is very easy. Below is a script that parses YAML from a String and from a file:
 
     require "yaml"
     content = "foo: bar"
