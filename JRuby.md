@@ -1,4 +1,4 @@
-[JRuby](http://jruby.codehaus.org/) is an entire Ruby interpreter written in Java. Put mildly, it's one of the shining of examples of what makes Ruby such a fantastic language.
+[JRuby](http://jruby.codehaus.org/) is an entire Ruby interpreter written in Java. 
 
 An Adhearsion application running with JRuby has all of the following benefits:
 
