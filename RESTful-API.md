@@ -8,4 +8,4 @@ Every Adhearsion project created comes with a restful_rpc component disabled by 
 
 ##Ruby Client Library##
 
-A Ruby Gem has been posted on GitHub that may be used to access the Adhearsion RESTful RPC API. You may find it [here](http://github.com/jsgoecke/restful_adhearsion/tree/master). 
+There is a Ruby Gem on GitHub that can be used to access the Adhearsion RESTful RPC API. You can find it [here](http://github.com/jsgoecke/restful_adhearsion/tree/master). 
