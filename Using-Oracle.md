@@ -1,4 +1,4 @@
-When Adhearsion initializes Active Record, it does two minor things which probably cause it to differ from most uses of Active Record:
+When Adhearsion initializes Active Record, it does two minor things that cause it to differ from most uses of Active Record:
 
 * Before each call, it calls `ActiveRecord::Base.verify_active_connections`!
 * While initializing, it enables concurrency through `ActiveRecord::Base.allow_concurrency = true`
