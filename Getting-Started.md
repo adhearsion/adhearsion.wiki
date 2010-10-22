@@ -1,4 +1,4 @@
-This tutorial is not an introduction to Asterisk or VoIP in general. You can find plenty of excellent resources on these subjects, such as the fine [Asterisk: The Future of Telephony](http://downloads.oreilly.com/books/9780596510480.pdf) and the [Voip-Info.org Wiki](http://www.voip-info.org/wiki/view/Asterisk). We do have a page on how to install and configure Asterisk [here](http://github.com/adhearsion/adhearsion/wiki/Asterisk-Installation).
+This Wiki won't server as an introduction to Asterisk or VoIP in general. You can find plenty of excellent resources on these subjects, such as the fine [Asterisk: The Future of Telephony](http://downloads.oreilly.com/books/9780596510480.pdf) and the [Voip-Info.org Wiki](http://www.voip-info.org/wiki/view/Asterisk). We do have a page on how to install and configure Asterisk [here](http://github.com/adhearsion/adhearsion/wiki/Asterisk-Installation).
 
 ##How Adhearsion Works##
 
@@ -8,4 +8,4 @@ Adhearsion also connects to the Asterisk Manager Interface (AMI) for 3rd party c
 
 ##Getting Started##
 
-Please refer to our Sandbox Getting Started page [here](http://adhearsion.com/getting_started).
+Please refer to our Getting Started page [here](http://adhearsion.com/getting_started).
