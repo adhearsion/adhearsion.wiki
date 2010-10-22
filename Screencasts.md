@@ -16,15 +16,8 @@ Jay Phillips covers:
 * Basics of Github.com
 * How to "clone" Adhearsion's code to your hard drive
 * Creating, starting, and modifying an Adhearsion app
-* Contributing to [http://docs.adhearsion.com](http://docs.adhearsion.com/)
+* Contributing to http://docs.adhearsion.com (outdated - all docs on Github Wiki)
 * Contributing features back into Adhearsion's main master branch
-
-Here are more links:
-
-* Github: [http://github.com](http://github.com)
-* Adhearsion: [http://adhearsion.com](http://adhearsion.com)
-* Adhearsion Docs: [http://docs.adhearsion.com](http://docs.adhearsion.com)
-* Git help: [http://git-scm.com](http://git-scm.com)
 
 ##How to Install Asterisk##
 
@@ -42,7 +35,7 @@ In an effort to continue to provide an increasingly easy to use environment with
 
 [Screencast](http://blip.tv/file/1632679)
 
-In this episode we show how to take the AsteriskNOW Soft Appliance from Digium and install Ruby with Adhearsion and Ruby on Rails. The steps we follow and the links with additional details are here:
+Shows how to take the AsteriskNOW Soft Appliance from Digium and install Ruby with Adhearsion and Ruby on Rails. The steps and the links with additional details are here:
 
 1. Download [AsteriskNOW](http://asterisknow.org/) 1.5Beta
 2. Install on your machine/virtualization server of choice
@@ -59,7 +52,7 @@ In this episode we show how to take the AsteriskNOW Soft Appliance from Digium a
 
 [Screencast](http://blip.tv/file/1635843/)
 
-In this screencast we show you how to create your first 'hello world' dialplan after you have installed both Adhearsion and Asterisk.
+In this screencast we show you how to create your first 'hello world' dialplan, once you have both Adhearsion and Asterisk installed.
 
 ##Writing Your First Adhearsion Component##
 
