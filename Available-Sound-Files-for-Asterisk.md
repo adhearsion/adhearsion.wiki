@@ -1,3 +1,5 @@
+List is accurate as of 01/12/2009, changes since then may not be reflected.
+
 ##General sound files##
 
 * **agent-alreadyon**: That agent is already logged on. Please enter your agent number followed by the pound key.
