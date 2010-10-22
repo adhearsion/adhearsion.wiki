@@ -11,6 +11,7 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 
 * [ActiveRecord](ActiveRecord) - using ActiveRecord database models with Adhearsion
 * [Asterisk Installation](Asterisk-Installation) - connecting Adhearsion to Asterisk
+* [Asterisk Manager Interface](Asterisk-Manager-Interface)
 * [Available Sound Files for Asterisk](Available-Sound-Files-for-Asterisk) - list of all the available sound files you can use with Asterisk and their text messaging
 * [Component System](Component-System) - how to use methods, constants, logging and more
   * [YAML](YAML) - working with YAML markup
