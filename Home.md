@@ -10,25 +10,25 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 ###Documentation:###
 
 * [ActiveRecord](http://github.com/adhearsion/adhearsion/wiki/ActiveRecord)
-* [Alarm Subsystem](http://github.com/adhearsion/adhearsion/wiki/Alarm-Subsystem)
-* [AMI Protocol Notes](http://github.com/adhearsion/adhearsion/wiki/AMI-Protocol-Notes)
 * [Asterisk Installation](http://github.com/adhearsion/adhearsion/wiki/Asterisk-Installation)
 * [Available Sound Files for Asterisk](http://github.com/adhearsion/adhearsion/wiki/Available-Sound-Files-for-Asterisk)
 * [Dialplan](http://github.com/adhearsion/adhearsion/wiki/Dialplan) - Using Adhearsion's dialplan syntax
+  * [Menu](http://github.com/adhearsion/adhearsion/wiki/Menu)
 * [Documentation Guidelines](http://github.com/adhearsion/adhearsion/wiki/Documentation-Guidelines)
 * [Events](http://github.com/adhearsion/adhearsion/wiki/Events)
 * [Gem-based Components](http://github.com/adhearsion/adhearsion/wiki/Gem-based-Components)
 * [JRuby](http://github.com/adhearsion/adhearsion/wiki/JRuby)
-* [Menu](http://github.com/adhearsion/adhearsion/wiki/Menu)
 * [Platforms](http://github.com/adhearsion/adhearsion/wiki/Platforms) - Officially supported and recommended platforms for deploying Adhearsion
 * [Questions & Reporting Issues](http://github.com/adhearsion/adhearsion/wiki/Question-and-Reporting-Issues)
-* [RESTful API](http://github.com/adhearsion/adhearsion/wiki/RESTful-API)
-* [Ruby on Rails Integration](http://github.com/adhearsion/adhearsion/wiki/Ruby-on-Rails-Integration)
-* [Source Code Repository](http://github.com/adhearsion/adhearsion/wiki/Source-Code-Repository)
 * [Text to Speech](http://github.com/adhearsion/adhearsion/wiki/Text-to-Speech)
-* [Using DRb](http://github.com/adhearsion/adhearsion/wiki/Using-DRb)
 * [Using Oracle](http://github.com/adhearsion/adhearsion/wiki/Using-Oracle)
 * [YAML](http://github.com/adhearsion/adhearsion/wiki/YAML)
+
+###Integrating Adhearsion with other applications###
+
+* [RESTful API](http://github.com/adhearsion/adhearsion/wiki/RESTful-API)
+* [Ruby on Rails Integration](http://github.com/adhearsion/adhearsion/wiki/Ruby-on-Rails-Integration)
+* [Using DRb](http://github.com/adhearsion/adhearsion/wiki/Using-DRb)
 
 ###Examples & Projects###
 
@@ -38,6 +38,7 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 
 ###Roadmap & Future Plans###
 
+* [Alarm Subsystem](http://github.com/adhearsion/adhearsion/wiki/Alarm-Subsystem)
 * [FreeSwitch](http://github.com/adhearsion/adhearsion/wiki/FreeSWITCH)
 * [Roadmap](http://github.com/adhearsion/adhearsion/wiki/Roadmap)
 
