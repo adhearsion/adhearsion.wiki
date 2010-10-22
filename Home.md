@@ -1,4 +1,4 @@
-##Adhearsion##  
+##Adhearsion##
 
 ###What is Adhearsion?###
 
