@@ -1,6 +1,6 @@
 ##General sound files##
 
-* agent-alreadyon: That agent is already logged on. Please enter your agent number followed by the pound key.
+* **agent-alreadyon**: That agent is already logged on. Please enter your agent number followed by the pound key.
 * agent-incorrect: Login incorrect. Please enter your agent number followed by the pound key.
 * agent-loggedoff: Agent Logged off.
 * agent-loginok: Agent logged in.
