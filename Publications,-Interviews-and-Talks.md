@@ -16,7 +16,7 @@
 
 [JAOO Confrence (a callout to Adhearsion as the next big thing for Ruby)](http://blog.jaoo.dk/2008/07/28/what-is-the-next-killer-app-for-ruby/)
 
-[Rubyology](http://www.pluggd.tv/audio/channels/rubyology/episodes/4grdr)
+[Rubyology](http://www.pluggd.tv/audio/channels/rubyology/episodes/4grdr)**(possibly down)**
 
 ##2009##
 
