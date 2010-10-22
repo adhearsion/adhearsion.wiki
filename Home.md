@@ -1,4 +1,3 @@
-
 [[images/Adhearsion_logo.gif]]
 
 ###What is Adhearsion?###
@@ -15,13 +14,13 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 * [Available Sound Files for Asterisk](Available-Sound-Files-for-Asterisk) - list of all the available sound files you can use with Asterisk and their text messaging
 * [Component System](Component-System) - how to use methods, constants, logging and more
   * [YAML](YAML) - working with YAML markup
-* [Dialplan](Dialplan) - Using Adhearsion's dialplan syntax
+* [Dialplan](Dialplan) - using Adhearsion's dialplan syntax
   * [Menu](Menu) - working with the menu() method
 * [Documentation Guidelines](Documentation-Guidelines) - guidelines for the Wiki, Ruby code style guide and source code documentation
 * [Events](Events) - how to use both readily available and custom events
 * [Gem-based Components](Gem-based-Components) - how to create, distribute and use Adhearsion Components via RubyGems
 * [JRuby](JRuby) - using Adhearsion with JRuby (Ruby inside the JVM)
-* [Platforms](Platforms) - Officially supported and recommended platforms for deploying Adhearsion
+* [Platforms](Platforms) - officially supported and recommended platforms for deploying Adhearsion
 * [Questions & Reporting Issues](Question-and-Reporting-Issues) - locations to submit questions and issues
 * [Text to Speech](Text-to-Speech) - some of the numerous approaches to using TTS with Adhearsion
 * [Using Oracle](Using-Oracle) - potential bumps in the road with Oracle
@@ -48,5 +47,3 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 
 * [Publications, Interviews & Talks](Publications,-Interviews-and-Talks) - talks about Adhearsion
 * [Screencasts](Screencasts) - how-to screencasts and more
-
-
