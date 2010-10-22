@@ -53,6 +53,6 @@ You'll probably want to write custom Adhearsion components using Ruby client lib
 
 ##Synchronous communication##
 
-If you want truly synchronous communication between your Rails application and Adhearsion, it's best to create a new component and add methods to the `methods_for(:rpc)` scope. You can then execute those methods synchronously through any RPC component you can find. Adhearsion comes with built-in support for [DRb](http://github.com/adhearsion/adhearsion/wiki/Using-DRb), though you could also use the `restful_rpc` method that comes with Adhearsion.
+If you want truly synchronous communication between your Rails application and Adhearsion, it's best to create a new component and add methods to the `methods_for(:rpc)` scope. You can then execute those methods synchronously through any RPC component you can find. Adhearsion comes with built-in support for [DRb](Using-DRb), though you could also use the `restful_rpc` method that comes with Adhearsion.
 
 Also, some of the other MQ protocols support synchronous communication, notably Stomp and AMQP. Presently there are no components which streamline this, but the Adhearsion community would be more than happy to accept them!

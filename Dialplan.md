@@ -1,6 +1,6 @@
 A "dialplan" in the Adhearsion world of telecom terminology means "the call flow logic which controls phone calls". Virtually all Adhearsion applications have a file named **dialplan.rb** in the app's root directory and is invoked in response to an [AGI](http://www.voip-info.org/wiki-Asterisk+AGI) call from Asterisk. This page is an overview of dialplan.rb and how to use it effectively in your application.
 
-Before the dialplan can be executed, you must ensure Asterisk has been installed and configured properly. See the [Asterisk Installation](http://github.com/adhearsion/adhearsion/wiki/Asterisk-Installation) page for help.
+Before the dialplan can be executed, you must ensure Asterisk has been installed and configured properly. See the [Asterisk Installation](Asterisk-Installation) page for help.
 
 ##The dialplan at a glance##
 
@@ -109,7 +109,7 @@ Normal dialplan methods such as `get_variable` are not usable outside of any con
 
 ##Accessing the Asterisk Manager Interface (AMI) from your dialplan##
 
-If you connected your Adhearsion instance to the [AMI](http://github.com/adhearsion/adhearsion/wiki/Asterisk-Manager-Interface), then it is possible to use this interface from the dialplan. This could either be in your dialplan.rb or within a [component](http://github.com/adhearsion/adhearsion/wiki/Component-System) in `methods_for :dialplan do`.
+If you connected your Adhearsion instance to the [AMI](Asterisk-Manager-Interface), then it is possible to use this interface from the dialplan. This could either be in your dialplan.rb or within a [component](Component-System) in `methods_for :dialplan do`.
 
     options = { "Channel"  => 'SIP/12125551212@sipphone.com',
                 "Context"  => 'my_context',

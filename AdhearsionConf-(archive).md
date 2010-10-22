@@ -15,7 +15,7 @@ Additional speakers and sponsors are still being hashed out, but we'll post the 
 * Discuss abstraction layers necessary to support other telephone APIs and engines (FreeSWITCH, Yate support)
 * How to break out Adhearsion's AMI and AGI code into separate libraries/gems
 * Additional Manager abstractions (the former SuperManager class)
-* [Roadmap](http://github.com/adhearsion/adhearsion/wiki/Roadmap) for 0.8.x, 0.9.x and beyond
+* [Roadmap](Roadmap) for 0.8.x, 0.9.x and beyond
 * Find a solution to the lost exceptions that make debugging Adhearsion apps difficult
 * Discuss best way to architect 100% async call control methods (IES, AMI+AsyncAGI, others)
 * Further improvements to the AGI URI format (including ability to call components/methods directly from extensions.conf)

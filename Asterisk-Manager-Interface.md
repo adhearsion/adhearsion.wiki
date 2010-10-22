@@ -1,6 +1,6 @@
 There are principally two ways Adhearsion can control Asterisk: the [Asterisk Gateway Interface](http://www.voip-info.org/wiki-Asterisk+AGI) protocol or the [Asterisk Manager Interface](http://www.voip-info.org/wiki-Asterisk+manager+API) protocol (henceforth referred to as AGI and AMI respectively). The AGI protocol is modeled after the CGI protocol and is bound to a particular call. When a call comes in, Asterisk itself establishes an AGI connection out to Adhearsion via a TCP socket.
 
-Conversely, the AMI protocol is for other processes to connect into Asterisk following a [3rd Party Call Control](http://en.wikipedia.org/wiki/3pcc) model similar, but not compliant with, [TSAPI](http://en.wikipedia.org/wiki/TSAPI). An AMI connection is therefore not bound to a particular call and, instead, allows the other process to manage global operations and query global state on the Asterisk server, as well as manage and receive events on individual calls. The AMI protocol itself is inconsistently designed, but painstaking effort has been made to make it consistent to Adhearsion users. For more information on the protocol, see [this page](http://github.com/adhearsion/adhearsion/wiki/AMI-Protocol-Notes).
+Conversely, the AMI protocol is for other processes to connect into Asterisk following a [3rd Party Call Control](http://en.wikipedia.org/wiki/3pcc) model similar, but not compliant with, [TSAPI](http://en.wikipedia.org/wiki/TSAPI). An AMI connection is therefore not bound to a particular call and, instead, allows the other process to manage global operations and query global state on the Asterisk server, as well as manage and receive events on individual calls. The AMI protocol itself is inconsistently designed, but painstaking effort has been made to make it consistent to Adhearsion users. For more information on the protocol, see [this page](AMI-Protocol-Notes).
 
 With the AMI protocol, users can...
 
@@ -53,7 +53,7 @@ Make sure that the line remains below the `config.enable_asterisk` line.
 
 ##Using AMI events##
 
-The Asterisk Manager Interface supports broadcasting Asterisk events as they occur in real-time. Adhearsion exposes these events very cleanly using its own internal events subsystem. For more information on how to make use of AMI events, see the Wiki's page on [Events](http://github.com/adhearsion/adhearsion/wiki/Events).
+The Asterisk Manager Interface supports broadcasting Asterisk events as they occur in real-time. Adhearsion exposes these events very cleanly using its own internal events subsystem. For more information on how to make use of AMI events, see the Wiki's page on [Events](Events).
 
 ##Controlling Asterisk from Rails with Adhearsion##
 
@@ -68,7 +68,7 @@ Next, in your separate Ruby process, add the following code. If you're using Rai
     AdhearsionDRb = DRbObject.new_with_uri 'druby://localhost:8888'
     AdhearsionDRb.introduce('SIP/first-person', 'ZAP/second-person')
 
-The methods exposed to this remote DRbObject are defined in components using the `methods_for(:rpc) do..end }}` syntax. New Adhearsion apps come with the `ami_remote` component already installed and enabled, which exposes certain AMI methods via Adhearsion's RPC system; if you take a look at `ami_remote`, you can see the other available AMI-related abstractions. Additionally, you can write your own component and expose new, custom abstractions of AMI very easily. See the [Components](http://github.com/adhearsion/adhearsion/wiki/Component-System) page for more info.
+The methods exposed to this remote DRbObject are defined in components using the `methods_for(:rpc) do..end }}` syntax. New Adhearsion apps come with the `ami_remote` component already installed and enabled, which exposes certain AMI methods via Adhearsion's RPC system; if you take a look at `ami_remote`, you can see the other available AMI-related abstractions. Additionally, you can write your own component and expose new, custom abstractions of AMI very easily. See the [Components](Component-System) page for more info.
 
 ##AMI from a standalone Ruby script##
 
