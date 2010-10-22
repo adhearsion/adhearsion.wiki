@@ -1,3 +1,4 @@
+[[images/Adhearsion_logo.gif]]
 ##Adhearsion##
 
 ###What is Adhearsion?###
