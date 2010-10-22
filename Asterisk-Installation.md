@@ -56,7 +56,7 @@ Finally, this represents the [application](http://www.voip-info.org/wiki-Asteris
 
 ####AMI - manager.conf####
 
-Please refer to this [page](http://docs.adhearsion.com/display/adhearsion/Asterisk+Manager+Interface).
+Please refer to this [page](Asterisk-Manager-Interface).
 
 ##TrixBox Installation Instructions##
 
