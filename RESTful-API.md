@@ -1,8 +1,8 @@
-Adhearsion v0.8.x now comes with a full REST  API for integration. This means that from virtually any language, you may invoke Adhearsion methods over HTTP. This is a powerful way to expose telephony capabilities to any modern web platform such as PHP/Cake, Python/Django, Perl, Java, etc.
+Adhearsion v0.8.x now comes with a full REST API for integration. This means you can invoke Adhearsion methods over HTTP from virtually any language. This is a powerful way to expose telephony capabilities to any modern web platform such as PHP/Cake, Python/Django, Perl, Java, etc.
 
 ##Installation##
 
-Every Adhearsion project created comes with a restful_rpc component disabled by default. To enable the REST API simply do the following from within your Adhearsion project directory:
+Every Adhearsion project created comes with a restful_rpc component disabled by default. To enable the REST API, simply do the following from within your Adhearsion project directory:
 
     ahn enable component restful_rpc
 
