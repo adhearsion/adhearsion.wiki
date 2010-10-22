@@ -1,6 +1,4 @@
-[JRuby](http://jruby.codehaus.org/) is an entire Ruby interpreter written in Java. 
-
-An Adhearsion application running with JRuby has all of the following benefits:
+[JRuby](http://jruby.codehaus.org/) is an entire Ruby interpreter written in Java.  An Adhearsion application running with JRuby has all of the following benefits:
 
 * Full integration with the Java standard library and all third-party libraries. Examples:
   * Using ActiveRecord or Hibernate with JDBC to connect to an obscure legacy database
