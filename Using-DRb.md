@@ -8,15 +8,15 @@ In your `config/startup.rb` file, find the line that reads like the following an
 
     config.enable_drb
 
-When you start your Adhearsion application next, it will be listening on port 9050 for incoming DRb connections.
+When you next start your Adhearsion application, it will be listening on port 9050 for incoming DRb connections.
 
-If you would like to start the DRb with an access control list, you may do this:
+If you would like to start the DRb with an access control list, you can do this:
 
     config.enable_drb :host => "0.0.0.0", :deny => "0.0.0.0", :allow => ["127.0.0.1", "65.192.53.25"]
 
 ##Exposing features via DRb##
 
-We're going to create a new Adhearsion component named `drb_rocks` and expose a single method we can execute in a separate process.
+You'll need to create a new Adhearsion component named `drb_rocks` and expose a single method to execute in a separate process.
 
 With a terminal in the directory of your Adhearsion application, type the following:
 
@@ -31,7 +31,7 @@ Next, open the `components/drb_rocks/drb_rocks.rb` file in your favorite text ed
       end
     end
 
-RPC simply means "Remote Procedure Call" and, in this case, it's synonymous with DRb. There are other components, such as the `restful_rpc` component, which expose these `:rpc` methods via REST.
+RPC simply means "Remote Procedure Call" and, in this case, it's synonymous with DRb. There are other components, such as the `restful_rpc` component, which exposes these `:rpc` methods via REST.
 
 After you've enabled DRb in `startup.rb` and added the component code, go ahead and start your Adhearsion application:
 
@@ -45,7 +45,7 @@ Now let's create a separate .rb file with just the following code:
     Adhearsion = DRbObject.new_with_uri "druby://localhost:9050"
     puts Adhearsion.active_call_count
 
-That's all that is required to write a separate process into the Adhearsion process! When you run this script, it should print 0 and the Adhearsion process will show the log message we added in the component's method! Try executing the script while a call is in place. The counter should properly increment and decrement as calls come and go.
+That's all that's required to write a separate process into the Adhearsion process! When you run this script, it should print 0 and the Adhearsion process should show the log message we added in the component's method. Try executing the script while a call is in place; the counter should properly increment and decrement as calls come and go.
 
 ##Some Methods Available via DRb by Default##
 
