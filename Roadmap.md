@@ -6,7 +6,7 @@ The documentation in places like the [Getting Started](http://adhearsion.com/get
 
 ###[Gem-based components](Gem-based-Components)###
 
-This initiative is the result of talks at AdhearsionConf.  Adhearsion should be modified to support installing components as Gems.  If this task cannot be completed before 1.0, then it will go into the Post 1.0 tasks.
+This initiative is the result of talks at AdhearsionConf.  Adhearsion should be modified to support installing components as Gems.
 
 ###Bundler support###
 
