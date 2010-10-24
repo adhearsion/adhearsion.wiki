@@ -62,7 +62,7 @@ The above example will create a UserEvent named `MyCustomEvent` without any addi
 
 It is also possible to send UserEvents with custom data in the event body.  This is where you need to be more careful.  To send a UserEvent with custom information you **must** follow this format:
 
-    exten => _X.,1,UserEvent(MYEVENT|key1:value|key2:value)
+    exten => _X.,1,UserEvent(MYEVENT,key1:value,key2:value)
 
 The key here is that you **must use key/value pairs and you must separate key/value pairs with a colon (':')**. This will then create an event in events.rb that will look like this:
 
