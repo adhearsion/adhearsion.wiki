@@ -54,7 +54,7 @@ If you are using Adhearsion's ManagerInterface in a separate script, you may wan
 
 It is possible to use the AGI command [UserEvent](http://www.voip-info.org/wiki/view/Asterisk+cmd+UserEvent) to send custom events for processing by the Adhearsion events subsystem. However, **you must follow a particular format or you risk corrupting the event parsing, which would then stop Adhearsion from processing any further events for that session** (see ticket [#58](http://adhearsion.lighthouseapp.com/projects/5871/tickets/58-userevent-appears-to-corrupt-event-parsing)).  This is unavoidable due to the lack of protocol enforcement by Asterisk.
 
-To create a simple named UserEvent use syntax like this:
+To create a simple, named UserEvent use syntax like this:
 
     exten => _X.,1,UserEvent(MyCustomEvent)
 
