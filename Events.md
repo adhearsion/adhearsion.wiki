@@ -60,7 +60,7 @@ To create a simple named UserEvent use syntax like this:
 
 The above example will create a UserEvent named `MyCustomEvent` without any additional information.  This is the safest way to use UserEvents.
 
-It is also possible to send UserEvents with custom data in the event body.  This is were you need to be more careful.  To send a UserEvent with custom information you **must** follow this format:
+It is also possible to send UserEvents with custom data in the event body.  This is where you need to be more careful.  To send a UserEvent with custom information you **must** follow this format:
 
     exten => _X.,1,UserEvent(MYEVENT|key1:value|key2:value)
 
