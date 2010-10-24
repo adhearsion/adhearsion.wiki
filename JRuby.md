@@ -5,7 +5,7 @@
   * Using [Smack](http://www.igniterealtime.org/projects/smack) for solid [XMPP](http://en.wikipedia.org/wiki/Xmpp) support
   * Potentially write dialplans in Java or even other Java languages such as JavaScript, Python, etc.
 * Use Java with much cleaner syntax than normal
-* Native-threading
+* Robust, native threading, including the ability to run across multiple CPUs
 * [Foreign Function Interface](http://en.wikipedia.org/wiki/Foreign_function_interface) (FFI) support using [Java Native Interface](http://en.wikipedia.org/wiki/Java_Native_Interface) (JNI)
 * Access to many Java-only technologies such as [JMX](http://java.sun.com/javase/technologies/core/mntr-mgmt/javamanagement/)
 
