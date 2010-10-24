@@ -1,4 +1,4 @@
-The Component System in Adhearsion is now vastly improved over the previous Helpers (now deprecated) available through Adhearsion 0.7.7. The component system is designed to provide an easy interface for developing plug-ins for Adhearsion that can be easily shared among the Adhearsion community. You can see a community member discuss their implementation experience [here](http://jaysonvaughn.wordpress.com/2009/02/04/queuestatus-component-for-adhearsion/).
+The component system is designed to provide an easy interface for developing plug-ins for Adhearsion that can be easily shared with the Adhearsion community. You can see a community member discuss their implementation experience [here](http://jaysonvaughn.wordpress.com/2009/02/04/queuestatus-component-for-adhearsion/).  Starting with Adhearsion 1.0, components may be installed via RubyGems.  [[Gem-based-components|Learn more about Gem-based components here]].
 
 ##Method-based##
 
