@@ -71,4 +71,4 @@ The key here is that you **must use key/value pairs and you must separate key/va
     @headers={"Privilege"=>"user,all", "key1"=>"value", "key2"=>"value", "UserEvent"=>"MYEVENT"},
     @name="UserEvent">
 
-Any non-standard syntax in the body of the UserEvent will likely cause a protocol error.  Depending on the nature of the protocol error this may cause Adhearsion to cease processing the events feed.
+Any non-standard syntax in the body of the UserEvent will likely cause a protocol error.  Depending on the nature of the protocol error this may cause Adhearsion to cease processing the events feed.  A restart of Adhearsion may be necessary to fix the problem.
