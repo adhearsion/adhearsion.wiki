@@ -24,23 +24,23 @@ AMI is not configured by default with Asterisk, though the steps to setting it u
 
 ##Configure Asterisk##
 
-Open the` /etc/asterisk/manager.conf` file in a text editor. You'll probably see a lot of commented-out lines (a ";" denotes a comment) and a "general" section similar to the following:
+Open the file `/etc/asterisk/manager.conf` in a text editor. You will probably see a lot of commented-out lines (a ";" denotes a comment) and a "general" section similar to the following:
 
     [general]
     enabled = yes
     port = 5038
     bindaddr = 0.0.0.0
 
-The `enabled` key must be set to yes, the port can be anything above 1024 and `bindaddr` should be something which your Adhearsion process can address. If you're running Adhearsion and Asterisk on the same machine, you can safely make `bindaddr` "127.0.0.1". If you bind to "127.0.0.1", you won't be able to access your Asterisk server's AMI port from another machine.
+The `enabled` key must be set to yes (it defaults to no). If you are running Adhearsion and Asterisk on the same machine, you can tighten security a bit by setting `bindaddr = 127.0.0.1`. If you bind to "127.0.0.1", you will not be able to access your Asterisk server's AMI port from an outside machine.
 
-You'll also need to define an AMI user for your Adhearsion app. Below is an example.
+Additionally you will need to define an AMI user for your Adhearsion app. Below is an example.
 
     [ahn_ami]
     secret = iheartlolcats
-    read 	= system,call,log,verbose,command,agent,user
-    write 	= system,call,log,verbose,command,agent,user
+    read   = system,call,log,verbose,agent,user,config,dtmf,reporting,cdr,dialplan
+    write  = system,call,agent,user,config,command,reporting,originate
 
-Be sure you configure some permissions for your user account. The permission settings above provide complete access to the user account. You can limit the access a user has to AMI interface if you wish, provided you know exactly what actions you want to restrict.
+The permission settings above provide complete access to Asterisk and is the recommended setting. You can limit the access to AMI if you wish, provided you know exactly which actions you want to allow.
 
 ##Configure Adhearsion##
 
@@ -53,21 +53,21 @@ Make sure that the line remains below the `config.enable_asterisk` line.
 
 ##Using AMI events##
 
-The Asterisk Manager Interface supports broadcasting Asterisk events as they occur in real-time. Adhearsion exposes these events very cleanly using its own internal events subsystem. For more information on how to make use of AMI events, see the Wiki's page on [[Events]].
+The Asterisk Manager Interface supports broadcasting Asterisk events as they occur in real-time. Adhearsion exposes these events for easy processing using its own internal events subsystem. For more information on how to make use of AMI events, see the [[Events|Events page]].
 
 **NOTE** If you use UserEvents be sure to read the [[Events]] page for important information.
 
 ##Controlling Asterisk from Rails with Adhearsion##
 
-Adhearsion ships with custom [DRb](http://www.ruby-doc.org/stdlib/libdoc/drb/rdoc/index.html) support, which allows us to interact with Adhearsion from another application. DRb allows an object in one Ruby process to invoke methods on an object in another Ruby process on the same or a different machine. Add the line below to `config/startup.rb`:
+Adhearsion ships with [DRb](http://www.ruby-doc.org/stdlib/libdoc/drb/rdoc/index.html) support, which allows Adhearsion to receive instructions from another Ruby application. DRb allows an object in one Ruby process to invoke methods on an object in another Ruby process on the same or a different machine. Add the line below to `config/startup.rb`:
 
-    config.enable_drb :port => 8888
+    config.enable_drb
 
-...replacing 8888 with whatever port you want to use, of course.
+If you wish to specify an alternate port for DRb you may use syntax like this: `config.enable_drb :port => 8888`
 
 Next, in your separate Ruby process, add the following code. If you're using Rails, add this to the bottom of your Rails app's `config/environment.rb` file.
 
-    AdhearsionDRb = DRbObject.new_with_uri 'druby://localhost:8888'
+    AdhearsionDRb = DRbObject.new_with_uri 'druby://localhost'
     AdhearsionDRb.introduce('SIP/first-person', 'ZAP/second-person')
 
 The methods exposed to this remote DRbObject are defined in components using the `methods_for(:rpc) do..end }}` syntax. New Adhearsion apps come with the `ami_remote` component already installed and enabled, which exposes certain AMI methods via Adhearsion's RPC system; if you take a look at `ami_remote`, you can see the other available AMI-related abstractions. Additionally, you can write your own component and expose new, custom abstractions of AMI very easily. See the [[Components|Component-System]] page for more info.
