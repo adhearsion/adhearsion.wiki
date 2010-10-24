@@ -1,13 +1,5 @@
 The component system is designed to provide an easy interface for developing plug-ins for Adhearsion that can be easily shared with the Adhearsion community. You can see a community member discuss their implementation experience [here](http://jaysonvaughn.wordpress.com/2009/02/04/queuestatus-component-for-adhearsion/).  Starting with Adhearsion 1.0, components may be installed via RubyGems.  [[Learn more about Gem-based components here|Gem-based-components]].
 
-##Method-based##
-
-The most significant difference over the old component system is the removal of strict OOP. This was done for a few reasons:
-
-* When someone wishes to simply add a new dialplan method, it's unnecessary to encapsulate that into an object
-* When forcing everyone to instantiate classes that only exist as a framework requirement, the chosen variable names assigned to these objects are meaningless and don't carry any additional meaning over the function name. For example: HelpCommand.help
-* When exposing components to the world via distributed computing, custom objects are not really an option
-
 ##Scoped methods##
 
     # components/my_component/my_component.rb
@@ -53,16 +45,9 @@ Below is a list of currently supported method scopes but this list may change. T
 * :rpc - Remote Procedure call
 * :global
 
-##Important notes and gotchas##
-
-When you define methods for multiple scopes, make sure all of your methods are available to those scopes.
-
 ##Referencing methods outside of your scope##
 
-Let's say you want your `:dialplan` method to also be shared by `:rpc`. In this scenario, consider two things:
-
-* The scopes of these methods will be very different. Methods may appear to be the same but actually be completely different.
-* For example, if you have a method shared in both `:dialplan` and `:rpc` named `:foo` and it invokes the hangup method, for `:rpc` your Adhearsion app must specify a call or channel to hangup, while in `:dialplan` it can assume you mean to hangup the current call.
+Let's say you want your `:dialplan` method to also be shared by `:rpc`. In this scenario, consider that the calling environment of these methods will be very different. Methods may appear to be the same but actually behave completely differently.  For example, consider that you have a method shared in both `:dialplan` and `:rpc` named `foo` and it invokes the hangup method. When called via `:rpc` your Adhearsion app must specify a call or channel to hangup.  However, in `:dialplan` it almost certainly assumes you mean to hangup the current call.
 
 ##Method conflicts##
 
@@ -83,11 +68,11 @@ Because a constant in the root namespace is globally accessible, you can use the
       end
     end
 
-If you come from other programming languages and feel inclined to use a global variable, try to accomplish the global availability with a constant. They work virtually the same and are a bit more Thread-safe.
+If you come from other programming languages and feel inclined to use a global variable, try to accomplish the global availability with a constant. They work virtually the same and are more safe for programming with threads.
 
 ##Instance/class variables##
 
-Do not use instance or class variables. An instance variable is a variable whose name begins with "@" and a class variable is one which begins with "@@". You shouldn't use them because the methods you define will be ran in many different objects and classes. If you **must** share state between method invocations, either pass it around in the function arguments, define root-level constants, or store it in your components' configuration. Always consider thread-safety when you're using any shared resources in separate Threads (see next section).
+Do not use instance or class variables. An instance variable is a variable whose name begins with "@" and a class variable is one which begins with "@@". You should be careful when using them because the methods you define will be executed in many different objects and classes. If you **must** share state between method invocations, either pass it around in the function arguments, define root-level constants, or store it in your components' configuration. Always consider thread safety when you're using any shared resources in separate threads (see next section).
 
 ##You're writing multi-threaded code!##
 
@@ -102,7 +87,7 @@ Please keep in mind you may introduce a race condition into your application ina
       end
     end
 
-Because the `redefine_foobar` method can be called from different Threads, two threads may try to execute it and find that the "foobar" method doesn't exist when one tries to run it because another Thread has temporarily removed it. A way to solve this would be something like this:
+Because the `redefine_foobar` method can be called from different threads, two threads may try to execute it and find that the "foobar" method does not exist when one tries to run it because another thread has temporarily removed it. A way to solve this would be something like this:
 
     FOOBAR_LOCK = Mutex.new
 
@@ -118,8 +103,9 @@ Because the `redefine_foobar` method can be called from different Threads, two t
       end
     end
 
-This will ensure only one Thread can execute foobar at a time. If you can avoid it, try no to share state or only share constants which are frozen().
-Configuration
+This will ensure only one Thread can execute foobar at a time. If you can, try to avoid sharing state or only share constants which are frozen().
+
+##Configuration##
 
 Every component has its own [[YAML]] configuration file named after the component which should be in the component's directory. If the component's name is "phone_hero", the configuration filename would be "phone_hero.yml".
 
@@ -162,15 +148,15 @@ The directory structure is simple. Given the component name "killer_tofu", the d
 Note: a more sophisticated "killer_tofu" component may have the following structure:
 
 * components/killer_tofu/killer_tofu.yml
-* components/killer_tofu/killer_tofu.rb
-* components/killer_tofu/tofu_eater.rb
+* components/killer_tofu/lib/killer_tofu.rb
+* components/killer_tofu/lib/tofu_eater.rb
 * components/killer_tofu/spec/killer_tofu_spec.rb
 * components/killer_tofu/spec/tofu_spec.rb
 * components/killer_tofu/spec/lethality_spec.rb
 
 ##Managing lifecycles of servers and objects##
 
-Because [OOP](http://en.wikipedia.org/wiki/Object-oriented_programming) is a totally valid and useful paradigm for software development, it's not compromised in the new component system, despite its scoped method-based paradigm. Also, you may want your component to start up new servers.
+Because [OOP](http://en.wikipedia.org/wiki/Object-oriented_programming) is a useful paradigm for software development, its availability is not compromised in the new component system, despite its scoped method-based paradigm. Also, you may want your component to start up new servers.
 
 ###Don't forget to shutdown your resources!###
 
@@ -233,12 +219,11 @@ You can run the following command:
 
 which will simply move your component to the components/disabled folder, creating it if it doesn't exist.
 
-###Splitting a Component .rb File###
+##Method-based design rationale##
 
-Sometimes you want to breakdown your `component.rb` file into pieces to make them more manageable. You cannot simply split them up and do a require, but you must use the Component subsystem of Adhearsion to load them. So, for example, if you wanted to break up your component into files grouped by each type of `methods_for`, you could do something like this:
+The most significant difference over the old (pre-Adhearsion-0.8.0) component system is the removal of strict OOP. This was done for a few reasons:
 
-    Components.component_manager.load_file File.expand_path(File.dirname(__FILE__) + "/lib/dialplan.rb")
-    Components.component_manager.load_file File.expand_path(File.dirname(__FILE__) + "/lib/events.rb")
-    Components.component_manager.load_file File.expand_path(File.dirname(__FILE__) + "/lib/global.rb")
-    Components.component_manager.load_file File.expand_path(File.dirname(__FILE__) + "/lib/rpc.rb")
+* When someone wishes to simply add a new dialplan method, it's unnecessary to encapsulate that into an object
+* When forcing everyone to instantiate classes that only exist as a framework requirement, the chosen variable names assigned to these objects are meaningless and don't carry any additional meaning over the function name. For example: HelpCommand.help
+* When exposing components to the world via distributed computing, custom objects are not really an option
 
