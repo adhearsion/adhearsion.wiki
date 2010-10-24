@@ -1,4 +1,4 @@
-Asterisk makes a large set of [events](http://www.voip-info.org/wiki/view/asterisk+manager+events) available via the [Manager API](Asterisk-Manager-Interface). In turn, Adhearsion has a rich and very useful events subsystem; this allows you to define custom handlers for callbacks exposed by either Adhearsion itself or by an Adhearsion component you're using. When these callbacks are asynchronously triggered, they utilize a Thread pool so, ideally, the occasional long-running task won't lock up the throughput of events too much.
+Asterisk makes a large set of [events](http://www.voip-info.org/wiki/view/asterisk+manager+events) available via the [[Manager API|Asterisk-Manager-Interface]]. In turn, Adhearsion has a rich and very useful events subsystem; this allows you to define custom handlers for callbacks exposed by either Adhearsion itself or by an Adhearsion component you're using. When these callbacks are asynchronously triggered, they utilize a Thread pool so, ideally, the occasional long-running task won't lock up the throughput of events too much.
 
 ##events.rb##
 

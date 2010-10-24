@@ -4,7 +4,7 @@
 
 The documentation in places like the [Getting Started](http://adhearsion.com/getting_started) page of [http://adhearsion.com](http://adhearsion.com) and this Wiki will continue to need updates.  VOLUNTEERS WANTED!
 
-###[Gem-based components](Gem-based-Components)###
+###[[Gem-based components|Gem-based-Components]]###
 
 This initiative is the result of talks at AdhearsionConf.  Adhearsion should be modified to support installing components as Gems.
 
@@ -35,10 +35,10 @@ EventMachine is a third-party library that essentially allows applications that 
 
 EventMachine was not previously available on JRuby, but now it is.  Because of this, we can depend on EventMachine.
 
-###[FreeSWITCH](FreeSWITCH) compatibility###
+###[[FreeSWITCH]] compatibility###
 
 FreeSWITCH is another open-source telephony engine that's been catching on over the past couple years and offers some interesting benefits to application frameworks like Adhearsion, including some Asterisk presently cannot offer. Adhearsion's dialplan and other framework features will be available to use FreeSWITCH-powered Adhearsion applications.
 
-###[YATE](YATE) compatibility###
+###[[YATE]] compatibility###
 
 Yate is an open-source telephony engine which promotes the philosophy that, with a good API exposed, it should be possible for virtually any kind of application to be built atop it. YATE doesn't have things such as voicemail, queues/agents, a feature-full conferencing abstraction or other common FS or Asterisk elements, leaving that to Adhearsion to implement. This is actually ideal, though it's not certain how possible or easy it will be to implement these atop YATE.

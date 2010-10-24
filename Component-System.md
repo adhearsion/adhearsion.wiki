@@ -121,7 +121,7 @@ Because the `redefine_foobar` method can be called from different Threads, two t
 This will ensure only one Thread can execute foobar at a time. If you can avoid it, try no to share state or only share constants which are frozen().
 Configuration
 
-Every component has its own [YAML](YAML) configuration file named after the component which should be in the component's directory. If the component's name is "phone_hero", the configuration filename would be "phone_hero.yml".
+Every component has its own [[YAML]] configuration file named after the component which should be in the component's directory. If the component's name is "phone_hero", the configuration filename would be "phone_hero.yml".
 
 Example configuration file:
 

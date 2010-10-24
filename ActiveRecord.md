@@ -6,7 +6,7 @@ The Adhearsion code base from the [git](http://git-scm.com/about) repository all
 
 If you already created models for your Rails web application and are looking to use Adhearsion with your existing application, Adhearsion lets you point your project to an existing Rails directory path. When this happens, your Adhearsion code will gain access to your database configurations, your model classes and all of the business logic contained therein. If your Rails app adheres to 'Fat models, thin controllers', then you maximize the reuse of your model classes with Adhearsion.
 
-See the [Rails Integration](Ruby-on-Rails-Integration) page for further instruction.
+See the [[Rails Integration|Ruby-on-Rails-Integration]] page for further instruction.
 
 ##Using Active Record without Rails##
 

@@ -86,4 +86,4 @@ Here are the steps to call Adhearsion in the PBXConfig of trixbox:
 
 Internally for testing purposes, you can create a Misc Application / feature code 999 to call the custom application 'adhearsion' instead of always testing using inbound route.
 
-*Source: [Swapn Blog](http://swapan.wordpress.com/2009/01/26/howto-setup-adhearsion-link-in-trixbox-26/)*
+*Source: [Swapan Blog](http://swapan.wordpress.com/2009/01/26/howto-setup-adhearsion-link-in-trixbox-26/)*
