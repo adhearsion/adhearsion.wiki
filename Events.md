@@ -52,16 +52,23 @@ If you are using Adhearsion's ManagerInterface in a separate script, you may wan
 
 ##Custom Events with AGI command UserEvent##
 
-It is possible to use the AGI command [UserEvent](http://www.voip-info.org/wiki/view/Asterisk+cmd+UserEvent) to send custom events for processing by the Adhearsion events subsystem. However, you must follow a particular format or you risk corrupting the event parsing, which would then stop Adhearsion from processing any further events for that session (see ticket [#58](http://adhearsion.lighthouseapp.com/projects/5871/tickets/58-userevent-appears-to-corrupt-event-parsing)).
+It is possible to use the AGI command [UserEvent](http://www.voip-info.org/wiki/view/Asterisk+cmd+UserEvent) to send custom events for processing by the Adhearsion events subsystem. However, **you must follow a particular format or you risk corrupting the event parsing, which would then stop Adhearsion from processing any further events for that session** (see ticket [#58](http://adhearsion.lighthouseapp.com/projects/5871/tickets/58-userevent-appears-to-corrupt-event-parsing)).  This is unavoidable due to the lack of protocol enforcement by Asterisk.
 
-To send a UserEvent you must follow this format:
+To create a simple named UserEvent use syntax like this:
+
+    exten => _X.,1,UserEvent(MyCustomEvent)
+
+The above example will create a UserEvent named `MyCustomEvent` without any additional information.  This is the safest way to use UserEvents.
+
+It is also possible to send UserEvents with custom data in the event body.  This is were you need to be more careful.  To send a UserEvent with custom information you **must** follow this format:
 
     exten => _X.,1,UserEvent(MYEVENT|key1:value|key2:value)
 
-The key here is that you must separate any key/values with a colon (':'). This will then create an event in events.rb that will look like this:
+The key here is that you **must use key/value pairs and you must separate key/values with a colon (':')**. This will then create an event in events.rb that will look like this:
 
     INFO event_logger: Adhearsion::VoIP::Asterisk::Manager::ManagerInterfaceEvent:
     #<Adhearsion::VoIP::Asterisk::Manager::ManagerInterfaceEvent:0x177611c
     @headers={"Privilege"=>"user,all", "key1"=>"value", "key2"=>"value", "UserEvent"=>"MYEVENT"},
     @name="UserEvent">
 
+Any non-standard syntax in the body of the UserEvent will likely cause a protocol error.  Depending on the nature of the protocol error this may cause Adhearsion to cease processing the events feed.
