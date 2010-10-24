@@ -55,6 +55,8 @@ Make sure that the line remains below the `config.enable_asterisk` line.
 
 The Asterisk Manager Interface supports broadcasting Asterisk events as they occur in real-time. Adhearsion exposes these events very cleanly using its own internal events subsystem. For more information on how to make use of AMI events, see the Wiki's page on [[Events]].
 
+**NOTE** If you use UserEvents be sure to read the [[Events]] page for important information.
+
 ##Controlling Asterisk from Rails with Adhearsion##
 
 Adhearsion ships with custom [DRb](http://www.ruby-doc.org/stdlib/libdoc/drb/rdoc/index.html) support, which allows us to interact with Adhearsion from another application. DRb allows an object in one Ruby process to invoke methods on an object in another Ruby process on the same or a different machine. Add the line below to `config/startup.rb`:
