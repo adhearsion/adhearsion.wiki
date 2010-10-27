@@ -10,7 +10,6 @@
 * Download and install one of the many available soft appliances
   * [AsteriskNOW](http://asterisknow.org/) (screencast available [here](http://blip.tv/file/1632679))
   * [TrixBox](http://www.trixbox.org/) (see the end of this page for specifics on TrixBox)
-  * [Druid](http://voiceroute.net/druiducs)
 
 We have also made a screencast available on how to install Asterisk; it can be found [here](http://blip.tv/file/1287554). There are further installation tips available from the [Voip-Info.org Asterisk Wiki](http://voip-info.org/wiki/view/Asterisk) on this [page](http://www.voip-info.org/wiki-Asterisk%20installation%20tips).
 
