@@ -27,9 +27,9 @@ Since you use Leopard, you already have Ruby and RubyGems installed! All you hav
 This will automatically add the `ahn` command to your system, allowing you to create and start applications in the following step.
 
 Yep, that's it!
----
 
 ###Mac OS X Tiger###
+---
 
 We recommend installing Ruby and RubyGems together using MacPorts. MacPorts is a package manager for Mac OS X, similar to the package managers that come with virtually every Linux distribution. Download MacPorts from [here](http://www.macports.org/install.php) and follow the installation instructions on the website.
 
