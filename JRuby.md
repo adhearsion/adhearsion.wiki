@@ -26,7 +26,7 @@ A nice [Getting Started](http://wiki.jruby.org/wiki/Getting_Started) tutorial wi
 
 ##Starting Adhearsion with JRuby##
 
-JRuby has its own, separate gem repository and requires gems be installed using its own gem executable. If you have the normal Ruby interpreter installed on your system and wish for the global gem command to point to that, you can symlink the JRuby gem command to `/usr/local/bin/jem` to distinguish them.
+JRuby has its own, separate gem repository and requires gems be installed using its own gem executable. If you have the normal Ruby interpreter installed on your system and wish for the global gem command to point to that, you can symlink the JRuby gem command to `/usr/local/bin/jgem` to distinguish them.
 
 Adhearsion has a separate `jahn` executable with a shebang line of `#!/usr/bin/env jruby`. If your jruby is available in your path, you can simply execute `jahn` directly as you would the `ahn` command.
 
