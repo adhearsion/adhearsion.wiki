@@ -44,6 +44,8 @@ Now, just install Adhearsion by doing
 
 This will automatically add the `ahn` command to your system, allowing you to create and start applications in the following step.
 
+---
+
 ###Linux/BSD###
 
 On Linux, it's best to use your distributions's package manager to install Ruby and RubyGems, then have RubyGems update itself.
@@ -67,6 +69,8 @@ Now, we'll use the gem command to install Adhearsion:
     sudo gem install adhearsion
 
 This will automatically add the `ahn` command to your system, allowing you to create and start applications in the following step.
+
+---
 
 ###Microsoft Windows###
 
