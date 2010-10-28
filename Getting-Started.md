@@ -2,13 +2,13 @@
 
 These are the high-level steps to get started with Adhearsion:
 
-    * Install Asterisk
-    * Install Ruby, RubyGems and Adhearsion
-    * Create a new Adhearsion application
-    * Optional: Configure your new application for AMI
-    * Add stuff to dialplan.rb
-    * Start your application
-    * Call your application!
+* Install Asterisk
+* Install Ruby, RubyGems and Adhearsion
+* Create a new Adhearsion application
+* Optional: Configure your new application for AMI
+* Add stuff to dialplan.rb
+* Start your application
+* Call your application!
 
 ##Installing Asterisk##
 
@@ -148,7 +148,7 @@ Adhearsion components are plugins which you can install into your individual app
 
 Here are a few ideas to explore further:
 
-    * Try invoking the `simon_game method` that came with in your dialplan. Hint: it's a memory game.
-    * Try out some of the [Examples](http://adhearsion.com/examples).
+* Try invoking the `simon_game method` that came with in your dialplan. Hint: it's a memory game.
+* Try out some of the [Examples](http://adhearsion.com/examples).
 
 Enjoy!
