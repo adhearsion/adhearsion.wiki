@@ -27,6 +27,7 @@ Since you use Leopard, you already have Ruby and RubyGems installed! All you hav
 This will automatically add the `ahn` command to your system, allowing you to create and start applications in the following step.
 
 Yep, that's it!
+---
 
 ###Mac OS X Tiger###
 
