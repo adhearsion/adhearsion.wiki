@@ -42,13 +42,13 @@ If you are using Adhearsion's ManagerInterface in a separate script, you may wan
 
     class MyManagerInterface < Adhearsion::VoIP::Asterisk::Manager::ManagerInterface 
       def event_message_received(event)   
-        if event.name.downcase == "newstate"     
-          puts "Got a newstate event! #{event.inspect}"   
-        end 
+        if(event.kind_of? Adhearsion::VoIP::Asterisk::Manager::ManagerInterfaceEvent )
+          puts event.inspect
       end
     end
 
     MyManagerInterface.connect ......
+    # some kind of loop or daemon here
 
 ##Custom Events with AGI command UserEvent##
 
