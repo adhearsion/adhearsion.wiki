@@ -44,6 +44,7 @@ If you are using Adhearsion's ManagerInterface in a separate script, you may wan
       def event_message_received(event)   
         if(event.kind_of? Adhearsion::VoIP::Asterisk::Manager::ManagerInterfaceEvent )
           puts event.inspect
+        end
       end
     end
 
