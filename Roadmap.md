@@ -1,27 +1,16 @@
-##1.0 Goals##
-
-###Improved documentation###
-
-The documentation in places like the [Getting Started](http://adhearsion.com/getting_started) page of [http://adhearsion.com](http://adhearsion.com) and this Wiki will continue to need updates.  VOLUNTEERS WANTED!
-
-###[[Gem-based components|Gem-based-Components]]###
-
-This initiative is the result of talks at AdhearsionConf.  Adhearsion should be modified to support installing components as Gems.
+##1.0 Release Family Goals##
 
 ###Bundler support###
 
-This is also tentative for 1.0.  If we do not support it natively, its use with Adhearsion should at least be documented.  If native support is not ready by 1.0, this will move to a Post 1.0 task.
+Adhearsion should be able to optionally support Bundler if a Gemfile is present. Bundler support will not be mandatory for at least the 1.0 line.
 
-###Critical Bugfixes###
+###Migrate to RSpec###
 
-The following bugs are identified as being in the critical path to releasing Adhearsion 1.0:
-[https://adhearsion.lighthouseapp.com/projects/5871-adhearsion/milestones/83416-087](https://adhearsion.lighthouseapp.com/projects/5871-adhearsion/milestones/83416-087)
+Presently Adhearsion mostly uses a Ruby testing framework called Test::Spec and Test::Unit, though it has a much smaller community and not nearly the number of features as a competing framework called RSpec. Adhearsion was on RSpec quite a while ago and certain portions of the Adhearsion codebase (namely, Theatre) are tested with RSpec.  This is an old todo from Jay, but it has the nice side effect of improving our support for Ruby 1.9.  This effort is complete.
 
-##Stable branch goals (Post 1.0)##
+###Support for Ruby 1.9###
 
-###Migrate Adhearsion tests back to RSpec###
-
-Presently Adhearsion mostly uses a Ruby testing framework called Test-Spec, though it has a much smaller community and not nearly the number of features as a competing framework called RSpec. Adhearsion was on RSpec quite a while ago and certain portions of the Adhearsion codebase are tested with RSpec but, in this release, it'll be back on it entirely. It's a good rule of thumb for serious programming efforts to periodically refactor their unit tests and this will be good timing for the due maintenance.
+There are increasing requests on the mailing list and in IRC for Adhearsion to support Ruby 1.9.  This will be a goal of the Adhearsion 1.0 release series.  This goal is dependent on the RSpec migration as there are incompatibilities between the Test::Unit that ships in 1.8 vs. 1.9.
 
 ###Application [testing](testing) framework###
 
