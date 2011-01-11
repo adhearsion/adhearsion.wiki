@@ -12,10 +12,6 @@ Presently Adhearsion mostly uses a Ruby testing framework called Test::Spec and 
 
 There are increasing requests on the mailing list and in IRC for Adhearsion to support Ruby 1.9.  This will be a goal of the Adhearsion 1.0 release series.  This goal is dependent on the RSpec migration as there are incompatibilities between the Test::Unit that ships in 1.8 vs. 1.9.
 
-###Application [testing](testing) framework###
-
-Testing individual telephony applications is extremely difficult. The innovations being rolled into Adhearsion before this release will dramatically help the testability of telephony applications. After this release, all applications will be relatively testable to ensure QA programmatically. Some of this functionality will be built upon SIPr.
-
 ##Future Development ("Unstable" branch) goals:##
 
 ###Move to EventMachine###
@@ -23,6 +19,11 @@ Testing individual telephony applications is extremely difficult. The innovation
 EventMachine is a third-party library that essentially allows applications that make heavy use of sockets and events perform much better by utilizing the kernel timer and evented networking. This would have an added benefit of simplifying the Adhearsion codebase by allowing for the removal of most of Theatre.
 
 EventMachine was not previously available on JRuby, but now it is.  Because of this, we can depend on EventMachine.
+
+###Application [testing](testing) framework###
+
+Testing individual telephony applications is extremely difficult. The innovations being rolled into Adhearsion before this release will dramatically help the testability of telephony applications. After this release, all applications will be relatively testable to ensure QA programmatically. Some of this functionality will be built upon SIPr.
+
 
 ###[[FreeSWITCH]] compatibility###
 
