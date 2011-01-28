@@ -23,13 +23,13 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
 
     default_run_options[:pty] = true
 
-    set :application, "ahntestapp"
+    set :application, "ahntestapp"     # Change this to the name of your app
     set :deploy_to, "/home/#{application}"
     set :user, "#{application}"
     set :use_sudo, false
-    role :app, "example.com"
+    role :app, "example.com"           # Change this to where your app should run
 
-    set :repository, "git://github.com/...."
+    set :repository, "git://github.com/...." # Change this to where your app lives
     set :scm, :git
     set :deploy_via, :export # :remote_cache
     set :branch, "master"
