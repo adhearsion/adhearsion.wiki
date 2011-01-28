@@ -22,6 +22,7 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 * [[Gem-based Components|Gem-based-Components]] - how to create, distribute and use Adhearsion Components via RubyGems
 * [[JRuby|JRuby]] - using Adhearsion with JRuby (Ruby inside the JVM)
 * [[Platforms|Platforms]] - officially supported and recommended platforms for deploying Adhearsion
+* [[Deploying Adhearsion|Deploying-Adhearsion]] - a brief guide to deploying Adhearsion applications using Capistrano
 * [[Questions & Reporting Issues|Question-and-Reporting-Issues]] - locations to submit questions and issues
 * [[Text to Speech|Text-to-Speech]] - some of the numerous approaches to using TTS with Adhearsion
 * [[Using Oracle|Using-Oracle]] - potential bumps in the road with Oracle
