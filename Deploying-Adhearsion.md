@@ -24,7 +24,7 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
     default_run_options[:pty] = true
 
     set :application, "ahntestapp"     # Change this to the name of your app
-    set :deploy_to, "/home/#{application}"
+    set :deploy_to, "/srv/adhearsion/#{application}"
     set :user, "#{application}"
     set :use_sudo, false
     role :app, "example.com"           # Change this to where your app should run
@@ -34,14 +34,13 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
     set :deploy_via, :export # :remote_cache
     set :branch, "master"
 
-    set :rvm_ruby_string, "ruby-1.8.7@#{application}"
+    set :rvm_ruby_string, "ruby-1.8.7@#{application}" # or jruby
     set :rvm_type, :user
 
     namespace :deploy do
       after "deploy:update", "deploy:restart"
 
       task :finalize_update do
-        run "chmod -R g+w #{release_path}"
         run "rm -rf #{release_path}/log && ln -s #{deploy_to}/shared/log #{release_path}/log"
       end
 
