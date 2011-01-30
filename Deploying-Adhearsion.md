@@ -8,11 +8,13 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
 5. Capistrano, railsless-deploy and rvm installed on your development machine
 
 ## Setup steps
-1. Copy the below code to yourahnapp/Capfile.
+1. Copy the below Capfile to yourahnapp/Capfile.
 2. Replace "ahntestapp" with your application name, "example.com" with your server's domain/IP and configure your repository settings.
-3. Commit your ahn app to a git repo if you havn't already, and push to your repo URL.
-4. Run `cap deploy:setup` from your development machine to setup your application directory structure on the remote server.
-5. Run `cap deploy` from your development machine to deploy to your server and restart adhearsion.
+3. Copy the below init.d script to /etc/init.d/adhearsion and tweak the rvm details and path to your application
+4. Copy the below init.rb script to yourahnapp/init.rb
+5. Commit your ahn app to a git repo if you havn't already, and push to your repo URL.
+6. Run `cap deploy:setup` from your development machine to setup your application directory structure on the remote server.
+7. Run `cap deploy` from your development machine to deploy to your server and restart adhearsion.
 
 ## Capfile
 
@@ -45,8 +47,7 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
       end
 
       task :restart, :roles => :app do
-        run "ahnctl stop #{release_path} --pid-file=#{deploy_to}/shared/pids/adhearsion.pid"
-        run "ahnctl start #{release_path} --pid-file=#{deploy_to}/shared/pids/adhearsion.pid"
+        run "ruby #{release_path}/adhearsion/init.rb restart"
       end
 
       after "deploy:setup", "deploy:setup_shared_dirs"
@@ -56,3 +57,53 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
         run "mkdir #{deploy_to}/shared/log"
       end
     end
+
+## init.d script
+    # Adhearsion, open source collaboration framework
+    #
+    # Init Script
+    #
+    # /etc/init.d/adhearsion
+
+    ### BEGIN INIT INFO
+    # Provides:          adhearsion
+    # Required-Start:    $network
+    # Required-Stop:
+    # Default-Start:     3 5
+    # Default-Stop:      0 1 2 6
+    # Short-Description: Adhearsion app daemon
+    # Description:       Adhearsion telephony application
+    ### END INIT INFO
+
+    su -c "rvm_path=$HOME/.rvm/ $HOME/.rvm/bin/rvm-shell 'ruby-1.8.7' -c 'ruby /home/prt/application/current/adhearsion/init.rb $1'"
+
+## init.rb
+
+    #!/usr/bin/env ruby
+
+    APP_PATH = File.dirname(__FILE__)
+    APP_NAME = APP_PATH.split('/').last
+    PID_FILE = "#{APP_PATH}/../../../shared/adhearsion/pids/adhearsion.pid"
+
+    def start
+      `ahnctl start #{APP_PATH} --pid-file=#{PID_FILE}`
+    end
+
+    def stop
+      `ahnctl stop #{APP_PATH} --pid-file=#{PID_FILE}`
+    end
+
+    case ARGV.first
+    when "start"
+      puts start
+    when "stop"
+      puts stop
+    when "restart"
+      puts stop
+      puts start
+    else
+      puts "Usage: #{APP_NAME} {start|stop|restart}"
+      exit
+    end
+
+    exit
