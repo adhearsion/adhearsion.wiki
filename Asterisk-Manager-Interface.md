@@ -87,7 +87,7 @@ Adhearsion's AMI library was designed to be very reusable. Here's an example Rub
     response = asterisk.send_action "Originate", "Channel" => "SIP/mytrunk",
         "Application" => "Playback", "Args" => "hello-world"
 
-    puts response.headers.inspect
+    p response.headers
 
 ##Handling Future Resources##
 
