@@ -1,16 +1,31 @@
 ##1.0 Release Family Goals##
 
-###Bundler support###
+###v1.0.1 - Week beginning 21st Feb 2011?###
 
-Adhearsion should be able to optionally support Bundler if a Gemfile is present. Bundler support will not be mandatory for at least the 1.0 line.
-
-###Migrate to RSpec###
+####Migrate to RSpec####
 
 Presently Adhearsion mostly uses a Ruby testing framework called Test::Spec and Test::Unit, though it has a much smaller community and not nearly the number of features as a competing framework called RSpec. Adhearsion was on RSpec quite a while ago and certain portions of the Adhearsion codebase (namely, Theatre) are tested with RSpec.  This is an old todo from Jay, but it has the nice side effect of improving our support for Ruby 1.9.  This effort is complete.
 
-###Support for Ruby 1.9###
+####Support for Ruby 1.9####
 
 There are increasing requests on the mailing list and in IRC for Adhearsion to support Ruby 1.9.  This will be a goal of the Adhearsion 1.0 release series.  This goal is dependent on the RSpec migration as there are incompatibilities between the Test::Unit that ships in 1.8 vs. 1.9.
+
+###v1.1.0 - Simultaneous with v1.0.1 - Ideas stolen from Rails###
+
+####Bundler support####
+
+Adhearsion should be able to optionally support Bundler if a Gemfile is present. Bundler support will not be mandatory for at least the 1.0 line.
+
+####YAML App config####
+Instead of setting variables in startup.rb, config would be done via YAML - this leads us nicely to...
+
+####Environments####
+Production, development, testing etc environments each with separate config.
+
+###v1.2.0###
+
+####Console####
+Live interaction with the Adhearsion process to manipulate calls, view data, etc.
 
 ##Future Development ("Unstable" branch) goals:##
 
