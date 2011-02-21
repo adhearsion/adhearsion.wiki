@@ -22,6 +22,14 @@ Instead of setting variables in startup.rb, config would be done via YAML - this
 ####Environments####
 Production, development, testing etc environments each with separate config.
 
+###v1.1.1 - March 2011?###
+
+####Further commands####
+Add in some missing AGI commands so that calling execute directly can be a rare occurrence. Especially...
+
+####TTS Support####
+Support for TTS via app_swift, Tropo, etc should be really simple
+
 ###v1.2.0###
 
 ####Console####
