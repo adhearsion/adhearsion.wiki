@@ -9,7 +9,8 @@
 ###Ruby VMs:###
 
 * JRuby (1.5.x) RECOMMENDED
-* MRI (1.8.6/1.8.7)
+* Ruby 1.8.6, 1.8.7
+* Ruby 1.9.2
 
 ##Known to work (but not necessarily well tested)##
 
