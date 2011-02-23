@@ -215,9 +215,13 @@ The `methods_for()` method instantiates a new anonymous Module by doing `Module.
 
 You can run the following command:
 
-    ahn enable component <ComponentName>
+    ahn disable component <ComponentName>
 
 which will simply move your component to the components/disabled folder, creating it if it doesn't exist.
+
+    ahn enable component <ComponentName>
+
+will move it back to components/
 
 ##Method-based design rationale##
 
