@@ -7,7 +7,7 @@
 5. Prepare release announcement and send to:
     1. asterisk-users@lists.digium.com
     2. adhearsion@groups.google.com
-    3. Blog post (labs.tropo.com or digitalmantra.org)
+    3. Blog post (labs.tropo.com or mojolingo.com)
 6. Update version number (for next release) in Git HEAD and push
     1. CHANGELOG
     2. /lib/adhearsion/version.rb
