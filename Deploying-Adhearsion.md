@@ -4,17 +4,18 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
 1. A user on the server specifically for your app
 2. Ruby installed via RVM for that user
 3. An rvm gemset for your application
-4. The following gems installed in that gemset: Adhearsion, Capistrano, i18n
+4. The following gems installed in that gemset: Adhearsion, Capistrano, i18n, god
 5. Capistrano, railsless-deploy and rvm installed on your development machine
 
 ## Setup steps
 1. Copy the below Capfile to yourahnapp/Capfile.
 2. Replace "ahntestapp" with your application name, "example.com" with your server's domain/IP and configure your repository settings.
 3. Copy the below init.d script to /etc/init.d/adhearsion and tweak the rvm details and path to your application
-4. Copy the below init.rb script to yourahnapp/init.rb
+4. Copy the below adhearsion.god script to yourahnapp/adhearsion.god, tweak file paths, gemsets and app name to your liking
 5. Commit your ahn app to a git repo if you havn't already, and push to your repo URL.
-6. Run `cap deploy:setup` from your development machine to setup your application directory structure on the remote server.
-7. Run `cap deploy` from your development machine to deploy to your server and restart adhearsion.
+6. Setup god to run on startup via init.d or similar, using the path to adhearsion.god
+7. Run `cap deploy:setup` from your development machine to setup your application directory structure on the remote server.
+8. Run `cap deploy` from your development machine to deploy to your server and restart adhearsion.
 
 ## Capfile
 
@@ -47,7 +48,7 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
       end
 
       task :restart, :roles => :app do
-        run "ruby #{release_path}/adhearsion/init.rb restart"
+        run "god restart ahntestapp-adhearsion"
       end
 
       after "deploy:setup", "deploy:setup_shared_dirs"
@@ -58,52 +59,60 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
       end
     end
 
-## init.d script
-    # Adhearsion, open source collaboration framework
-    #
-    # Init Script
-    #
-    # /etc/init.d/adhearsion
+## adhearsion.god
 
-    ### BEGIN INIT INFO
-    # Provides:          adhearsion
-    # Required-Start:    $network
-    # Required-Stop:
-    # Default-Start:     3 5
-    # Default-Stop:      0 1 2 6
-    # Short-Description: Adhearsion app daemon
-    # Description:       Adhearsion telephony application
-    ### END INIT INFO
-
-    su -c "rvm_path=$HOME/.rvm/ $HOME/.rvm/bin/rvm-shell 'ruby-1.8.7' -c 'ruby /home/prt/application/current/adhearsion/init.rb $1'"
-
-## init.rb
-
-    #!/usr/bin/env ruby
+    # run with: god -c /path/to/adhearsion.god -D
 
     APP_PATH = File.dirname(__FILE__)
-    APP_NAME = APP_PATH.split('/').last
     PID_FILE = "#{APP_PATH}/../../../shared/adhearsion/pids/adhearsion.pid"
 
-    def start
-      `ahnctl start #{APP_PATH} --pid-file=#{PID_FILE}`
+    def ahnctl_command(action = 'start')
+      "rvm_path=$HOME/.rvm/ $HOME/.rvm/bin/rvm-shell 'ruby-1.9.2@ahntestapp' -c 'cd #{APP_PATH} && bundle exec ahnctl #{action} #{APP_PATH} --pid-file=#{PID_FILE}'"
     end
 
-    def stop
-      `ahnctl stop #{APP_PATH} --pid-file=#{PID_FILE}`
-    end
+    God.watch do |w|
+      w.name = "ahntestapp-adhearsion"
+      w.group = "ahntestapp"
 
-    case ARGV.first
-    when "start"
-      puts start
-    when "stop"
-      puts stop
-    when "restart"
-      puts stop
-      puts start
-    else
-      puts "Usage: #{APP_NAME} {start|stop|restart}"
-      exit
-    end
+      w.interval = 30.seconds
+      w.start_grace = 20.seconds
+      w.restart_grace = 20.seconds
 
-    exit
+      w.start = ahnctl_command 'start'
+      w.stop = ahnctl_command 'stop'
+      w.restart = ahnctl_command 'restart'
+
+      w.pid_file = PID_FILE
+      w.behavior :clean_pid_file
+
+      w.start_if do |start|
+        start.condition(:process_running) do |c|
+          c.interval = 5.seconds
+          c.running = false
+        end
+      end
+
+      w.restart_if do |restart|
+        restart.condition(:memory_usage) do |c|
+          c.above = 150.megabytes
+          c.times = [3, 5] # 3 out of 5 intervals
+        end
+
+        restart.condition(:cpu_usage) do |c|
+          c.above = 50.percent
+          c.times = 5
+        end
+      end
+
+      w.lifecycle do |on|
+        on.condition(:flapping) do |c|
+          c.to_state = [:start, :restart]
+          c.times = 5
+          c.within = 5.minute
+          c.transition = :unmonitored
+          c.retry_in = 10.minutes
+          c.retry_times = 5
+          c.retry_within = 2.hours
+        end
+      end
+    end
