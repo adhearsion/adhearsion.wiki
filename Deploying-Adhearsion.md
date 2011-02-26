@@ -67,7 +67,7 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
     PID_FILE = "#{APP_PATH}/../../../shared/adhearsion/pids/adhearsion.pid"
 
     def ahnctl_command(action = 'start')
-      "rvm_path=$HOME/.rvm/ $HOME/.rvm/bin/rvm-shell 'ruby-1.9.2@ahntestapp' -c 'cd #{APP_PATH} && bundle exec ahnctl #{action} #{APP_PATH} --pid-file=#{PID_FILE}'"
+      "rvm_path=$HOME/.rvm/ $HOME/.rvm/bin/rvm-shell 'ruby-1.9.2@ahntestapp' -c 'bundle exec ahnctl #{action} #{APP_PATH} --pid-file=#{PID_FILE}'"
     end
 
     God.watch do |w|
@@ -77,6 +77,8 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
       w.interval = 30.seconds
       w.start_grace = 20.seconds
       w.restart_grace = 20.seconds
+
+      w.dir = APP_PATH
 
       w.start = ahnctl_command 'start'
       w.stop = ahnctl_command 'stop'
