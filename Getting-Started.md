@@ -12,7 +12,7 @@ These are the high-level steps to get started with Adhearsion:
 
 ##Shortcuts##
 
-If your distributions is listed below, follow the link to a pre-made script for bootstrapping a fully functional ready-to-run Adhearsion environment:
+If your distribution is listed below, follow the link to a pre-made script for bootstrapping a fully functional ready-to-run Adhearsion environment:
 
 * [Trixbox CE 2.8](https://gist.github.com/843946) ([Screencast](http://bit.ly/fHHGxm))
 * [Elastix 1.6 & 2.0](https://gist.github.com/843946)
