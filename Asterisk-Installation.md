@@ -64,6 +64,8 @@ Please refer to this [page](Asterisk-Manager-Interface).
 
 ##TrixBox Installation Instructions##
 
+For a step-by-step tutorial, see the [Adhearsion & Trixbox CE Screencast](http://bit.ly/fHHGxm)
+
 Here are the steps to call Adhearsion in the PBXConfig of trixbox:
 
 1. Create a custom destination named 'adhearsion'
