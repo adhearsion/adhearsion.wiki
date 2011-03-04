@@ -10,13 +10,73 @@ These are the high-level steps to get started with Adhearsion:
 * Start your application
 * Call your application!
 
+##Shortcuts##
+
+If your distributions is listed below, follow the link to a pre-made script for bootstrapping a fully functional ready-to-run Adhearsion environment:
+
+* [Trixbox CE 2.8](https://gist.github.com/843946) ([Screencast](http://bit.ly/fHHGxm))
+* [Elastix 1.6 & 2.0](https://gist.github.com/843946)
+* [PBX-in-a-Flash](https://gist.github.com/843946)
+* [AsteriskNOW 1.6](https://gist.github.com/843946)
+
 ##Installing Asterisk##
 
 Instructions to help install Asterisk can be found [here](Asterisk-Installation)
 
 ##Installing Ruby, RubyGems and Adhearsion##
 
+###Linux (Red Hat, CentOS, Ubuntu, Debian, others), BSD, Solaris###
+####Option 1: RVM (Recommended)####
+
+The easiest way to get started quickly is likely to use [RVM](http://rvm.beginrescueend.com).  Installing Ruby can be as simple as:
+
+    bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )
+
+This shell one-liner will download and install RVM.  Read the instructions printed on the screen to complete its installation.  Once complete, install your preferred Ruby interpreter:
+
+    # Ruby 1.8.7:
+    rvm install 1.8.7
+
+    # ... or Ruby 1.9.2:
+    rvm install 1.9.2
+
+    # ... or JRuby:
+    rvm install jruby
+
+Once the RVM installation completes, install Adhearsion using the gem command:
+
+    gem install adhearsion
+
+That's it! Continue on down to "Creating and running your first application."
+
+####Option 2: System Ruby####
+You may prefer to use the Ruby package that comes with your operating system. 
+
+Note that Adhearsion requires at least Ruby 1.8.6, which is not available on Red Hat Enterprise Linux 5 and CentOS 5.  If you are using CentOS 5 (this includes Trixbox CE, Elastix, AsteriskNOW and PBX-in-a-Flash) you will need to use the Shortcut script at the top of this page, the RVM method above or compile and install Ruby manually to use Adhearsion.
+
+On Debian and Ubuntu, you can install Ruby and RubyGems this way:
+
+    sudo apt-get install -y ruby1.8-dev rubygems1.8   irb1.8 libsqlite3-ruby1.8
+
+On the Red Hat variants such as RHEL, Fedora, and CentOS, run the following command:
+
+    sudo yum install -y ruby ruby-rdoc ruby-irb   ruby-sqlite3 
+
+####Updating RubyGems####
+
+Before we install any gems with RubyGems, let's make sure we're using the latest version. Upgrade RubyGems by running the following command.
+
+    sudo gem update --system
+
+Now, we'll use the gem command to install Adhearsion:
+
+    sudo gem install adhearsion
+
+This will automatically add the `ahn` command to your system, allowing you to create and start applications in the following step.
+
 Installing Adhearsion is very simple on all platforms. The [Ruby](http://www.ruby-lang.org/en/) language has an official package manager named [RubyGems](http://rubygems.org/), which conveniently streamlines the installation of third-party software.  Once you install Ruby and RubyGems, you can use RubyGems to install Adhearsion.  Each operating system works with RubyGems, but with slight differences: 
+
+---
 
 ###Mac OS X Leopard/Snow Leopard###
 
@@ -46,32 +106,6 @@ This will automatically add the `ahn` command to your system, allowing you to cr
 
 ---
 
-###Linux/BSD###
-
-On Linux, it's best to use your distributions's package manager to install Ruby and RubyGems, then have RubyGems update itself.
-
-On Debian and Ubuntu, you can install Ruby and RubyGems this way:
-
-    sudo apt-get install -y ruby1.8-dev rubygems1.8   irb1.8 libsqlite3-ruby1.8
-
-On the Red Hat variants such as RHEL, Fedora, and CentOS, run the following command:
-
-    sudo yum install -y ruby ruby-rdoc ruby-irb   ruby-sqlite3 
-
-####Updating RubyGems####
-
-Before we install any gems with RubyGems, let's make sure we're using the latest version. Upgrade RubyGems by running the following command.
-
-    sudo gem update --system
-
-Now, we'll use the gem command to install Adhearsion:
-
-    sudo gem install adhearsion
-
-This will automatically add the `ahn` command to your system, allowing you to create and start applications in the following step.
-
----
-
 ###Microsoft Windows###
 
 On Microsoft Windows, you would install Ruby and RubyGems using these steps:
@@ -82,9 +116,7 @@ On Microsoft Windows, you would install Ruby and RubyGems using these steps:
 
     gem install adhearsion
 
-**Note: Currently Adhearsion does not work as a Windows Service and therefore will only run interactively on Windows. It is on the roadmap to support a Windows Service in the near future.**
-
-For more ways to install Adhearsion (including how to get the latest-and-greatest code) see the [Download](http://adhearsion.com/download) page.
+**Note: Currently Adhearsion does not work as a Windows Service and therefore will only run interactively on Windows.**
 
 ##Creating and running your first application##
 
