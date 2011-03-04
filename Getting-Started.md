@@ -2,13 +2,13 @@
 
 These are the high-level steps to get started with Adhearsion:
 
-* Install Asterisk
-* Install Ruby, RubyGems and Adhearsion
-* Create a new Adhearsion application
-* Optional: Configure your new application for AMI
-* Add stuff to dialplan.rb
-* Start your application
-* Call your application!
+0. Install Asterisk
+0. Install Ruby, RubyGems and Adhearsion
+0. Create a new Adhearsion application
+0. _Optional:_ Configure your new application for AMI
+0. Add stuff to dialplan.rb
+0. Start your application
+0. Call your application!
 
 ##Shortcuts##
 
