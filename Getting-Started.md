@@ -19,6 +19,10 @@ If your distribution is listed below, follow the link to a pre-made script for b
 * [PBX-in-a-Flash](https://gist.github.com/843946)
 * [AsteriskNOW 1.6](https://gist.github.com/843946)
 
+These scripts will install Ruby, RubyGems and Adhearsion for you.  If Asterisk does not come bundled, it will install the distribution's Asterisk package.
+
+If you used a Shortcut script you may now skip directly to the "Create a new Adhearsion application" step below.
+
 ##Installing Asterisk##
 
 Instructions to help install Asterisk can be found [here](Asterisk-Installation)
