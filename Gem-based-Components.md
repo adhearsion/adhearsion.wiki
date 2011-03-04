@@ -1,4 +1,4 @@
-This page describes how to create, distribute and use Adhearsion Components via RubyGems.
+This page describes how to create, distribute and use Adhearsion Components via RubyGems.  If you are looking for components to use in your own projects, check out [http://AhnHub.com](http://AhnHub.com) for a searchable listing.
 
 RubyGems is a packaging system for Ruby libraries.  For more information visit [http://rubygems.org](http://rubygems.org).
 
