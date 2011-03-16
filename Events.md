@@ -23,7 +23,7 @@ Notice how, for this namespace (the `/asterisk/before_call` namespace), a Call o
 
 You may process each event as it comes into the events.rb file and then evaluate the events as follows:
 
-    events.each do |event|
+    events.asterisk.manager_interface.each do |event|
       case event.name.downcase
       when "hangup"
         ahn_log "Hung up @ #{Time.now}"
