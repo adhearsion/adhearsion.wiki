@@ -53,7 +53,7 @@ Make sure that the line remains below the `config.enable_asterisk` line.
 
 ##Using AMI events##
 
-The Asterisk Manager Interface supports broadcasting Asterisk events as they occur in real-time. Adhearsion exposes these events for easy processing using its own internal events subsystem. For more information on how to make use of AMI events, see the [[Events|Events page]].
+The Asterisk Manager Interface supports broadcasting Asterisk events as they occur in real-time. Adhearsion exposes these events for easy processing using its own internal events subsystem. For more information on how to make use of AMI events, see the [[Events page|Events]].
 
 **NOTE** If you use UserEvents be sure to read the [[Events]] page for important information.
 
