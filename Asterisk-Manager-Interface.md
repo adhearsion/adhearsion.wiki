@@ -90,7 +90,7 @@ Adhearsion's AMI library was designed to be very reusable. Here's an example Rub
     p response.headers
 
 For playback application:
-response = asterisk.send_action "Originate", "Channel" => "SIP/mytrunk",
+       response = asterisk.send_action "Originate", "Channel" => "SIP/mytrunk",
         "Application" => "Playback", "Data" => "hello-world"
 ##Handling Future Resources##
 
