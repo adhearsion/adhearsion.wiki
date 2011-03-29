@@ -1,5 +1,13 @@
 The component system is designed to provide an easy interface for developing plug-ins for Adhearsion that can be easily shared with the Adhearsion community. You can see a community member discuss their implementation experience [here](http://jaysonvaughn.wordpress.com/2009/02/04/queuestatus-component-for-adhearsion/).  Starting with Adhearsion 1.0, components may be installed via RubyGems.  [[Learn more about Gem-based components here|Gem-based-components]].
 
+##Creating a blank component##
+
+Start by running the "ahn" shell command.  Doing so inside of an existing Adhearsion application will put the skeleton component into the components/ directory.  Doing it outside of an Adhearsion app puts it into the current directory.  In both cases the resulting skeleton can be easily packaged into a gem.
+
+    ahn create component mycomponent
+
+This will create the directory "mycomponent" with an example library file and an example YAML configuration file.
+
 ##Scoped methods##
 
     # components/my_component/my_component.rb
