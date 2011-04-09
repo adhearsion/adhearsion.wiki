@@ -1,12 +1,15 @@
 ##1.0 Release Family Goals##
 
-###v1.1.0 - Late Feb 2011? - Ideas stolen from Rails###
+###v1.1.0 - Mid April 2011 - Ideas stolen from Rails###
 
 ####YAML App config####
 Instead of setting variables in startup.rb, config would be done via YAML - this leads us nicely to...
 
 ####Environments####
 Production, development, testing etc environments each with separate config.
+
+####New Generators####
+Apps, components, God, Capistrano, etc
 
 ###v1.1.1 - March 2011?###
 
@@ -32,7 +35,6 @@ EventMachine was not previously available on JRuby, but now it is.  Because of t
 ###Application [testing](testing) framework###
 
 Testing individual telephony applications is extremely difficult. The innovations being rolled into Adhearsion before this release will dramatically help the testability of telephony applications. After this release, all applications will be relatively testable to ensure QA programmatically. Some of this functionality will be built upon SIPr.
-
 
 ###[[FreeSWITCH]] compatibility###
 
