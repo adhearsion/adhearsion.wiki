@@ -10,12 +10,11 @@ Below follows a brief tutorial in deploying Adhearsion applications using Capist
 ## Setup steps
 1. Copy the below Capfile to yourahnapp/Capfile.
 2. Replace "ahntestapp" with your application name, "example.com" with your server's domain/IP and configure your repository settings.
-3. Copy the below init.d script to /etc/init.d/adhearsion and tweak the rvm details and path to your application
-4. Copy the below adhearsion.god script to yourahnapp/adhearsion.god, tweak file paths, gemsets and app name to your liking
-5. Commit your ahn app to a git repo if you havn't already, and push to your repo URL.
-6. Setup god to run on startup via init.d or similar, using the path to adhearsion.god
-7. Run `cap deploy:setup` from your development machine to setup your application directory structure on the remote server.
-8. Run `cap deploy` from your development machine to deploy to your server and restart adhearsion.
+3. Copy the below adhearsion.god script to yourahnapp/adhearsion.god, tweak file paths, gemsets and app name to your liking
+4. Commit your ahn app to a git repo if you havn't already, and push to your repo URL.
+5. Setup god to run on startup via init.d or similar, using the path to adhearsion.god
+6. Run `cap deploy:setup` from your development machine to setup your application directory structure on the remote server.
+7. Run `cap deploy` from your development machine to deploy to your server and restart adhearsion.
 
 ## Capfile
 
