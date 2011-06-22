@@ -90,8 +90,9 @@ Adhearsion's AMI library was designed to be very reusable. Here's an example Rub
     p response.headers
 
 For playback application:
-       response = asterisk.send_action "Originate", "Channel" => "SIP/mytrunk",
-        "Application" => "Playback", "Data" => "hello-world"
+
+    response = asterisk.send_action "Originate", "Channel" => "SIP/mytrunk",
+       "Application" => "Playback", "Data" => "hello-world"
 ##Handling Future Resources##
 
 A Future Resource allows you to have an object updated on a future event. Adhearsion provides this capability to deal with the asynchronous nature of AMI requests and responses. An example would be to launch a request for the status of a call channel over AMI. The AMI action ['Status'](http://www.voip-info.org/wiki/view/Asterisk+Manager+API+Action+Status) only returns that the action was accepted by the AMI, but the result of that status request comes back as a response event. If you call the method synchronously:
