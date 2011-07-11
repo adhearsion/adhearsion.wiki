@@ -9,8 +9,11 @@
 ###Ruby VMs:###
 
 * JRuby (1.5.x) RECOMMENDED
+* Ruby 1.9.2 RECOMMENDED
 * Ruby 1.8.6, 1.8.7
-* Ruby 1.9.2
+* Ruby Enterprise Edition 2011.03
+
+Mojo Lingo keeps all of the supported Adhearsion versions running under continuous integration with Jenkins.  You can view the dashboard here: http://ci.mojolingo.com/
 
 ##Known to work (but not necessarily well tested)##
 
