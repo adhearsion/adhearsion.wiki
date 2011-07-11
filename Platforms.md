@@ -8,7 +8,7 @@
 
 ###Ruby VMs:###
 
-* JRuby (1.5.x) RECOMMENDED
+* JRuby (1.5.x, 1.6.2+) RECOMMENDED
 * Ruby 1.9.2 RECOMMENDED
 * Ruby 1.8.6, 1.8.7
 * Ruby Enterprise Edition 2011.03
