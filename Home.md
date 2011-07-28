@@ -37,12 +37,11 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 
 * [[Community Projects|Community-Projects]] - a couple of community-created examples
 * [[Examples|Examples]] - where to find additional examples
-* [[Public Sandbox|Public-Sandbox]] - a place to develop and test without installing Asterisk
 
 ###Roadmap & Future Plans###
 
 * [[Alarm Subsystem|Alarm-Subsystem]] - allowing recovery logic to be predicted and prepared on a per-application basis
-* [[FreeSWITCH]] - project to add FreeSwitch, a soft-switch (not a PBX) for routing media 
+* [[FreeSWITCH]] - project to add FreeSwitch, a soft-switch (not a PBX) for routing media
 * [[Roadmap|Roadmap]] - what we're working on
 
 ###Media###
