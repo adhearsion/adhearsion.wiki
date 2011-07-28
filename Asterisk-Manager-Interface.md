@@ -42,6 +42,8 @@ Additionally you will need to define an AMI user for your Adhearsion app. Below 
 
 The permission settings above provide complete access to Asterisk and is the recommended setting. You can limit the access to AMI if you wish, provided you know exactly which actions you want to allow.
 
+**NOTE** You must create a user with both read and write permissions in Asterisk manager.conf file. Adhearsion opens two connections to that user. One sends actions and one listen to requests and events. A read only user will cause Adhearsion to throw an exception that it can not connect to the Asterisk Manager Interface without such user.
+
 ##Configure Adhearsion##
 
 Enabling Adhearsion to use AMI is quite easy. In your Adhearsion application, open up `config/startup.rb` with a text editor and uncomment the line that looks similar to the following:
