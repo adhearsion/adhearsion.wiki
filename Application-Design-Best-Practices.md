@@ -20,3 +20,10 @@ Most telephony applications will eventually need more prompts than come with Ast
 
 * Always store the highest quality audio format you can.  Someday, down the road, you will need to edit the prompt and in this way you can avoid generational loss.  If you need to generate a different format for use with Asterisk, do it as a Rake task and run it each time you deploy the code.  [Sox](http://sox.sourceforge.net/) will help with this task. See [this page on VoIP Info Wiki](http://www.voip-info.org/wiki/view/Convert+WAV+audio+files+for+use+in+Asterisk) for more details.
 
+## Text-to-Speech
+
+Text-to-speech is a great way to prototype voice applications. It allows you to get moving quickly writing code and testing without waiting for recordings to be available, or having to take the time to make recordings yourself.
+
+* If Text-to-Speech is going to be a requirement for production, identify this as early in the development process as possible.  You will need to consider licensing for most TTS engines, the cost for which is in part driven by the number of concurrent channels you need.
+
+* TTS engine quality also varies significantly from vendor to vendor. Set aside time to experiment with different engines and voices, especially if you want advanced features like SSML integration.
