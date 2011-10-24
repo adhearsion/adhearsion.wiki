@@ -4,7 +4,9 @@ Adhearsion v1.x comes with a full REST API for integration. This means you can i
 
 To enable the REST API simply uncomment this line in your Gemfile:
 
-    gem 'ahn-restful-rpc'
+    group :components do
+      gem 'ahn-restful-rpc'
+    end
 
 Then add this to your config startup.rb:
 
