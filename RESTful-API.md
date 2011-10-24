@@ -12,6 +12,8 @@ Then add this to your config startup.rb:
 
     config.add_component "ahn-restful-rpc"
 
+Then drop [ahn-restful-rpc.yml](https://github.com/adhearsion/ahn-restful-rpc/blob/develop/config/ahn-restful-rpc.yml) into your config/components directory with the appropriate settings.
+
 ##Ruby Client Library##
 
 There is a Ruby Gem on GitHub that can be used to access the Adhearsion RESTful RPC API. You can find it [here](http://github.com/jsgoecke/restful_adhearsion/tree/master). 
