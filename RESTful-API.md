@@ -1,10 +1,14 @@
-Adhearsion v0.8.x now comes with a full REST API for integration. This means you can invoke Adhearsion methods over HTTP from virtually any language. This is a powerful way to expose telephony capabilities to any modern web platform such as PHP/Cake, Python/Django, Perl, Java, etc.
+Adhearsion v1.x comes with a full REST API for integration. This means you can invoke Adhearsion methods over HTTP from virtually any language. This is a powerful way to expose telephony capabilities to any modern web platform such as PHP/Cake, Python/Django, Perl, Java, etc.
 
 ##Installation##
 
-Every Adhearsion project created comes with a restful_rpc component disabled by default. To enable the REST API, simply do the following from within your Adhearsion project directory:
+To enable the REST API simply uncomment this line in your Gemfile:
 
-    ahn enable component restful_rpc
+    gem 'ahn-restful-rpc'
+
+Then add this to your config startup.rb:
+
+    config.add_component "ahn-restful-rpc"
 
 ##Ruby Client Library##
 
