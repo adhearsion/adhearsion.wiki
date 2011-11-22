@@ -36,3 +36,17 @@ Adhearsion lives in a Git repository [hosted on Github](http://github.com/adhear
 * Always prepare patch submissions on an appropriately named branch, following the git-flow conventions.
 * Ensure that patch submissions address only one issue, or one closely related set of issues. This ensures that unrelated patches are not unnecessarily delayed by being grouped together with a patch that cannot be merged right away.
 * Choose an appropriate merge target. If the patch is a feature or otherwise applies to the current line of development (highest version number), specify 'develop'. If the patch applies to a maintained release of Adhearsion (for example the 1.x.x series), specify the relevant 'support/*' branch.
+
+## Filing bugs
+
+* If you encounter an issue with an Adhearsion application, and you are not certain it is a bug in Adhearsion or in your use of the framework, you should first discuss the problem on the [mailing list](http://groups.google.com/group/adhearsion). If it is then identified to be a fault with Adhearsion, you will be directed to file a bug report.
+* Bug reports should be filed on the [Github issue tracker](https://github.com/adhearsion/adhearsion/issues). Bug reports should contain the following things:
+  * A sensible subject that helps quickly identify the issue.
+  * Full steps to reproduce the issue.
+  * Full log output at debug level. Feel free to point out specific log lines which you believe may be relevant, but please provide as much context as possible.
+  * Full references for version numbers (of Adhearsion, dependencies, Ruby, etc), environment (including OS, environment settings, mode of deployment, etc).
+  * Where possible, a minimal test case.
+* Some more guidelines on filing good bug reports:
+  * http://www.chiark.greenend.org.uk/~sgtatham/bugs.html
+  * http://itscommonsensestupid.blogspot.com/2008/07/tips-to-write-good-bug-report.html
+  * http://timheuer.com/blog/archive/2011/10/12/anatomy-of-a-good-bug-report.aspx
