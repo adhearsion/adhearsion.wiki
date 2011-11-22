@@ -26,6 +26,7 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 * [[Questions & Reporting Issues|Question-and-Reporting-Issues]] - locations to submit questions and issues
 * [[Text to Speech|Text-to-Speech]] - some of the numerous approaches to using TTS with Adhearsion
 * [[Using Oracle|Using-Oracle]] - potential bumps in the road with Oracle
+* [[Contributing to Adhearsion|Contributing]]
 
 ###Integrating Adhearsion with other applications###
 
