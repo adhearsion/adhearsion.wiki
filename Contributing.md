@@ -1,34 +1,31 @@
 # Contributing to Adhearsion (DRAFT)
 
-Adhearsion is a project of noteable size, complexity and stability. As such, it has some requirements with regards to contributions. These requirements and best practices are detailed below. These guidelines apply to Adhearsion core, as well as to official plugins and associated projects.
+Adhearsion is a project of noteable size, complexity and stability. As such, we ask that prospective contributors adhere to these guidelines to help speed the acceptance of code or pull requests.  These guidelines apply to all projects maintained by the Adhearsion team, including the main project and all official plugins.
 
 ## Copyright assignment
 
-All copyright in the Adhearsion source code, its documentation, logo and promotional materials lies with the Adhearsion Foundation Inc, a Florida non-profit corporation setup to service the Adhearsion project. Contributions to the Adhearsion project will only be accepted from people or entities with whom the Adhearsion Foundation has an active agreement for the transfer of copyright in such contributions. This is done to ensure the independence and long-term future of the project.
+All copyright in the Adhearsion source code, its documentation, logo and promotional materials lies with the Adhearsion Foundation Inc, a non-profit corporation setup to serve the Adhearsion community. We ask that all contributors to the Adhearsion project assign copyright of the contributions to the non-profit organization.  This can be done easily by executing a Contributor Agreement.
 
-Anyone wishing to contribute code to the project must first submit a signed Contributor Agreement.
-
-TODO: Further details.
+TODO: Links to info about non-profit; link to Contributor Agreement.
 
 ## Source control
 
-Adhearsion lives in a Git repository [hosted on Github](http://github.com/adhearsion/adhearsion). This is the official and authorative version of the source code. The repository is managed using a specific workflow based on [git-flow](http://nvie.com/posts/a-successful-git-branching-model/) with the following additions:
+Adhearsion lives in a Git repository [hosted on Github](http://github.com/adhearsion/adhearsion).  The repository is managed using a workflow based on [git-flow](http://nvie.com/posts/a-successful-git-branching-model/) with the following additional clarifications:
 
 ### Individual commits
 
-* Should make one type of change at a time. Whitespace fixes should not be bundled in with a bug fix. If you are using "and" or a list in your commit message, you are probably breaking this rule and should split the commit into logical chunks.
-* Should have a logically structured commit message: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
-* As an extension of the preceding guidelines on commit messages, the subject line of the commit message should be preceded by a categorisation of the commit contents from the following options:
-  * [FEATURE] - additional functionality that did not previously exist
-  * [BUGFIX] - changes which address a bug, with the intention of resolving it
-  * [UPDATE] - used wherever dependency versions are updated, or internal code which consumes those dependencies is updated to match new APIs.
+* Rule of Single Purpse: Should make one type of change at a time. Whitespace fixes should not be bundled in with a bug fix. If you are using "and" or a list in your commit message, you are probably breaking this rule and should split the commit into logical chunks.
+* Rule of Clarity: Should have a logically structured commit message: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+  Additionally, the subject line of commit messages should be preceded by a categorization of the commit contents from the following options:
+  * [FEATURE] - New functionality that did not previously exist
+  * [BUGFIX] - Changes that address a bug with the intention of resolving it
+  * [UPDATE] - Used wherever external dependency versions are updated, or internal code which consumes those dependencies is updated to match new APIs.
   * [DOC] - changes which update existing documentation or add new documentation. These may be either ad-hoc or related to code changes.
-  * [OTHER] - changes which do not fall into any other category. This covers whitespace, syntax and style changes
+  * [CS] - "Coding Standards" This covers whitespace, syntax and style changes
 * In addition to categorisation, the following tags should be added where appropriate and should immediately follow the categorisation, separated by spaces:
-  * [APICHANGE] - to be used if any backward incompatability is introduced by this commit. This should be noted for external APIs only. Internal API changes should have the consumer code updated to match in the same commit.
-  * [MINOR] - changes which are not worthy of mention in the CHANGELOG, such as whitespace, syntax or style fixes. These changes should not materially impact the result of executing the code.
-* Whenever possible, provide references in commit messages to:
-  * Tickets - github issues, use "[closes ]#271" where 'closes' is optional and '#271' references the issue number
+  * [BCBREAK] - to be used if any backward incompatability is introduced by this commit. **This should be noted for external APIs only.** Internal API changes should have the consumer code updated to match in the same commit.
+* Whenever possible, provide references to more information in commit messages to:
+  * Tickets - github issues, use "[closes]#271" where 'closes' is optional and '#271' references the issue number
   * Mailing list discussions - provide a URL for the appropriate Google Groups page
 
 ### Patch submissions
@@ -40,17 +37,17 @@ Adhearsion lives in a Git repository [hosted on Github](http://github.com/adhear
 
 #### Testing
 
-* New features which do not have sufficient test coverage will not be accepted.
+* New features must have sufficient test coverage.  Without test coverage, we cannot ensure that future changes will not break this feature.
 * Bug fixes should come with a test to demonstrate the issue. This should be committed first, such that it can be shown to fail, with the resolution committed separately in order to make the test pass.
 
 ## Filing bugs
 
-* If you encounter an issue with an Adhearsion application, and you are not certain it is a bug in Adhearsion or in your use of the framework, you should first discuss the problem on the [mailing list](http://groups.google.com/group/adhearsion). If it is then identified to be a fault with Adhearsion, you will be directed to file a bug report.
+* If you encounter an issue with an Adhearsion application, and you are not certain it is a bug in Adhearsion or in your use of the framework, you should first discuss the problem on the [mailing list](http://groups.google.com/group/adhearsion). If it is then identified to be a fault with Adhearsion, you will be directed to open an issue on the [Github issue tracker](https://github.com/adhearsion/adhearsion/issues).
 * Bug reports should be filed on the [Github issue tracker](https://github.com/adhearsion/adhearsion/issues). Bug reports should contain the following things:
   * A sensible subject that helps quickly identify the issue.
   * Full steps to reproduce the issue.
   * Full log output at debug level. Feel free to point out specific log lines which you believe may be relevant, but please provide as much context as possible.
-  * Full references for version numbers (of Adhearsion, dependencies, Ruby, etc), environment (including OS, environment settings, mode of deployment, etc).
+  * Full references for version numbers (of Adhearsion, dependencies, Ruby, etc), environment (including OS, environment settings, mode of deployment, etc).  One easy way to do this is to post your Gemfile.lock, though you will still need to tell us what version of Ruby is in use.
   * Where possible, a minimal test case.
 * Some more guidelines on filing good bug reports:
   * http://www.chiark.greenend.org.uk/~sgtatham/bugs.html
