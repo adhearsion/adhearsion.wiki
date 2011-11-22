@@ -36,6 +36,7 @@ Adhearsion lives in a Git repository [hosted on Github](http://github.com/adhear
 * Always prepare patch submissions on an appropriately named branch, following the git-flow conventions.
 * Ensure that patch submissions address only one issue, or one closely related set of issues. This ensures that unrelated patches are not unnecessarily delayed by being grouped together with a patch that cannot be merged right away.
 * Choose an appropriate merge target. If the patch is a feature or otherwise applies to the current line of development (highest version number), specify 'develop'. If the patch applies to a maintained release of Adhearsion (for example the 1.x.x series), specify the relevant 'support/*' branch.
+* All patches should follow the [[style guide|Code-style-guide]]
 
 #### Testing
 
