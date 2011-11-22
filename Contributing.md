@@ -37,6 +37,11 @@ Adhearsion lives in a Git repository [hosted on Github](http://github.com/adhear
 * Ensure that patch submissions address only one issue, or one closely related set of issues. This ensures that unrelated patches are not unnecessarily delayed by being grouped together with a patch that cannot be merged right away.
 * Choose an appropriate merge target. If the patch is a feature or otherwise applies to the current line of development (highest version number), specify 'develop'. If the patch applies to a maintained release of Adhearsion (for example the 1.x.x series), specify the relevant 'support/*' branch.
 
+#### Testing
+
+* New features which do not have sufficient test coverage will not be accepted.
+* Bug fixes should come with a test to demonstrate the issue. This should be committed first, such that it can be shown to fail, with the resolution committed separately in order to make the test pass.
+
 ## Filing bugs
 
 * If you encounter an issue with an Adhearsion application, and you are not certain it is a bug in Adhearsion or in your use of the framework, you should first discuss the problem on the [mailing list](http://groups.google.com/group/adhearsion). If it is then identified to be a fault with Adhearsion, you will be directed to file a bug report.
