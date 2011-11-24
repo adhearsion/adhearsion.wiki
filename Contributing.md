@@ -33,7 +33,12 @@ Adhearsion lives in a Git repository [hosted on Github](http://github.com/adhear
 * Always prepare patch submissions on an appropriately named branch, following the git-flow conventions.
 * Ensure that patch submissions address only one issue, or one closely related set of issues. This ensures that unrelated patches are not unnecessarily delayed by being grouped together with a patch that cannot be merged right away.
 * Choose an appropriate merge target. If the patch is a feature or otherwise applies to the current line of development (highest version number), specify 'develop'. If the patch applies to a maintained release of Adhearsion (for example the 1.x.x series), specify the relevant 'support/*' branch.
-* All patches should follow the [[style guide|Code-style-guide]]
+* All patches should follow the [[style guide|Code-style-guide]].
+* All patches should have an appropriate CHANGELOG entry:
+  * "A good changelog doesn’t just disassemble version control logs. It presents an executive summary of a whole slew of changes, in terms that make it clear why I, the end user, should be giving a damn." - http://blog.natulte.net/posts/2009-12-21-how-to-write-a-good-changelog.html
+  * Changelog entries should be added to the section of the changelog which applies to the target branch, and not to any specific version.
+  * Changelog entries should be marked with with the commit tags as listed above.
+  * Changelog entries should be sorted by significance, and grouped by tag in the same order as presented above.
 
 #### Testing
 
