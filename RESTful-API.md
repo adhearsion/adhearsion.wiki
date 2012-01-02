@@ -16,4 +16,4 @@ Then drop [ahn-restful-rpc.yml](https://github.com/adhearsion/ahn-restful-rpc/bl
 
 ##Ruby Client Library##
 
-There is a Ruby Gem on GitHub that can be used to access the Adhearsion RESTful RPC API. You can find it [here](http://github.com/jsgoecke/restful_adhearsion/tree/master). 
+There is a Ruby Gem on GitHub that can be used to access the Adhearsion RESTful RPC API. You can find it [here](https://github.com/adhearsion/restful_adhearsion). 
