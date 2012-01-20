@@ -9,6 +9,11 @@ Adhearsion is the first fully-featured open source Ruby framework for Asterisk a
 
 ###Documentation:###
 
+The main documentation will always be for the current release of Adhearsion, that is 2.0 (alpha) now.  Documentation for older releases:
+* [[Adhearson 1.x|Home-1.x]]
+
+Primary Topics:
+
 * [[ActiveRecord|ActiveRecord]] - using ActiveRecord database models with Adhearsion
 * [[Asterisk Installation|Asterisk-Installation]] - connecting Adhearsion to Asterisk
 * [[Asterisk Manager Interface|Asterisk-Manager-Interface]] - working with AGI and AMI
