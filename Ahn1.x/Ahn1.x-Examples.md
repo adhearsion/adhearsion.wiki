@@ -1,1 +1,0 @@
-There are many [Adhearsion examples](http://adhearsion.com/examples) on the main [Adhearsion website](http://adhearsion.com/).
