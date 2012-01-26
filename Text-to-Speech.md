@@ -60,7 +60,7 @@ The above shows to generate an audio file using Cepstral TTS, named for the Ruby
     require 'tts'
     text = "Google Translate is purely awesome"
     filename = text.downcase.gsub(' ','-')
-    test.to_s.to_file "en", "/tmp/#{filename}.mp3"
+    text.to_file "en", "/tmp/#{filename}.mp3"
     system("sox /tmp/#{filename}.mp3 -r 8000 -t ul /var/lib/asterisk/en/#{filename}.ulaw")
     play filename
 
