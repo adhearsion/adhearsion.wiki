@@ -10,6 +10,10 @@ TTS works by passing a text string to a TTS application and generating a sound f
 
     /var/lib/asterisk/sounds/you_ahn_app_name
 
+If your using Asterisk 1.8.x the sound files directory is located at:
+
+    /var/lib/asterisk/sounds/en/
+
 This directory must be readable and writable by the user running your Adhearsion application.  Here is an example showing how you can generate the temporary file names used to generate the TTS sound files:
 
     filename = COMPONENTS.your_ahn_app_name[:sound_dir] + new_guid
@@ -48,5 +52,16 @@ The above shows to generate an audio file using Cepstral TTS, named for the Ruby
 ##VoiceForge##
 
 [VoiceForge](http://voiceforge.com/) provides a web service based on SOAP/XML for passing a text string and returning an audio file. This is a great approach, given that you do not need to acquire a local TTS engine. VoiceForge also makes a multitude of different voice available.
+
+##Google Translate##
+
+[Google Translate](http://translate.google.com) provides not only text input language translation but also the ability to listen to the text. There's a gem called [tts](https://github.com/c2h2/tts) that you can use in your application to consume Google Translate TTS.
+
+    require 'tts'
+    text = "Google Translate is purely awesome"
+    filename = text.downcase.gsub(' ','-')
+    test.to_s.to_file, "en", "/tmp/#{filename}.mp3"
+    system("sox /tmp/#{filename}.mp3 -r 8000 -t ul /var/lib/asterisk/en/#{filename}.ulaw")
+    play filename
 
 *Usage details coming soon...*
