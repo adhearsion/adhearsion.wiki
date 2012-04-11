@@ -4,6 +4,8 @@
 
 Adhearsion is the first fully-featured open source Ruby framework for Asterisk and an easy way to write voice-enabled applications. In the age of the social web, what other technologies are more social than voice?  Adhearsion empowers your code to handle and route inbound and outbound phone, VoIP, and Skype calls automatically, just like it handles normal web traffic.
 
+**DEPRECATION NOTICE: Much of the content here is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 * [[Getting Started|Getting-Started]]
 * [[How It Works|How-It-Works]]
 
