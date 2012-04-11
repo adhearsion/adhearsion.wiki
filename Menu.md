@@ -1,8 +1,10 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 The `menu()` method solves the problem of building enormous input-fetching state machines in Ruby without first-class message passing facilities or an [external DSL](http://www.martinfowler.com/bliki/DomainSpecificLanguage.html). In software development parlance, you can call the `menu()` method a rules engine because a user of the feature simply specifies rules for jumping between contexts; rules can be specified in any order.
 
 Here is an example dialplan which uses the `menu()` command effectively:
 
-    from_pstn { 
+    from_pstn {
       menu 'welcome', 'for-spanish-press-8', 'main-ivr', :timeout => 8.seconds, :tries => 3 do |link|
         link.shipment_status  1
         link.ordering         2
@@ -64,7 +66,7 @@ If this second example seems too Ruby-centric, here's further explanation:
 
     Employee.find(:all)
 
-effectively does a "SELECT * FROM employees" on the database with ActiveRecord, returning (what you'd think is) an Array.  The... 
+effectively does a "SELECT * FROM employees" on the database with ActiveRecord, returning (what you'd think is) an Array.  The...
 
     map(&:extension)
 
@@ -72,4 +74,4 @@ effectively does a "SELECT * FROM employees" on the database with ActiveRecord, 
 
 ##Handling a successful pattern match##
 
-Let's say that the user's input successfully matched one of the patterns returned by Employee.find. When it jumps to the internal context, that context can access the variable entered through the extension variable.  This makes the `menu()` command feel much more first-class in the Adhearsion dialplan grammar and decouples the receiving context from the menu that caused the jump. After all, the context doesn't necessarily need to be the endpoint from a menu; it can be its own entry point, making `menu()` effectively a pipeline of re-creating the call. 
+Let's say that the user's input successfully matched one of the patterns returned by Employee.find. When it jumps to the internal context, that context can access the variable entered through the extension variable.  This makes the `menu()` command feel much more first-class in the Adhearsion dialplan grammar and decouples the receiving context from the menu that caused the jump. After all, the context doesn't necessarily need to be the endpoint from a menu; it can be its own entry point, making `menu()` effectively a pipeline of re-creating the call.

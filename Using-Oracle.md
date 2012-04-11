@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 When Adhearsion initializes Active Record, it does two minor things that cause it to differ from most uses of Active Record:
 
 * Before each call, it calls `ActiveRecord::Base.verify_active_connections`!

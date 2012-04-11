@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 Creating a robust and complete abstraction of the Asterisk Manager Interface is a very challenging task indeed. Within Asterisk, the API for a module to send responses or events is almost too simple: each module writes a raw string to the socket. Though the modules are expected to conform to the protocol's vague specification, not all do. The result is a truly horrendous, vaguely-structured, non-deterministic protocol which is extremely difficult to parse and requires many workarounds for the idiosyncrasies.  Fortunately, Adhearsion's Ragel-based AMI parsing library takes most of that headache away from its users.  The rest of this document is a public service for anyone who may try to implement an AMI parser in the future.
 
 ##High-level protocol details##
@@ -60,12 +62,12 @@ Here is an example of a complete Causal event request and response (note again t
 
     >>>Action: coreshowchannels
     >>>ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
-    
+
     <<<Response: Success
     <<<ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
     <<<EventList: start
     <<<Message: Channels will follow
-    
+
     <<<Event: CoreShowChannel
     <<<ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
     <<<Channel: SIP/127.0.0.1-00000013
@@ -79,10 +81,10 @@ Here is an example of a complete Causal event request and response (note again t
     <<<ApplicationData: agi://localhost:1050/default
     <<<CallerIDnum: blink
     <<<Duration: 00:00:00
-    <<<AccountCode: 
-    <<<BridgedChannel: 
-    <<<BridgedUniqueID: 
-    
+    <<<AccountCode:
+    <<<BridgedChannel:
+    <<<BridgedUniqueID:
+
     <<<Event: CoreShowChannel
     <<<ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
     <<<Channel: SIP/127.0.0.1-00000012
@@ -96,10 +98,10 @@ Here is an example of a complete Causal event request and response (note again t
     <<<ApplicationData: demo-congrats
     <<<CallerIDnum: blink
     <<<Duration: 00:00:09
-    <<<AccountCode: 
-    <<<BridgedChannel: 
-    <<<BridgedUniqueID: 
-    
+    <<<AccountCode:
+    <<<BridgedChannel:
+    <<<BridgedUniqueID:
+
     <<<Event: CoreShowChannel
     <<<ActionID: umtLtvSg-RN5n-GEay-Z786-YdiaSLNXkcYN
     <<<Channel: SIP/127.0.0.1-00000011
@@ -113,10 +115,10 @@ Here is an example of a complete Causal event request and response (note again t
     <<<ApplicationData: demo-congrats
     <<<CallerIDnum: blink
     <<<Duration: 00:00:19
-    <<<AccountCode: 
-    <<<BridgedChannel: 
-    <<<BridgedUniqueID: 
-    
+    <<<AccountCode:
+    <<<BridgedChannel:
+    <<<BridgedUniqueID:
+
     <<<Event: CoreShowChannelsComplete
     <<<EventList: Complete
     <<<ListItems: 3

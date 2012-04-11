@@ -1,10 +1,12 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 ##Subscribe##
 
-[iTunes](itpc://adhearsion.blip.tv/rss/itunes/)  
+[iTunes](itpc://adhearsion.blip.tv/rss/itunes/)
 
-[Miro](http://subscribe.getmiro.com/?url1=http://adhearsion.blip.tv/rss)  
+[Miro](http://subscribe.getmiro.com/?url1=http://adhearsion.blip.tv/rss)
 
-[Pando](http://adhearsion.blip.tv/rss/pando)  
+[Pando](http://adhearsion.blip.tv/rss/pando)
 
 
 ##Contributing to Adhearsion##

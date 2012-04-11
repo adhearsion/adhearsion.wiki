@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 ##Using Adhearsion with Asterisk##
 
 These are the high-level steps to get started with Adhearsion:
@@ -54,7 +56,7 @@ Once the RVM installation completes, install Adhearsion using the gem command:
 That's it! Continue on down to "Creating and running your first application."
 
 ####Option 2: System Ruby####
-You may prefer to use the Ruby package that comes with your operating system. 
+You may prefer to use the Ruby package that comes with your operating system.
 
 Note that Adhearsion requires at least Ruby 1.8.6, which is not available on Red Hat Enterprise Linux 5 and CentOS 5.  If you are using CentOS 5 (this includes Trixbox CE, Elastix, AsteriskNOW and PBX-in-a-Flash) you will need to use the Shortcut script at the top of this page, the RVM method above or compile and install Ruby manually to use Adhearsion.
 
@@ -64,7 +66,7 @@ On Debian and Ubuntu, you can install Ruby and RubyGems this way:
 
 On the Red Hat variants such as RHEL, Fedora, and CentOS, run the following command:
 
-    sudo yum install -y ruby ruby-rdoc ruby-irb   ruby-sqlite3 
+    sudo yum install -y ruby ruby-rdoc ruby-irb   ruby-sqlite3
 
 ####Updating RubyGems####
 
@@ -78,7 +80,7 @@ Now, we'll use the gem command to install Adhearsion:
 
 This will automatically add the `ahn` command to your system, allowing you to create and start applications in the following step.
 
-Installing Adhearsion is very simple on all platforms. The [Ruby](http://www.ruby-lang.org/en/) language has an official package manager named [RubyGems](http://rubygems.org/), which conveniently streamlines the installation of third-party software.  Once you install Ruby and RubyGems, you can use RubyGems to install Adhearsion.  Each operating system works with RubyGems, but with slight differences: 
+Installing Adhearsion is very simple on all platforms. The [Ruby](http://www.ruby-lang.org/en/) language has an official package manager named [RubyGems](http://rubygems.org/), which conveniently streamlines the installation of third-party software.  Once you install Ruby and RubyGems, you can use RubyGems to install Adhearsion.  Each operating system works with RubyGems, but with slight differences:
 
 ---
 

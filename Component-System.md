@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 The component system is designed to provide an easy interface for developing plug-ins for Adhearsion that can be easily shared with the Adhearsion community. You can see a community member discuss their implementation experience [here](http://jaysonvaughn.wordpress.com/2009/02/04/queuestatus-component-for-adhearsion/).  Starting with Adhearsion 1.0, components may be installed via RubyGems.  [[Learn more about Gem-based components here|Gem-based-components]].
 
 ##Creating a blank component##
@@ -215,7 +217,7 @@ Adhearsion has built-in RSpec helper classes and modules which can make your lif
 
 ##How does it work?##
 
-This new component system is a great example of Ruby's dynamism and power; methods are completely tangible and manipulable. 
+This new component system is a great example of Ruby's dynamism and power; methods are completely tangible and manipulable.
 
 The `methods_for()` method instantiates a new anonymous Module by doing `Module.new` and then `module_evals` the block given to it in that module. It then gives Adhearsion's ComponentMethodScopeManager the Module and tells it which Symbols the particular Module is for.
 

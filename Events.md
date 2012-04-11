@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 Asterisk makes a large set of [events](http://www.voip-info.org/wiki/view/asterisk+manager+events) available via the [[Manager API|Asterisk-Manager-Interface]]. In turn, Adhearsion has a rich and very useful events subsystem; this allows you to define custom handlers for callbacks exposed by either Adhearsion itself or by an Adhearsion component you're using. When these callbacks are asynchronously triggered, they utilize a Thread pool so, ideally, the occasional long-running task won't lock up the throughput of events too much.
 
 ##events.rb##
@@ -40,8 +42,8 @@ Can be found [here](http://www.voip-info.org/wiki/view/asterisk+manager+events).
 
 If you are using Adhearsion's ManagerInterface in a separate script, you may want enable events and handle them without using Theatre. To do this, simply subclass ManagerInterface and override the **event_message_received()** method. The method takes one argument that receives an instance of [ManagerInterfaceEvent](http://api.adhearsion.com/Adhearsion/VoIP/Asterisk/Manager/ManagerInterfaceEvent.html) each time Asterisk sends an event.
 
-    class MyManagerInterface < Adhearsion::VoIP::Asterisk::Manager::ManagerInterface 
-      def event_message_received(event)   
+    class MyManagerInterface < Adhearsion::VoIP::Asterisk::Manager::ManagerInterface
+      def event_message_received(event)
         if(event.kind_of? Adhearsion::VoIP::Asterisk::Manager::ManagerInterfaceEvent )
           puts event.inspect
         end

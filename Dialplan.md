@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 A "dialplan" in the Adhearsion world of telecom terminology means "the call flow logic which controls phone calls". Virtually all Adhearsion applications have a file named **dialplan.rb** in the app's root directory and is invoked in response to an [AGI](http://www.voip-info.org/wiki-Asterisk+AGI) call from Asterisk. This page is an overview of dialplan.rb and how to use it effectively in your application.
 
 Before the dialplan can be executed, you must ensure Asterisk has been installed and configured properly. See the [[Asterisk Installation|Asterisk-Installation]] page for help.
@@ -113,9 +115,9 @@ If you connected your Adhearsion instance to the [[AMI|Asterisk-Manager-Interfac
 
     options = { "Channel"  => 'SIP/12125551212@sipphone.com',
                 "Context"  => 'my_context',
-                "Exten"    => 's',    
-                "Priority" => '1',              
-                "Async"    => 'true' }   
+                "Exten"    => 's',
+                "Priority" => '1',
+                "Async"    => 'true' }
 
     result = Adhearsion::VoIP::Asterisk.manager_interface.originate options
 

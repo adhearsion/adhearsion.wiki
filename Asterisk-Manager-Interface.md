@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 There are principally two ways Adhearsion can control Asterisk: the [Asterisk Gateway Interface](http://www.voip-info.org/wiki-Asterisk+AGI) protocol or the [Asterisk Manager Interface](http://www.voip-info.org/wiki-Asterisk+manager+API) protocol (henceforth referred to as AGI and AMI respectively). The AGI protocol is modeled after the CGI protocol and is bound to a particular call. When a call comes in, Asterisk itself establishes an AGI connection out to Adhearsion via a TCP socket.
 
 Conversely, the AMI protocol is for other processes to connect into Asterisk following a [3rd Party Call Control](http://en.wikipedia.org/wiki/3pcc) model similar, but not compliant with, [TSAPI](http://en.wikipedia.org/wiki/TSAPI). An AMI connection is therefore not bound to a particular call and, instead, allows the other process to manage global operations and query global state on the Asterisk server, as well as manage and receive events on individual calls. The AMI protocol itself is inconsistently designed, but painstaking effort has been made to make it consistent to Adhearsion users. For more information on the protocol, see [this page](AMI-Protocol-Notes "AMI Protocol Notes").
@@ -112,10 +114,10 @@ In the second case the thread will block until `my_future_resource.response` ret
 
 When making an action request to the AMI using [send_action](http://api.adhearsion.com/Adhearsion/VoIP/Asterisk/Manager/ManagerInterface.html#send_action-instance_method) or [send_action_asynchronously](http://api.adhearsion.com/Adhearsion/VoIP/Asterisk/Manager/ManagerInterface.html#send_action_asynchronously-instance_method) and the AMI raises an error as the response, Adhearsion will trap this error and raise it as an exception. To handle this properly, you want to use a begin/rescue clause in order to have access to the exception. This example logs the resulting response to the [Status](http://www.voip-info.org/wiki/view/Asterisk+Manager+API+Action+Status) action:
 
-    begin 
+    begin
       Adhearsion::VoIP::Asterisk.manager_interface.send_action_synchronously 'status', { :channel => 'SIP/teliax-011fc210' }
-    rescue Adhearsion::VoIP::Asterisk::Manager::ManagerInterfaceError => error         
-      ahn_log.statusrequest.debug error 
+    rescue Adhearsion::VoIP::Asterisk::Manager::ManagerInterfaceError => error
+      ahn_log.statusrequest.debug error
     end
 
 ##Asterisk disconnects##

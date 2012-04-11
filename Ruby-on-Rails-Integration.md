@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 Ruby, the language with which Adhearsion is written, happens to have an excellent web development framework available called Ruby on Rails.  Because writing a web interface for a telephony system is so highly desired, Ruby on Rails integration has obvious benefits.
 
 Adhearsion's Rails integration is very easy to use. When you create a new application, take a look at the `config/startup.rb` file. It should look something like this:

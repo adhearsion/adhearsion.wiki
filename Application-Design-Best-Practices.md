@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 # Application Design Best Practices
 
 This page is a repository of lessons-learned: what works well, and what does not. This comes from real-world experience building and running Adhearsion applications.

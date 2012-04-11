@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 ##Installing##
 
 [Asterisk](http://asterisk.org/) can be installed in several ways, depending on your needs:

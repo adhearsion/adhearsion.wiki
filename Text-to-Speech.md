@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 ##Overview##
 
 There are several engines and approaches that may be used to generate [Text to Speech](http://en.wikipedia.org/wiki/Text_to_speech) (TTS) sound files for your voice-enabled applications. This includes the ability to generate sound files on a call by call basis on the fly through database driven applications. You can also create a group of custom sound files that have the same 'brand' throughout your application without having to hire professional voice talent.

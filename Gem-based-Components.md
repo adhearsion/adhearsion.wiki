@@ -1,8 +1,10 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 This page describes how to create, distribute and use Adhearsion Components via RubyGems.  If you are looking for components to use in your own projects, check out [http://AhnHub.com](http://AhnHub.com) for a searchable listing.
 
 RubyGems is a packaging system for Ruby libraries.  For more information visit [http://rubygems.org](http://rubygems.org).
 
-Starting with Adhearsion 1.0, the re-usable plugins known as "components" can be distributed as Gems.  
+Starting with Adhearsion 1.0, the re-usable plugins known as "components" can be distributed as Gems.
 
 ##1. Create##
 
@@ -35,11 +37,11 @@ $ cd my_ahn_app
 ```
 From here, you'll want to edit two files.
 
-In config/startup.rb add a line similar to this:  
+In config/startup.rb add a line similar to this:
 
 ```
   config.add_component "ahn_test_component"
-```  
+```
 
 Then create a file in `config/components/ahn_test_component.yml` that contains any configuration needed by the component.
 

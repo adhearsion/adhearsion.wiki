@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 [Active Record](http://ar.rubyonrails.com/) is a database [object relational mapping](http://en.wikipedia.org/wiki/Object-relational_mapping) (ORM) used created for and used with [Ruby on Rails](http://rubyonrails.com/) (RoR). Though Adhearsion does not require Active Record for database access, it's by far the most popular option. Database integration in pre-Adhearsion voice applications has always been somewhat of a challenge and Active Record helps push Adhearsion to the top of the voice development frameworks.
 
 The Adhearsion code base from the [git](http://git-scm.com/about) repository allows you to integrate an existing RoR project's database configuration and existing Active Record models into your Adhearsion application.

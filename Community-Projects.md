@@ -1,3 +1,5 @@
+**DEPRECATION NOTICE: This is old documentation relevant to Adhearsion 1.x and will soon be removed. See [the main documentation](http://adhearsion.com/docs) for up-to-date info.**
+
 ##Applications##
 
 * [Queue-Tip](http://queue-tip.rubyforge.org/) - Ruby on Rails & Adhearsion based application to monitor [Asterisk Queues](http://www.voip-info.org/wiki-Asterisk+call+queues) in realtime and historically
