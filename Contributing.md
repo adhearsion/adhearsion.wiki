@@ -14,7 +14,7 @@ Adhearsion lives in a Git repository [hosted on Github](http://github.com/adhear
 
 ### Individual commits
 
-* Rule of Single Purpse: Should make one type of change at a time. Whitespace fixes should not be bundled in with a bug fix. If you are using "and" or a list in your commit message, you are probably breaking this rule and should split the commit into logical chunks.
+* Rule of Single Purpose: Should make one type of change at a time. Whitespace fixes should not be bundled in with a bug fix. If you are using "and" or a list in your commit message, you are probably breaking this rule and should split the commit into logical chunks.
 * Rule of Clarity: Should have a logically structured commit message: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
   Additionally, the subject line of commit messages should be preceded by a categorization of the commit contents from the following options:
   * [FEATURE] - New functionality that did not previously exist
