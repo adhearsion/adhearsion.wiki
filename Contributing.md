@@ -4,9 +4,7 @@ Adhearsion is a project of noteable size, complexity and stability. As such, we 
 
 ## Copyright assignment
 
-All copyright in the Adhearsion source code, its documentation, logo and promotional materials lies with the Adhearsion Foundation Inc, a non-profit corporation setup to serve the Adhearsion community. We ask that all contributors to the Adhearsion project assign copyright of the contributions to the non-profit organization.  This can be done easily by executing a Contributor Agreement.
-
-TODO: Links to info about non-profit; link to Contributor Agreement.
+All copyright in the Adhearsion source code, its documentation, logo and promotional materials lies with the [Adhearsion Foundation Inc](http://adhearsion.com/foundation), a non-profit corporation setup to serve the Adhearsion community. We ask that all contributors to the Adhearsion project assign copyright of the contributions to the non-profit organization.  This can be done easily by executing the [Contributor Agreement](https://docs.google.com/document/d/1TKA7_LKUzTFZyyiZ4gNJKh7RIgk7NJtU7oKF-u-8cgQ/edit). Doing so is simple; when you submit your first contribution, make sure you include your full name and an email address to send the document to for online signature. When you receive it, simply follow the instructions to sign. We'll do the rest.
 
 ## Source control
 
