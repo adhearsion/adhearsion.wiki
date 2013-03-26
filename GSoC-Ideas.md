@@ -20,6 +20,8 @@ Short list of features:
 
 ## Conference call plugin with live dashboard
 
+Depends on first class mixer support
+
 Short list of features:
 * Enable PIN-based conference logins
 * Creation of conference rooms via web UI
