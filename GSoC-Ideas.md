@@ -11,3 +11,5 @@ Possible projects:
 ## Asterisk res_rayo
 
 ## Async CallController API
+
+## Call center plugin (agent queue) with live dashboard
