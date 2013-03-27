@@ -27,3 +27,20 @@ Short list of features:
 * Creation of conference rooms via web UI
 * Invite/Kick/Mute/Unmute individual call legs via web UI
 * Create separate listen-only PINs and speaker PINs for the same room
+
+## Adhearsion Mobicents support
+* Get basic call control working
+
+## Adhearsion-Twilio 
+* Help finish the existing work
+
+## Adhearsion-OverSIP integration
+Provide an all-Ruby call stack (minus the telephony engine)
+
+## Super Sexy SIP Stress Tester with pretty dashboard
+* Ability to quickly set DTMF playtimes during the call (after pickup, wait 10 seconds, then 1-2-3..), play media, automate run-throughs of full stack components
+* Use queuing mechanism to allow for high concurrency.
+* Make it pretty, make it easy.
+
+
+
