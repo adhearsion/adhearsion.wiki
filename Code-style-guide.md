@@ -103,17 +103,17 @@ Ruby is very flexible and will allow you to butcher all of the good things about
 
 ### Bad
   ```ruby
-  {:foo=>'bar'}
+  {foo:'bar'}
   ```
   ```ruby
-  {:foo => 'bar'}
+  {foo: 'bar'}
   ```
   ```ruby
-  { :foo=>'bar' }
+  { foo:'bar' }
   ```
 ### Good
   ```ruby
-  { :foo => 'bar' }
+  { foo: 'bar' }
   ```
 
 ## Boolean conditions
@@ -226,12 +226,14 @@ Ruby is very flexible and will allow you to butcher all of the good things about
 ## Unnecessary Braces
 ### Bad
   ```ruby
-  foo.bar { :foo => 'bar' }
+  foo.bar 1, { foo: 'bar' }
+  foo.bar({ foo: 'bar' })
   ```
 
 ### Good
   ```ruby
-  foo.bar :foo => 'bar'
+  foo.bar 1, foo: 'bar'
+  foo.bar foo: 'bar'
   ```
 
 ## Unnecessary returns
@@ -354,4 +356,19 @@ Ruby is very flexible and will allow you to butcher all of the good things about
   def initialize(a, b, c)
     @a, @b, @c = a, b, c
   end
+  ```
+
+## JSON-style hash syntax
+
+Preferred where it is readable. Don't mix syntax in a single hash.
+
+### Good
+  ```ruby
+  foo bar: 'baz', doo: dah
+  foo :bar => 'baz', 'doo' => dah
+  ```
+
+### Bad
+  ```ruby
+  foo bar: 'baz', 'doo' => dah
   ```
