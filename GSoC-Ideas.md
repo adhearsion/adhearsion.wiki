@@ -7,10 +7,13 @@ Support for internationalisation built in to the framework as a first class feat
 Including DSL methods for collecting and interpreting speech, and renovating the existing input methods to do barge-in correctly.
 
 ## Declarative IVR dialogs / dialog states
+Many applications which implement IVR functionality have to create a state machine for dialogs by hand, and write tests for them. Baking in support for a declarative IVR DSL to standardise this and centralise the implementation and testing burden would simplify many of these applications and make them faster to write and cheaper to maintain, as well as more understandable.
 
 ## First-class mixers
+Adhearsion currently has no support for audio mixing. Adhearsion needs to be able to track state for mixers, including participant details, simple joining and management, seamlessly moving collections of calls into a mixer, etc. This would include adding support for mixers on Asterisk based on ConfBridge.
 
 ## Asterisk res_rayo
+Asterisk is the only platform supported by Adhearsion which does not yet have a native Rayo implementation in the works. Such an implementation would greatly simplify the Adhearsion implementation (being able to focus on a single protocol), improve Adhearsion's performance on Asterisk, and give Asterisk a sane 3PCC API which would benefit other projects similar to Adhearsion.
 
 ## Async CallController API
 
