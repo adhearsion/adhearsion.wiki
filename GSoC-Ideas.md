@@ -1,8 +1,10 @@
 Possible projects:
 
-## Internationalization, including prompts and TTS
+## Internationalization
+Support for internationalisation built in to the framework as a first class feature, ensuring that applications are built internationalisation-ready by default with little effort. Should include both prompt files and TTS, and allow for a variety of methods for adding languages to an application, including a UI.
 
-## ASR call controller methods, conversion of #ask/#menu to `<prompt/>`
+## Speech Recognition
+Including DSL methods for collecting and interpreting speech, and renovating the existing input methods to do barge-in correctly.
 
 ## Declarative IVR dialogs / dialog states
 
@@ -41,6 +43,5 @@ Provide an all-Ruby call stack (minus the telephony engine)
 * Ability to quickly set DTMF playtimes during the call (after pickup, wait 10 seconds, then 1-2-3..), play media, automate run-throughs of full stack components
 * Use queuing mechanism to allow for high concurrency.
 * Make it pretty, make it easy.
-
 
 
