@@ -43,8 +43,11 @@ Short list of possible features:
 
 # Adhearsion-related ideas
 
-## Super Sexy SIP Stress Tester with pretty dashboard
-* Take a YAML with simplified syntax and use it to generate (compile down) to an XML file and PCAP audio file suitable for use with [SIPp](http://sipp.sourceforge.net/)
+## SIP stress-tester profile generator with dashboard
+Often, after creating an Adhearsion application, we need to test it at scale.  This usually means hand-crafting a SIPp profile and associated pcap-formatted audio file to test the application.  It's a time-consuming process, and much of it could be automated.  The idea is to be able to specify the load test actions in a simple format, likely YAML, and have a program convert that YAML to XML and a PCAP file.  A prototype (not using SIPp) can be seen in [ahn_loadbot](https://github.com/mojolingo/ahn-loadbot).
+
+The features:
+* Take a YAML with simplified syntax and use it to generate an XML file and a PCAP audio file suitable for use with [SIPp](http://sipp.sourceforge.net/)
 * Ability to quickly set DTMF playtimes during the call (after pickup, wait 10 seconds, then 1-2-3..), play media, automate run-throughs of full stack components
 * Use queuing mechanism to allow for high concurrency.
-* Make it pretty, make it easy.
+* Create a browser-accessible live dashboard showing the number of active calls, the number of completed calls, and the number of calls resulting in error
