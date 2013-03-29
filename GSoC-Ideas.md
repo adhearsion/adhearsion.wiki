@@ -1,3 +1,5 @@
+This page is for drafting ideas. The official ideas page is here: http://adhearsion.com/gsoc. [Pull requests welcome.](https://github.com/adhearsion/adhearsion-website/blob/master/views/gsoc.haml)
+
 Possible projects:
 
 # Adhearsion Framework Ideas
