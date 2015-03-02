@@ -12,7 +12,7 @@ TTS works by passing a text string to a TTS application and generating a sound f
 
     /var/lib/asterisk/sounds/you_ahn_app_name
 
-If your using Asterisk 1.8.x the sound files directory is located at:
+If you're using Asterisk 1.8.x the sound files directory is located at:
 
     /var/lib/asterisk/sounds/en/
 
